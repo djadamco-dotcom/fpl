@@ -31,6 +31,109 @@ def poisson_at_least(lam, k):
     return 1 - sum(math.exp(-lam) * lam ** i / math.factorial(i) for i in range(k))
 
 
+# ---------- kurzy stávkových kancelárií (The Odds API) ----------
+ODDS_FILE = "odds.json"
+ODDS_MAX_AGE_H = 6          # kurzy sťahujeme najviac raz za 6 h (bezplatný program má 500 požiadaviek mesačne)
+ODDS_WEIGHT = 0.7           # koľko váhy majú kurzy oproti modelu z výsledkov
+# FPL názov tímu → slová, ktoré má názov v kurzoch
+ALIAS = {"Man City": "manchester city", "Man Utd": "manchester united", "Spurs": "tottenham", "Nott'm Forest": "nottingham",
+         "Brighton": "brighton", "Wolves": "wolverhampton", "Newcastle": "newcastle", "Leeds": "leeds", "West Ham": "west ham",
+         "Sheffield Utd": "sheffield", "Hull City": "hull", "Coventry City": "coventry", "Ipswich Town": "ipswich"}
+
+
+def odds_fetch():
+    """Vráti zoznam zápasov s kurzami. Sťahuje len ak je kľúč a uložené kurzy sú staršie ako ODDS_MAX_AGE_H."""
+    key = os.environ.get("ODDS_API_KEY", "").strip()
+    cached = None
+    if os.path.exists(ODDS_FILE):
+        with open(ODDS_FILE, encoding="utf-8") as fh:
+            cached = json.load(fh)
+        age = (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(cached["stiahnute"])).total_seconds() / 3600
+        if age < ODDS_MAX_AGE_H or not key:
+            return cached
+    if not key:
+        return None
+    url = ("https://api.the-odds-api.com/v4/sports/soccer_epl/odds/?regions=uk&markets=h2h,totals&oddsFormat=decimal&apiKey=" + key)
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "fpl-asistent"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            events = json.loads(r.read().decode())
+            left = r.headers.get("x-requests-remaining")
+    except Exception as e:                       # kľúč neplatný, limit vyčerpaný a pod.: použijeme staré kurzy
+        print("Kurzy sa nepodarilo stiahnuť:", e)
+        return cached
+    data = {"stiahnute": datetime.datetime.now(datetime.timezone.utc).isoformat(), "zostava_poziadaviek": left, "zapasy": events}
+    with open(ODDS_FILE, "w", encoding="utf-8") as fh:
+        json.dump(data, fh, ensure_ascii=False)
+    return data
+
+
+def poisson_probs(lh, la, n=10):
+    ph = [math.exp(-lh) * lh ** i / math.factorial(i) for i in range(n)]
+    pa = [math.exp(-la) * la ** i / math.factorial(i) for i in range(n)]
+    H = D = A = U = 0.0
+    for i in range(n):
+        for j in range(n):
+            q = ph[i] * pa[j]
+            if i > j: H += q
+            elif i == j: D += q
+            else: A += q
+            if i + j <= 2: U += q
+    return H, D, A, 1 - U
+
+
+def fit_lambdas(pH, pD, pA, pO):
+    """Nájde očakávané góly domácich a hostí, ktoré najlepšie sedia na pravdepodobnosti z kurzov."""
+    def err(lh, la):
+        H, D, A, O = poisson_probs(lh, la)
+        e = (H - pH) ** 2 + (D - pD) ** 2 + (A - pA) ** 2
+        if pO is not None:
+            e += (O - pO) ** 2
+        return e
+    best = min(((err(h / 10, a / 10), h / 10, a / 10) for h in range(2, 40) for a in range(2, 40)))
+    _, bh, ba = best
+    best = min(((err(bh + i / 100, ba + j / 100), bh + i / 100, ba + j / 100) for i in range(-10, 11) for j in range(-10, 11)
+                if bh + i / 100 > 0.05 and ba + j / 100 > 0.05))
+    return best[1], best[2]
+
+
+def odds_lambdas(odds, teams):
+    """Pre každý zápas s kurzami vráti {(domáci_id, hostia_id): (λ domácich, λ hostí, pH, pD, pA)}."""
+    if not odds:
+        return {}
+    def tid(name):
+        n = name.lower()
+        for t in teams.values():
+            key = ALIAS.get(t["name"], t["name"].lower())
+            if key in n:
+                return t["id"]
+        return None
+    out = {}
+    for ev in odds.get("zapasy", []):
+        h, a = tid(ev.get("home_team", "")), tid(ev.get("away_team", ""))
+        if not h or not a:
+            continue
+        ps, overs = [], []
+        for bk in ev.get("bookmakers", []):
+            for mk in bk.get("markets", []):
+                if mk["key"] == "h2h":
+                    pr = {o["name"]: 1 / o["price"] for o in mk["outcomes"] if o.get("price")}
+                    if len(pr) == 3:
+                        tot = sum(pr.values())        # odstránime maržu kancelárie
+                        ps.append((pr.get(ev["home_team"], 0) / tot, pr.get("Draw", 0) / tot, pr.get(ev["away_team"], 0) / tot))
+                elif mk["key"] == "totals":
+                    o = {x["name"]: 1 / x["price"] for x in mk["outcomes"] if x.get("point") == 2.5 and x.get("price")}
+                    if "Over" in o and "Under" in o:
+                        overs.append(o["Over"] / (o["Over"] + o["Under"]))
+        if not ps:
+            continue
+        pH = sum(x[0] for x in ps) / len(ps); pD = sum(x[1] for x in ps) / len(ps); pA = sum(x[2] for x in ps) / len(ps)
+        pO = sum(overs) / len(overs) if overs else None
+        lh, la = fit_lambdas(pH, pD, pA, pO)
+        out[(h, a)] = (lh, la, pH, pD, pA)
+    return out
+
+
 def main():
     boot = get("bootstrap-static/")
     fixtures = get("fixtures/")
@@ -81,6 +184,18 @@ def main():
     att = {t: (gf[t] + K * avg) / (played[t] + K) / avg for t in teams}   # 1.0 = priemer, viac = lepsi utok
     leak = {t: (ga[t] + K * avg) / (played[t] + K) / avg for t in teams}  # 1.0 = priemer, viac = horsia obrana
 
+    odds = odds_fetch()
+    OL = odds_lambdas(odds, teams)
+
+    def match_lambdas(home_id, away_id):
+        """Očakávané góly (domáci, hostia): model z výsledkov, zmiešaný s kurzami, ak sú."""
+        mh = avg * att[home_id] * leak[away_id] * 1.08
+        ma = avg * att[away_id] * leak[home_id] * 0.92
+        if (home_id, away_id) in OL:
+            lh, la = OL[(home_id, away_id)][:2]
+            return ODDS_WEIGHT * lh + (1 - ODDS_WEIGHT) * mh, ODDS_WEIGHT * la + (1 - ODDS_WEIGHT) * ma, True
+        return mh, ma, False
+
     def player_xpts(p, gw, first_gw):
         pos = p["element_type"]
         tid = p["team"]
@@ -113,11 +228,9 @@ def main():
 
         total = 0.0
         for opp, home, _diff in team_fixtures(tid, gw):
-            atk_f = att[tid] * leak[opp]                    # ocakavane goly timu vs. priemer
-            lam_against = avg * att[opp] * leak[tid]        # ocakavane inkasovane goly
-            if home:
-                atk_f *= 1.08
-                lam_against *= 0.92
+            lh, la, _ = match_lambdas(tid, opp) if home else match_lambdas(opp, tid)
+            lam_for, lam_against = (lh, la) if home else (la, lh)
+            atk_f = lam_for / avg                           # ocakavane goly timu vs. priemer (domace prostredie uz zapocitane)
             pts = 2 * p60 + 1 * (p_play - p60)              # body za odohrane minuty
             pts += p60 * GOAL_PTS[pos] * xg90 * atk_f       # goly
             pts += p60 * 3 * xa90 * atk_f                   # asistencie
@@ -376,6 +489,16 @@ def main():
         if fh["kola"]:
             fh["odporucane"] = max(fh["kola"], key=lambda r: r["zisk"])["kolo"]
 
+    zapasy = []
+    for fx_ in sorted(fx_by_gw.get(next_gw, []), key=lambda x: x.get("kickoff_time") or ""):
+        h, a = fx_["team_h"], fx_["team_a"]
+        lh, la, z = match_lambdas(h, a)
+        pH, pD, pA, _ = poisson_probs(lh, la)
+        zapasy.append({"domaci": teams[h]["short_name"], "hostia": teams[a]["short_name"], "domaci_cele": teams[h]["name"], "hostia_cele": teams[a]["name"],
+                       "cas": fx_.get("kickoff_time"), "gol_d": round(lh, 2), "gol_h": round(la, 2),
+                       "vyhra_d": round(pH, 3), "remiza": round(pD, 3), "vyhra_h": round(pA, 3),
+                       "cs_d": round(math.exp(-la), 3), "cs_h": round(math.exp(-lh), 3), "kurzy": z})
+
     top = {}
     for pos, name in POS.items():
         c = [p for p in players if p["element_type"] == pos and p.get("status") == "a"]
@@ -394,6 +517,9 @@ def main():
         "transfery": top_tr,
         "chipy": chips,
         "free_hit": fh,
+        "zapasy": zapasy,
+        "kurzy": {"zapasov": len(OL), "stiahnute": odds["stiahnute"] if odds else None,
+                  "zostava": odds.get("zostava_poziadaviek") if odds else None},
         "top": top,
     }
     with open("data.json", "w", encoding="utf-8") as fh:
