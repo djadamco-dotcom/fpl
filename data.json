@@ -1,5 +1,5 @@
 {
- "vygenerovane": "2026-12-20 01:20 UTC",
+ "vygenerovane": "2026-12-20 01:30 UTC",
  "kolo": 17,
  "uzavierka": "2026-12-26T11:00:00Z",
  "horizont": [
@@ -12,7 +12,7 @@
  "tim": {
   "nazov": "Rovinka FC",
   "body": 849,
-  "poradie": 4304118,
+  "poradie": 4304117,
   "banka": 0.8,
   "zostava_z_kola": 16
  },
@@ -77,7 +77,8 @@
   "goly": 15,
   "asist": 0,
   "cs": 4,
-  "minuty": 1429
+  "minuty": 1429,
+  "ai": null
  },
  "vicekapitan": {
   "id": 366,
@@ -140,7 +141,8 @@
   "goly": 3,
   "asist": 8,
   "cs": 6,
-  "minuty": 1321
+  "minuty": 1321,
+  "ai": null
  },
  "zostava": [
   {
@@ -204,7 +206,8 @@
    "goly": 0,
    "asist": 0,
    "cs": 9,
-   "minuty": 1350
+   "minuty": 1350,
+   "ai": null
   },
   {
    "id": 504,
@@ -267,7 +270,8 @@
    "goly": 1,
    "asist": 2,
    "cs": 9,
-   "minuty": 1290
+   "minuty": 1290,
+   "ai": null
   },
   {
    "id": 330,
@@ -330,7 +334,8 @@
    "goly": 2,
    "asist": 1,
    "cs": 9,
-   "minuty": 1255
+   "minuty": 1255,
+   "ai": null
   },
   {
    "id": 391,
@@ -393,7 +398,8 @@
    "goly": 1,
    "asist": 7,
    "cs": 3,
-   "minuty": 1096
+   "minuty": 1096,
+   "ai": null
   },
   {
    "id": 366,
@@ -456,7 +462,8 @@
    "goly": 3,
    "asist": 8,
    "cs": 6,
-   "minuty": 1321
+   "minuty": 1321,
+   "ai": null
   },
   {
    "id": 480,
@@ -519,7 +526,8 @@
    "goly": 3,
    "asist": 4,
    "cs": 2,
-   "minuty": 1260
+   "minuty": 1260,
+   "ai": null
   },
   {
    "id": 183,
@@ -582,7 +590,8 @@
    "goly": 4,
    "asist": 3,
    "cs": 3,
-   "minuty": 1215
+   "minuty": 1215,
+   "ai": null
   },
   {
    "id": 236,
@@ -645,7 +654,8 @@
    "goly": 4,
    "asist": 2,
    "cs": 4,
-   "minuty": 1321
+   "minuty": 1321,
+   "ai": null
   },
   {
    "id": 411,
@@ -708,7 +718,8 @@
    "goly": 15,
    "asist": 0,
    "cs": 4,
-   "minuty": 1429
+   "minuty": 1429,
+   "ai": null
   },
   {
    "id": 346,
@@ -771,7 +782,8 @@
    "goly": 9,
    "asist": 2,
    "cs": 8,
-   "minuty": 1389
+   "minuty": 1389,
+   "ai": null
   },
   {
    "id": 26,
@@ -834,7 +846,8 @@
    "goly": 5,
    "asist": 1,
    "cs": 6,
-   "minuty": 1057
+   "minuty": 1057,
+   "ai": null
   }
  ],
  "zostava_xp": 60.16,
@@ -900,7 +913,8 @@
    "goly": 0,
    "asist": 0,
    "cs": 4,
-   "minuty": 1350
+   "minuty": 1350,
+   "ai": null
   },
   {
    "id": 61,
@@ -963,7 +977,8 @@
    "goly": 0,
    "asist": 1,
    "cs": 5,
-   "minuty": 1433
+   "minuty": 1433,
+   "ai": null
   },
   {
    "id": 369,
@@ -1026,7 +1041,8 @@
    "goly": 1,
    "asist": 1,
    "cs": 1,
-   "minuty": 435
+   "minuty": 435,
+   "ai": null
   },
   {
    "id": 579,
@@ -1089,7 +1105,8 @@
    "goly": 0,
    "asist": 0,
    "cs": 7,
-   "minuty": 1109
+   "minuty": 1109,
+   "ai": null
   }
  ],
  "transfery": [
@@ -1155,7 +1172,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 1,
-    "minuty": 435
+    "minuty": 435,
+    "ai": null
    },
    "dnu": {
     "id": 453,
@@ -1218,7 +1236,8 @@
     "goly": 8,
     "asist": 4,
     "cs": 4,
-    "minuty": 1411
+    "minuty": 1411,
+    "ai": null
    },
    "zisk": 18.84
   },
@@ -1284,7 +1303,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 1,
-    "minuty": 435
+    "minuty": 435,
+    "ai": null
    },
    "dnu": {
     "id": 124,
@@ -1347,7 +1367,8 @@
     "goly": 5,
     "asist": 6,
     "cs": 9,
-    "minuty": 1330
+    "minuty": 1330,
+    "ai": null
    },
    "zisk": 17.63
   },
@@ -1413,7 +1434,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 1,
-    "minuty": 435
+    "minuty": 435,
+    "ai": null
    },
    "dnu": {
     "id": 86,
@@ -1476,7 +1498,8 @@
     "goly": 5,
     "asist": 1,
     "cs": 6,
-    "minuty": 1217
+    "minuty": 1217,
+    "ai": null
    },
    "zisk": 16.4
   },
@@ -1542,7 +1565,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 1,
-    "minuty": 435
+    "minuty": 435,
+    "ai": null
    },
    "dnu": {
     "id": 95,
@@ -1605,7 +1629,8 @@
     "goly": 3,
     "asist": 5,
     "cs": 5,
-    "minuty": 893
+    "minuty": 893,
+    "ai": null
    },
    "zisk": 16.12
   },
@@ -1671,7 +1696,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 7,
-    "minuty": 1109
+    "minuty": 1109,
+    "ai": null
    },
    "dnu": {
     "id": 115,
@@ -1734,7 +1760,8 @@
     "goly": 2,
     "asist": 4,
     "cs": 9,
-    "minuty": 1228
+    "minuty": 1228,
+    "ai": null
    },
    "zisk": 14.72
   },
@@ -1800,7 +1827,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 1,
-    "minuty": 435
+    "minuty": 435,
+    "ai": null
    },
    "dnu": {
     "id": 156,
@@ -1863,7 +1891,8 @@
     "goly": 3,
     "asist": 6,
     "cs": 3,
-    "minuty": 1116
+    "minuty": 1116,
+    "ai": null
    },
    "zisk": 13.64
   },
@@ -1929,7 +1958,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 7,
-    "minuty": 1109
+    "minuty": 1109,
+    "ai": null
    },
    "dnu": {
     "id": 566,
@@ -1992,7 +2022,8 @@
     "goly": 1,
     "asist": 0,
     "cs": 5,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    "zisk": 13.02
   },
@@ -2058,7 +2089,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 1,
-    "minuty": 435
+    "minuty": 435,
+    "ai": null
    },
    "dnu": {
     "id": 53,
@@ -2121,22 +2153,25 @@
     "goly": 3,
     "asist": 5,
     "cs": 2,
-    "minuty": 794
+    "minuty": 794,
+    "ai": null
    },
    "zisk": 12.52
   }
  ],
  "plan": {
   "volne": 2,
-  "body": 322.8,
-  "bez_prestupov": 291.5,
-  "zisk": 31.3,
+  "free_hit_kolo": 19,
+  "body": 327.5,
+  "bez_prestupov": 304.8,
+  "zisk": 22.8,
   "kola": [
    {
     "kolo": 17,
     "volne": 2,
     "hit": 0,
-    "body": 62.5,
+    "body": 62.3,
+    "free_hit": false,
     "prestupy": [
      {
       "von": {
@@ -2200,70 +2235,72 @@
        "goly": 1,
        "asist": 1,
        "cs": 1,
-       "minuty": 435
+       "minuty": 435,
+       "ai": null
       },
       "dnu": {
-       "id": 86,
-       "meno": "Lewis-Potter",
-       "tim": "BRE",
+       "id": 453,
+       "meno": "Barnes",
+       "tim": "NEW",
        "poz": "MID",
-       "cena": 5.7,
-       "xp1": 5.24,
-       "xpH": 25.96,
-       "forma": 5.7,
-       "vlastnictvo": 4.0,
+       "cena": 6.5,
+       "xp1": 5.31,
+       "xpH": 28.4,
+       "forma": 9.0,
+       "vlastnictvo": 23.5,
        "stav": "a",
        "sprava": "",
        "zapasy": [
-        "IPS(V)",
-        "COV(V)",
-        "CRY(D)"
+        "MCI(D)",
+        "NFO(D)",
+        "CHE(V)"
        ],
        "fx": [
         {
          "kolo": 17,
-         "super": "IPS",
-         "doma": false,
-         "fdr": 2
+         "super": "MCI",
+         "doma": true,
+         "fdr": 4
         },
         {
          "kolo": 18,
-         "super": "COV",
-         "doma": false,
+         "super": "NFO",
+         "doma": true,
          "fdr": 2
         },
         {
          "kolo": 19,
-         "super": "CRY",
-         "doma": true,
-         "fdr": 2
+         "super": "CHE",
+         "doma": false,
+         "fdr": 4
         },
         {
          "kolo": 20,
-         "super": "ARS",
+         "super": "MUN",
          "doma": false,
-         "fdr": 5
+         "fdr": 3
         },
         {
          "kolo": 21,
-         "super": "BHA",
+         "super": "FUL",
          "doma": true,
-         "fdr": 4
+         "fdr": 2
         }
        ],
        "xp": [
-        5.24,
-        5.6,
-        6.14,
-        4.42,
-        4.56
+        5.31,
+        5.71,
+        5.66,
+        6.01,
+        5.71
        ],
-       "meno_cele": "Keane Lewis-Potter",
-       "body": 73,
-       "goly": 5,
-       "asist": 1,
-       "cs": 6,
-       "minuty": 1217
+       "meno_cele": "Harvey Barnes",
+       "body": 98,
+       "goly": 8,
+       "asist": 4,
+       "cs": 4,
+       "minuty": 1411,
+       "ai": null
       }
      },
      {
@@ -2328,154 +2365,19 @@
        "goly": 0,
        "asist": 0,
        "cs": 7,
-       "minuty": 1109
+       "minuty": 1109,
+       "ai": null
       },
       "dnu": {
-       "id": 115,
-       "meno": "De Cuyper",
-       "tim": "BHA",
-       "poz": "DEF",
-       "cena": 5.8,
-       "xp1": 5.11,
-       "xpH": 27.0,
-       "forma": 2.7,
-       "vlastnictvo": 54.2,
-       "stav": "a",
-       "sprava": "",
-       "zapasy": [
-        "FUL(V)",
-        "TOT(V)",
-        "MUN(D)"
-       ],
-       "fx": [
-        {
-         "kolo": 17,
-         "super": "FUL",
-         "doma": false,
-         "fdr": 2
-        },
-        {
-         "kolo": 18,
-         "super": "TOT",
-         "doma": false,
-         "fdr": 3
-        },
-        {
-         "kolo": 19,
-         "super": "MUN",
-         "doma": true,
-         "fdr": 2
-        },
-        {
-         "kolo": 20,
-         "super": "BOU",
-         "doma": true,
-         "fdr": 3
-        },
-        {
-         "kolo": 21,
-         "super": "BRE",
-         "doma": false,
-         "fdr": 4
-        }
-       ],
-       "xp": [
-        5.11,
-        5.02,
-        6.78,
-        5.78,
-        4.31
-       ],
-       "meno_cele": "Maxim De Cuyper",
-       "body": 91,
-       "goly": 2,
-       "asist": 4,
-       "cs": 9,
-       "minuty": 1228
-      }
-     }
-    ]
-   },
-   {
-    "kolo": 18,
-    "volne": 1,
-    "hit": 0,
-    "body": 61.8,
-    "prestupy": [
-     {
-      "von": {
-       "id": 236,
-       "meno": "Dewsbury-Hall",
-       "tim": "EVE",
-       "poz": "MID",
-       "cena": 6.7,
-       "xp1": 4.51,
-       "xpH": 21.02,
-       "forma": 3.5,
-       "vlastnictvo": 6.9,
-       "stav": "a",
-       "sprava": "",
-       "zapasy": [
-        "SUN(D)",
-        "MCI(D)",
-        "LEE(V)"
-       ],
-       "fx": [
-        {
-         "kolo": 17,
-         "super": "SUN",
-         "doma": true,
-         "fdr": 2
-        },
-        {
-         "kolo": 18,
-         "super": "MCI",
-         "doma": true,
-         "fdr": 4
-        },
-        {
-         "kolo": 19,
-         "super": "LEE",
-         "doma": false,
-         "fdr": 4
-        },
-        {
-         "kolo": 20,
-         "super": "AVL",
-         "doma": true,
-         "fdr": 3
-        },
-        {
-         "kolo": 21,
-         "super": "COV",
-         "doma": false,
-         "fdr": 2
-        }
-       ],
-       "xp": [
-        4.51,
-        4.11,
-        3.64,
-        4.27,
-        4.49
-       ],
-       "meno_cele": "Kiernan Dewsbury-Hall",
-       "body": 71,
-       "goly": 4,
-       "asist": 2,
-       "cs": 4,
-       "minuty": 1321
-      },
-      "dnu": {
-       "id": 68,
-       "meno": "Tavernier",
+       "id": 566,
+       "meno": "Silva",
        "tim": "BOU",
-       "poz": "MID",
-       "cena": 6.9,
-       "xp1": 4.96,
-       "xpH": 27.46,
-       "forma": 4.3,
-       "vlastnictvo": 37.4,
+       "poz": "DEF",
+       "cena": 5.3,
+       "xp1": 4.81,
+       "xpH": 25.3,
+       "forma": 5.7,
+       "vlastnictvo": 7.4,
        "stav": "a",
        "sprava": "",
        "zapasy": [
@@ -2516,27 +2418,29 @@
         }
        ],
        "xp": [
-        4.96,
-        6.16,
-        5.63,
-        4.37,
-        6.34
+        4.81,
+        5.4,
+        5.07,
+        4.21,
+        5.81
        ],
-       "meno_cele": "Marcus Tavernier",
-       "body": 84,
-       "goly": 6,
-       "asist": 1,
+       "meno_cele": "António João Pereira de Albuquerque Tavares da Silva",
+       "body": 74,
+       "goly": 1,
+       "asist": 0,
        "cs": 5,
-       "minuty": 1274
+       "minuty": 1440,
+       "ai": null
       }
      }
     ]
    },
    {
-    "kolo": 19,
+    "kolo": 18,
     "volne": 1,
     "hit": 0,
-    "body": 68.5,
+    "body": 62.2,
+    "free_hit": false,
     "prestupy": [
      {
       "von": {
@@ -2600,79 +2504,90 @@
        "goly": 3,
        "asist": 4,
        "cs": 2,
-       "minuty": 1260
+       "minuty": 1260,
+       "ai": null
       },
       "dnu": {
-       "id": 453,
-       "meno": "Barnes",
-       "tim": "NEW",
+       "id": 68,
+       "meno": "Tavernier",
+       "tim": "BOU",
        "poz": "MID",
-       "cena": 6.5,
-       "xp1": 5.31,
-       "xpH": 28.4,
-       "forma": 9.0,
-       "vlastnictvo": 23.5,
+       "cena": 6.9,
+       "xp1": 4.96,
+       "xpH": 27.46,
+       "forma": 4.3,
+       "vlastnictvo": 37.4,
        "stav": "a",
        "sprava": "",
        "zapasy": [
-        "MCI(D)",
-        "NFO(D)",
-        "CHE(V)"
+        "TOT(V)",
+        "CRY(V)",
+        "AVL(D)"
        ],
        "fx": [
         {
          "kolo": 17,
-         "super": "MCI",
-         "doma": true,
-         "fdr": 4
-        },
-        {
-         "kolo": 18,
-         "super": "NFO",
-         "doma": true,
-         "fdr": 2
-        },
-        {
-         "kolo": 19,
-         "super": "CHE",
-         "doma": false,
-         "fdr": 4
-        },
-        {
-         "kolo": 20,
-         "super": "MUN",
+         "super": "TOT",
          "doma": false,
          "fdr": 3
         },
         {
+         "kolo": 18,
+         "super": "CRY",
+         "doma": false,
+         "fdr": 2
+        },
+        {
+         "kolo": 19,
+         "super": "AVL",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 20,
+         "super": "BHA",
+         "doma": false,
+         "fdr": 4
+        },
+        {
          "kolo": 21,
-         "super": "FUL",
+         "super": "IPS",
          "doma": true,
          "fdr": 2
         }
        ],
        "xp": [
-        5.31,
-        5.71,
-        5.66,
-        6.01,
-        5.71
+        4.96,
+        6.16,
+        5.63,
+        4.37,
+        6.34
        ],
-       "meno_cele": "Harvey Barnes",
-       "body": 98,
-       "goly": 8,
-       "asist": 4,
-       "cs": 4,
-       "minuty": 1411
+       "meno_cele": "Marcus Tavernier",
+       "body": 84,
+       "goly": 6,
+       "asist": 1,
+       "cs": 5,
+       "minuty": 1274,
+       "ai": null
       }
      }
     ]
    },
    {
+    "kolo": 19,
+    "volne": 1,
+    "hit": 0,
+    "body": 73.7,
+    "free_hit": true,
+    "prestupy": []
+   },
+   {
     "kolo": 20,
     "volne": 1,
     "hit": 0,
-    "body": 62.1,
+    "body": 60.3,
+    "free_hit": false,
     "prestupy": [
      {
       "von": {
@@ -2736,7 +2651,8 @@
        "goly": 5,
        "asist": 1,
        "cs": 6,
-       "minuty": 1057
+       "minuty": 1057,
+       "ai": null
       },
       "dnu": {
        "id": 166,
@@ -2799,7 +2715,8 @@
        "goly": 9,
        "asist": 2,
        "cs": 4,
-       "minuty": 1098
+       "minuty": 1098,
+       "ai": null
       }
      }
     ]
@@ -2808,7 +2725,8 @@
     "kolo": 21,
     "volne": 1,
     "hit": 0,
-    "body": 67.9,
+    "body": 69.1,
+    "free_hit": false,
     "prestupy": [
      {
       "von": {
@@ -2872,18 +2790,19 @@
        "goly": 0,
        "asist": 1,
        "cs": 5,
-       "minuty": 1433
+       "minuty": 1433,
+       "ai": null
       },
       "dnu": {
-       "id": 566,
-       "meno": "Silva",
+       "id": 60,
+       "meno": "Hill",
        "tim": "BOU",
        "poz": "DEF",
-       "cena": 5.3,
+       "cena": 5.9,
        "xp1": 4.81,
-       "xpH": 25.3,
-       "forma": 5.7,
-       "vlastnictvo": 7.4,
+       "xpH": 24.72,
+       "forma": 6.7,
+       "vlastnictvo": 13.1,
        "stav": "a",
        "sprava": "",
        "zapasy": [
@@ -2925,17 +2844,18 @@
        ],
        "xp": [
         4.81,
-        5.4,
-        5.07,
-        4.21,
-        5.81
+        5.15,
+        4.92,
+        4.31,
+        5.53
        ],
-       "meno_cele": "António João Pereira de Albuquerque Tavares da Silva",
-       "body": 74,
+       "meno_cele": "James Hill",
+       "body": 82,
        "goly": 1,
-       "asist": 0,
+       "asist": 2,
        "cs": 5,
-       "minuty": 1440
+       "minuty": 1440,
+       "ai": null
       }
      }
     ]
@@ -3074,6 +2994,7 @@
       "asist": 0,
       "cs": 6,
       "minuty": 1440,
+      "ai": null,
       "xk": 4.34
      },
      {
@@ -3138,6 +3059,7 @@
       "asist": 4,
       "cs": 9,
       "minuty": 1228,
+      "ai": null,
       "xk": 5.11
      },
      {
@@ -3202,6 +3124,7 @@
       "asist": 0,
       "cs": 7,
       "minuty": 1350,
+      "ai": null,
       "xk": 4.82
      },
      {
@@ -3266,6 +3189,7 @@
       "asist": 2,
       "cs": 5,
       "minuty": 1440,
+      "ai": null,
       "xk": 4.81
      },
      {
@@ -3330,6 +3254,7 @@
       "asist": 1,
       "cs": 7,
       "minuty": 1211,
+      "ai": null,
       "xk": 6.02
      },
      {
@@ -3394,6 +3319,7 @@
       "asist": 8,
       "cs": 6,
       "minuty": 1321,
+      "ai": null,
       "xk": 5.73
      },
      {
@@ -3458,6 +3384,7 @@
       "asist": 4,
       "cs": 4,
       "minuty": 1411,
+      "ai": null,
       "xk": 5.31
      },
      {
@@ -3522,6 +3449,7 @@
       "asist": 6,
       "cs": 9,
       "minuty": 1330,
+      "ai": null,
       "xk": 5.28
      },
      {
@@ -3586,6 +3514,7 @@
       "asist": 0,
       "cs": 4,
       "minuty": 1429,
+      "ai": null,
       "xk": 7.2
      },
      {
@@ -3650,6 +3579,7 @@
       "asist": 2,
       "cs": 8,
       "minuty": 1389,
+      "ai": null,
       "xk": 5.46
      },
      {
@@ -3714,6 +3644,7 @@
       "asist": 1,
       "cs": 7,
       "minuty": 1229,
+      "ai": null,
       "xk": 5.24
      }
     ],
@@ -3779,7 +3710,8 @@
       "goly": 0,
       "asist": 0,
       "cs": 0,
-      "minuty": 0
+      "minuty": 0,
+      "ai": null
      },
      {
       "id": 175,
@@ -3842,7 +3774,8 @@
       "goly": 0,
       "asist": 1,
       "cs": 1,
-      "minuty": 1322
+      "minuty": 1322,
+      "ai": null
      },
      {
       "id": 259,
@@ -3905,7 +3838,8 @@
       "goly": 0,
       "asist": 0,
       "cs": 0,
-      "minuty": 1305
+      "minuty": 1305,
+      "ai": null
      },
      {
       "id": 51,
@@ -3968,7 +3902,8 @@
       "goly": 0,
       "asist": 0,
       "cs": 1,
-      "minuty": 316
+      "minuty": 316,
+      "ai": null
      }
     ],
     "zapasov": 10
@@ -4043,6 +3978,7 @@
       "asist": 0,
       "cs": 6,
       "minuty": 1440,
+      "ai": null,
       "xk": 5.21
      },
      {
@@ -4107,6 +4043,7 @@
       "asist": 0,
       "cs": 5,
       "minuty": 1440,
+      "ai": null,
       "xk": 5.4
      },
      {
@@ -4171,6 +4108,7 @@
       "asist": 2,
       "cs": 5,
       "minuty": 1440,
+      "ai": null,
       "xk": 5.15
      },
      {
@@ -4235,6 +4173,7 @@
       "asist": 4,
       "cs": 9,
       "minuty": 1228,
+      "ai": null,
       "xk": 5.02
      },
      {
@@ -4299,6 +4238,7 @@
       "asist": 1,
       "cs": 5,
       "minuty": 1274,
+      "ai": null,
       "xk": 6.16
      },
      {
@@ -4363,6 +4303,7 @@
       "asist": 4,
       "cs": 4,
       "minuty": 1411,
+      "ai": null,
       "xk": 5.71
      },
      {
@@ -4427,6 +4368,7 @@
       "asist": 1,
       "cs": 6,
       "minuty": 1217,
+      "ai": null,
       "xk": 5.6
      },
      {
@@ -4491,6 +4433,7 @@
       "asist": 5,
       "cs": 5,
       "minuty": 893,
+      "ai": null,
       "xk": 5.51
      },
      {
@@ -4555,6 +4498,7 @@
       "asist": 8,
       "cs": 6,
       "minuty": 1321,
+      "ai": null,
       "xk": 5.28
      },
      {
@@ -4619,6 +4563,7 @@
       "asist": 0,
       "cs": 4,
       "minuty": 1429,
+      "ai": null,
       "xk": 7.14
      },
      {
@@ -4683,6 +4628,7 @@
       "asist": 2,
       "cs": 4,
       "minuty": 1098,
+      "ai": null,
       "xk": 4.97
      }
     ],
@@ -4748,7 +4694,8 @@
       "goly": 0,
       "asist": 0,
       "cs": 0,
-      "minuty": 0
+      "minuty": 0,
+      "ai": null
      },
      {
       "id": 175,
@@ -4811,7 +4758,8 @@
       "goly": 0,
       "asist": 1,
       "cs": 1,
-      "minuty": 1322
+      "minuty": 1322,
+      "ai": null
      },
      {
       "id": 259,
@@ -4874,7 +4822,8 @@
       "goly": 0,
       "asist": 0,
       "cs": 0,
-      "minuty": 1305
+      "minuty": 1305,
+      "ai": null
      },
      {
       "id": 272,
@@ -4937,7 +4886,8 @@
       "goly": 0,
       "asist": 0,
       "cs": 0,
-      "minuty": 0
+      "minuty": 0,
+      "ai": null
      }
     ],
     "zapasov": 10
@@ -5012,6 +4962,7 @@
       "asist": 0,
       "cs": 6,
       "minuty": 1440,
+      "ai": null,
       "xk": 5.48
      },
      {
@@ -5076,6 +5027,7 @@
       "asist": 4,
       "cs": 9,
       "minuty": 1228,
+      "ai": null,
       "xk": 6.78
      },
      {
@@ -5140,6 +5092,7 @@
       "asist": 0,
       "cs": 5,
       "minuty": 1440,
+      "ai": null,
       "xk": 5.07
      },
      {
@@ -5204,6 +5157,7 @@
       "asist": 0,
       "cs": 7,
       "minuty": 1350,
+      "ai": null,
       "xk": 5.14
      },
      {
@@ -5268,6 +5222,7 @@
       "asist": 6,
       "cs": 9,
       "minuty": 1330,
+      "ai": null,
       "xk": 6.73
      },
      {
@@ -5332,6 +5287,7 @@
       "asist": 8,
       "cs": 6,
       "minuty": 1321,
+      "ai": null,
       "xk": 6.35
      },
      {
@@ -5396,6 +5352,7 @@
       "asist": 1,
       "cs": 7,
       "minuty": 1211,
+      "ai": null,
       "xk": 6.24
      },
      {
@@ -5460,6 +5417,7 @@
       "asist": 1,
       "cs": 6,
       "minuty": 1217,
+      "ai": null,
       "xk": 6.14
      },
      {
@@ -5524,6 +5482,7 @@
       "asist": 5,
       "cs": 5,
       "minuty": 893,
+      "ai": null,
       "xk": 6.01
      },
      {
@@ -5588,6 +5547,7 @@
       "asist": 0,
       "cs": 4,
       "minuty": 1429,
+      "ai": null,
       "xk": 6.91
      },
      {
@@ -5652,6 +5612,7 @@
       "asist": 1,
       "cs": 7,
       "minuty": 1229,
+      "ai": null,
       "xk": 5.97
      }
     ],
@@ -5717,7 +5678,8 @@
       "goly": 0,
       "asist": 0,
       "cs": 0,
-      "minuty": 0
+      "minuty": 0,
+      "ai": null
      },
      {
       "id": 175,
@@ -5780,7 +5742,8 @@
       "goly": 0,
       "asist": 1,
       "cs": 1,
-      "minuty": 1322
+      "minuty": 1322,
+      "ai": null
      },
      {
       "id": 259,
@@ -5843,7 +5806,8 @@
       "goly": 0,
       "asist": 0,
       "cs": 0,
-      "minuty": 1305
+      "minuty": 1305,
+      "ai": null
      },
      {
       "id": 272,
@@ -5906,7 +5870,8 @@
       "goly": 0,
       "asist": 0,
       "cs": 0,
-      "minuty": 0
+      "minuty": 0,
+      "ai": null
      }
     ],
     "zapasov": 10
@@ -5974,7 +5939,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 7,
-    "minuty": 1329
+    "minuty": 1329,
+    "ai": null
    },
    {
     "id": 2,
@@ -6037,7 +6003,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 20
+    "minuty": 20,
+    "ai": null
    },
    {
     "id": 3,
@@ -6100,7 +6067,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 4,
@@ -6163,7 +6131,8 @@
     "goly": 2,
     "asist": 0,
     "cs": 7,
-    "minuty": 1350
+    "minuty": 1350,
+    "ai": null
    },
    {
     "id": 8,
@@ -6226,7 +6195,8 @@
     "goly": 1,
     "asist": 3,
     "cs": 6,
-    "minuty": 1032
+    "minuty": 1032,
+    "ai": null
    },
    {
     "id": 13,
@@ -6289,7 +6259,8 @@
     "goly": 0,
     "asist": 6,
     "cs": 7,
-    "minuty": 1121
+    "minuty": 1121,
+    "ai": null
    },
    {
     "id": 15,
@@ -6352,7 +6323,8 @@
     "goly": 5,
     "asist": 1,
     "cs": 7,
-    "minuty": 1211
+    "minuty": 1211,
+    "ai": null
    },
    {
     "id": 25,
@@ -6415,7 +6387,8 @@
     "goly": 0,
     "asist": 1,
     "cs": 2,
-    "minuty": 334
+    "minuty": 334,
+    "ai": null
    },
    {
     "id": 26,
@@ -6478,7 +6451,8 @@
     "goly": 5,
     "asist": 1,
     "cs": 6,
-    "minuty": 1057
+    "minuty": 1057,
+    "ai": null
    },
    {
     "id": 28,
@@ -6541,7 +6515,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 2,
-    "minuty": 974
+    "minuty": 974,
+    "ai": null
    },
    {
     "id": 29,
@@ -6604,7 +6579,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 90
+    "minuty": 90,
+    "ai": null
    },
    {
     "id": 31,
@@ -6667,7 +6643,8 @@
     "goly": 1,
     "asist": 0,
     "cs": 5,
-    "minuty": 1001
+    "minuty": 1001,
+    "ai": null
    },
    {
     "id": 40,
@@ -6730,7 +6707,8 @@
     "goly": 6,
     "asist": 2,
     "cs": 3,
-    "minuty": 1330
+    "minuty": 1330,
+    "ai": null
    },
    {
     "id": 43,
@@ -6793,7 +6771,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 0,
-    "minuty": 1025
+    "minuty": 1025,
+    "ai": null
    },
    {
     "id": 45,
@@ -6856,7 +6835,8 @@
     "goly": 2,
     "asist": 5,
     "cs": 3,
-    "minuty": 1154
+    "minuty": 1154,
+    "ai": null
    },
    {
     "id": 50,
@@ -6919,7 +6899,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 51,
@@ -6982,7 +6963,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 1,
-    "minuty": 316
+    "minuty": 316,
+    "ai": null
    },
    {
     "id": 53,
@@ -7045,7 +7027,8 @@
     "goly": 3,
     "asist": 5,
     "cs": 2,
-    "minuty": 794
+    "minuty": 794,
+    "ai": null
    },
    {
     "id": 57,
@@ -7108,7 +7091,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 5,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 58,
@@ -7171,7 +7155,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 60,
@@ -7234,7 +7219,8 @@
     "goly": 1,
     "asist": 2,
     "cs": 5,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 61,
@@ -7297,7 +7283,8 @@
     "goly": 0,
     "asist": 1,
     "cs": 5,
-    "minuty": 1433
+    "minuty": 1433,
+    "ai": null
    },
    {
     "id": 67,
@@ -7360,7 +7347,8 @@
     "goly": 1,
     "asist": 0,
     "cs": 5,
-    "minuty": 1285
+    "minuty": 1285,
+    "ai": null
    },
    {
     "id": 68,
@@ -7423,7 +7411,8 @@
     "goly": 6,
     "asist": 1,
     "cs": 5,
-    "minuty": 1274
+    "minuty": 1274,
+    "ai": null
    },
    {
     "id": 70,
@@ -7486,7 +7475,8 @@
     "goly": 3,
     "asist": 3,
     "cs": 6,
-    "minuty": 859
+    "minuty": 859,
+    "ai": null
    },
    {
     "id": 79,
@@ -7549,7 +7539,8 @@
     "goly": 6,
     "asist": 5,
     "cs": 8,
-    "minuty": 1314
+    "minuty": 1314,
+    "ai": null
    },
    {
     "id": 83,
@@ -7612,7 +7603,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 57
+    "minuty": 57,
+    "ai": null
    },
    {
     "id": 85,
@@ -7675,7 +7667,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 4,
-    "minuty": 858
+    "minuty": 858,
+    "ai": null
    },
    {
     "id": 86,
@@ -7738,7 +7731,8 @@
     "goly": 5,
     "asist": 1,
     "cs": 6,
-    "minuty": 1217
+    "minuty": 1217,
+    "ai": null
    },
    {
     "id": 87,
@@ -7801,7 +7795,8 @@
     "goly": 2,
     "asist": 0,
     "cs": 5,
-    "minuty": 1350
+    "minuty": 1350,
+    "ai": null
    },
    {
     "id": 88,
@@ -7864,7 +7859,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 6,
-    "minuty": 1281
+    "minuty": 1281,
+    "ai": null
    },
    {
     "id": 94,
@@ -7927,7 +7923,8 @@
     "goly": 4,
     "asist": 2,
     "cs": 3,
-    "minuty": 1007
+    "minuty": 1007,
+    "ai": null
    },
    {
     "id": 95,
@@ -7990,7 +7987,8 @@
     "goly": 3,
     "asist": 5,
     "cs": 5,
-    "minuty": 893
+    "minuty": 893,
+    "ai": null
    },
    {
     "id": 98,
@@ -8053,7 +8051,8 @@
     "goly": 3,
     "asist": 0,
     "cs": 6,
-    "minuty": 1330
+    "minuty": 1330,
+    "ai": null
    },
    {
     "id": 105,
@@ -8116,7 +8115,8 @@
     "goly": 2,
     "asist": 4,
     "cs": 5,
-    "minuty": 963
+    "minuty": 963,
+    "ai": null
    },
    {
     "id": 106,
@@ -8179,7 +8179,8 @@
     "goly": 3,
     "asist": 4,
     "cs": 4,
-    "minuty": 1084
+    "minuty": 1084,
+    "ai": null
    },
    {
     "id": 109,
@@ -8242,7 +8243,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 9,
-    "minuty": 1350
+    "minuty": 1350,
+    "ai": null
    },
    {
     "id": 110,
@@ -8305,7 +8307,8 @@
     "goly": 0,
     "asist": 1,
     "cs": 2,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 111,
@@ -8368,7 +8371,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 112,
@@ -8431,7 +8435,8 @@
     "goly": 2,
     "asist": 0,
     "cs": 6,
-    "minuty": 1305
+    "minuty": 1305,
+    "ai": null
    },
    {
     "id": 113,
@@ -8494,7 +8499,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 6,
-    "minuty": 829
+    "minuty": 829,
+    "ai": null
    },
    {
     "id": 114,
@@ -8557,7 +8563,8 @@
     "goly": 0,
     "asist": 1,
     "cs": 8,
-    "minuty": 973
+    "minuty": 973,
+    "ai": null
    },
    {
     "id": 115,
@@ -8620,7 +8627,8 @@
     "goly": 2,
     "asist": 4,
     "cs": 9,
-    "minuty": 1228
+    "minuty": 1228,
+    "ai": null
    },
    {
     "id": 124,
@@ -8683,7 +8691,8 @@
     "goly": 5,
     "asist": 6,
     "cs": 9,
-    "minuty": 1330
+    "minuty": 1330,
+    "ai": null
    },
    {
     "id": 125,
@@ -8746,7 +8755,8 @@
     "goly": 0,
     "asist": 2,
     "cs": 3,
-    "minuty": 432
+    "minuty": 432,
+    "ai": null
    },
    {
     "id": 127,
@@ -8809,7 +8819,8 @@
     "goly": 2,
     "asist": 5,
     "cs": 10,
-    "minuty": 1265
+    "minuty": 1265,
+    "ai": null
    },
    {
     "id": 129,
@@ -8872,7 +8883,8 @@
     "goly": 3,
     "asist": 1,
     "cs": 9,
-    "minuty": 1014
+    "minuty": 1014,
+    "ai": null
    },
    {
     "id": 134,
@@ -8935,7 +8947,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 136,
@@ -8998,7 +9011,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 1,
-    "minuty": 310
+    "minuty": 310,
+    "ai": null
    },
    {
     "id": 138,
@@ -9061,7 +9075,8 @@
     "goly": 4,
     "asist": 4,
     "cs": 6,
-    "minuty": 915
+    "minuty": 915,
+    "ai": null
    },
    {
     "id": 149,
@@ -9124,7 +9139,8 @@
     "goly": 2,
     "asist": 0,
     "cs": 3,
-    "minuty": 1140
+    "minuty": 1140,
+    "ai": null
    },
    {
     "id": 154,
@@ -9187,7 +9203,8 @@
     "goly": 4,
     "asist": 5,
     "cs": 3,
-    "minuty": 1320
+    "minuty": 1320,
+    "ai": null
    },
    {
     "id": 155,
@@ -9250,7 +9267,8 @@
     "goly": 3,
     "asist": 1,
     "cs": 6,
-    "minuty": 1004
+    "minuty": 1004,
+    "ai": null
    },
    {
     "id": 156,
@@ -9313,7 +9331,8 @@
     "goly": 3,
     "asist": 6,
     "cs": 3,
-    "minuty": 1116
+    "minuty": 1116,
+    "ai": null
    },
    {
     "id": 165,
@@ -9376,7 +9395,8 @@
     "goly": 5,
     "asist": 3,
     "cs": 1,
-    "minuty": 521
+    "minuty": 521,
+    "ai": null
    },
    {
     "id": 166,
@@ -9439,7 +9459,8 @@
     "goly": 9,
     "asist": 2,
     "cs": 4,
-    "minuty": 1098
+    "minuty": 1098,
+    "ai": null
    },
    {
     "id": 167,
@@ -9502,7 +9523,8 @@
     "goly": 4,
     "asist": 2,
     "cs": 1,
-    "minuty": 993
+    "minuty": 993,
+    "ai": null
    },
    {
     "id": 169,
@@ -9565,7 +9587,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 173,
@@ -9628,7 +9651,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 3,
-    "minuty": 1216
+    "minuty": 1216,
+    "ai": null
    },
    {
     "id": 175,
@@ -9691,7 +9715,8 @@
     "goly": 0,
     "asist": 1,
     "cs": 1,
-    "minuty": 1322
+    "minuty": 1322,
+    "ai": null
    },
    {
     "id": 182,
@@ -9754,7 +9779,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 424
+    "minuty": 424,
+    "ai": null
    },
    {
     "id": 183,
@@ -9817,7 +9843,8 @@
     "goly": 4,
     "asist": 3,
     "cs": 3,
-    "minuty": 1215
+    "minuty": 1215,
+    "ai": null
    },
    {
     "id": 194,
@@ -9880,7 +9907,8 @@
     "goly": 2,
     "asist": 3,
     "cs": 3,
-    "minuty": 871
+    "minuty": 871,
+    "ai": null
    },
    {
     "id": 198,
@@ -9943,7 +9971,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 900
+    "minuty": 900,
+    "ai": null
    },
    {
     "id": 199,
@@ -10006,7 +10035,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 1,
-    "minuty": 450
+    "minuty": 450,
+    "ai": null
    },
    {
     "id": 211,
@@ -10069,7 +10099,8 @@
     "goly": 3,
     "asist": 4,
     "cs": 3,
-    "minuty": 991
+    "minuty": 991,
+    "ai": null
    },
    {
     "id": 212,
@@ -10132,7 +10163,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 44
+    "minuty": 44,
+    "ai": null
    },
    {
     "id": 222,
@@ -10195,7 +10227,8 @@
     "goly": 3,
     "asist": 2,
     "cs": 1,
-    "minuty": 712
+    "minuty": 712,
+    "ai": null
    },
    {
     "id": 223,
@@ -10258,7 +10291,8 @@
     "goly": 5,
     "asist": 0,
     "cs": 2,
-    "minuty": 399
+    "minuty": 399,
+    "ai": null
    },
    {
     "id": 224,
@@ -10321,7 +10355,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 0,
-    "minuty": 316
+    "minuty": 316,
+    "ai": null
    },
    {
     "id": 226,
@@ -10384,7 +10419,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 4,
-    "minuty": 1350
+    "minuty": 1350,
+    "ai": null
    },
    {
     "id": 229,
@@ -10447,7 +10483,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 4,
-    "minuty": 1029
+    "minuty": 1029,
+    "ai": null
    },
    {
     "id": 230,
@@ -10510,7 +10547,8 @@
     "goly": 0,
     "asist": 1,
     "cs": 4,
-    "minuty": 1249
+    "minuty": 1249,
+    "ai": null
    },
    {
     "id": 233,
@@ -10573,7 +10611,8 @@
     "goly": 0,
     "asist": 1,
     "cs": 4,
-    "minuty": 1243
+    "minuty": 1243,
+    "ai": null
    },
    {
     "id": 236,
@@ -10636,7 +10675,8 @@
     "goly": 4,
     "asist": 2,
     "cs": 4,
-    "minuty": 1321
+    "minuty": 1321,
+    "ai": null
    },
    {
     "id": 237,
@@ -10699,7 +10739,8 @@
     "goly": 1,
     "asist": 5,
     "cs": 4,
-    "minuty": 1156
+    "minuty": 1156,
+    "ai": null
    },
    {
     "id": 239,
@@ -10762,7 +10803,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 3,
-    "minuty": 1222
+    "minuty": 1222,
+    "ai": null
    },
    {
     "id": 249,
@@ -10825,7 +10867,8 @@
     "goly": 7,
     "asist": 2,
     "cs": 4,
-    "minuty": 1242
+    "minuty": 1242,
+    "ai": null
    },
    {
     "id": 250,
@@ -10888,7 +10931,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 3,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 259,
@@ -10951,7 +10995,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 1305
+    "minuty": 1305,
+    "ai": null
    },
    {
     "id": 270,
@@ -11014,7 +11059,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 271,
@@ -11077,7 +11123,8 @@
     "goly": 4,
     "asist": 1,
     "cs": 1,
-    "minuty": 586
+    "minuty": 586,
+    "ai": null
    },
    {
     "id": 272,
@@ -11140,7 +11187,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 277,
@@ -11203,7 +11251,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 5,
-    "minuty": 1194
+    "minuty": 1194,
+    "ai": null
    },
    {
     "id": 279,
@@ -11266,7 +11315,8 @@
     "goly": 1,
     "asist": 0,
     "cs": 7,
-    "minuty": 1391
+    "minuty": 1391,
+    "ai": null
    },
    {
     "id": 286,
@@ -11329,7 +11379,8 @@
     "goly": 4,
     "asist": 4,
     "cs": 5,
-    "minuty": 1071
+    "minuty": 1071,
+    "ai": null
    },
    {
     "id": 300,
@@ -11392,7 +11443,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 990
+    "minuty": 990,
+    "ai": null
    },
    {
     "id": 303,
@@ -11455,7 +11507,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 47
+    "minuty": 47,
+    "ai": null
    },
    {
     "id": 306,
@@ -11518,7 +11571,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 634
+    "minuty": 634,
+    "ai": null
    },
    {
     "id": 316,
@@ -11581,7 +11635,8 @@
     "goly": 3,
     "asist": 1,
     "cs": 0,
-    "minuty": 930
+    "minuty": 930,
+    "ai": null
    },
    {
     "id": 321,
@@ -11644,7 +11699,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 19
+    "minuty": 19,
+    "ai": null
    },
    {
     "id": 323,
@@ -11707,7 +11763,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 42
+    "minuty": 42,
+    "ai": null
    },
    {
     "id": 330,
@@ -11770,7 +11827,8 @@
     "goly": 2,
     "asist": 1,
     "cs": 9,
-    "minuty": 1255
+    "minuty": 1255,
+    "ai": null
    },
    {
     "id": 332,
@@ -11833,7 +11891,8 @@
     "goly": 1,
     "asist": 0,
     "cs": 7,
-    "minuty": 1332
+    "minuty": 1332,
+    "ai": null
    },
    {
     "id": 334,
@@ -11896,7 +11955,8 @@
     "goly": 0,
     "asist": 2,
     "cs": 7,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 346,
@@ -11959,7 +12019,8 @@
     "goly": 9,
     "asist": 2,
     "cs": 8,
-    "minuty": 1389
+    "minuty": 1389,
+    "ai": null
    },
    {
     "id": 350,
@@ -12022,7 +12083,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 6,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 358,
@@ -12085,7 +12147,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 5,
-    "minuty": 1299
+    "minuty": 1299,
+    "ai": null
    },
    {
     "id": 362,
@@ -12148,7 +12211,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 6,
-    "minuty": 1402
+    "minuty": 1402,
+    "ai": null
    },
    {
     "id": 366,
@@ -12211,7 +12275,8 @@
     "goly": 3,
     "asist": 8,
     "cs": 6,
-    "minuty": 1321
+    "minuty": 1321,
+    "ai": null
    },
    {
     "id": 367,
@@ -12274,7 +12339,8 @@
     "goly": 3,
     "asist": 3,
     "cs": 5,
-    "minuty": 778
+    "minuty": 778,
+    "ai": null
    },
    {
     "id": 368,
@@ -12337,7 +12403,8 @@
     "goly": 3,
     "asist": 1,
     "cs": 6,
-    "minuty": 1098
+    "minuty": 1098,
+    "ai": null
    },
    {
     "id": 369,
@@ -12400,7 +12467,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 1,
-    "minuty": 435
+    "minuty": 435,
+    "ai": null
    },
    {
     "id": 372,
@@ -12463,7 +12531,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 4,
-    "minuty": 1097
+    "minuty": 1097,
+    "ai": null
    },
    {
     "id": 379,
@@ -12526,7 +12595,8 @@
     "goly": 7,
     "asist": 1,
     "cs": 7,
-    "minuty": 1229
+    "minuty": 1229,
+    "ai": null
    },
    {
     "id": 382,
@@ -12589,7 +12659,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 384,
@@ -12652,7 +12723,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 4,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 385,
@@ -12715,7 +12787,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 7,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 388,
@@ -12778,7 +12851,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 4,
-    "minuty": 1260
+    "minuty": 1260,
+    "ai": null
    },
    {
     "id": 391,
@@ -12841,7 +12915,8 @@
     "goly": 1,
     "asist": 7,
     "cs": 3,
-    "minuty": 1096
+    "minuty": 1096,
+    "ai": null
    },
    {
     "id": 401,
@@ -12904,7 +12979,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 6,
-    "minuty": 862
+    "minuty": 862,
+    "ai": null
    },
    {
     "id": 411,
@@ -12967,7 +13043,8 @@
     "goly": 15,
     "asist": 0,
     "cs": 4,
-    "minuty": 1429
+    "minuty": 1429,
+    "ai": null
    },
    {
     "id": 412,
@@ -13030,7 +13107,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 1350
+    "minuty": 1350,
+    "ai": null
    },
    {
     "id": 426,
@@ -13093,7 +13171,8 @@
     "goly": 5,
     "asist": 4,
     "cs": 0,
-    "minuty": 1260
+    "minuty": 1260,
+    "ai": null
    },
    {
     "id": 427,
@@ -13156,7 +13235,8 @@
     "goly": 5,
     "asist": 2,
     "cs": 0,
-    "minuty": 1168
+    "minuty": 1168,
+    "ai": null
    },
    {
     "id": 440,
@@ -13219,7 +13299,8 @@
     "goly": 1,
     "asist": 0,
     "cs": 0,
-    "minuty": 345
+    "minuty": 345,
+    "ai": null
    },
    {
     "id": 445,
@@ -13282,7 +13363,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 3,
-    "minuty": 1255
+    "minuty": 1255,
+    "ai": null
    },
    {
     "id": 448,
@@ -13345,7 +13427,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 3,
-    "minuty": 777
+    "minuty": 777,
+    "ai": null
    },
    {
     "id": 449,
@@ -13408,7 +13491,8 @@
     "goly": 1,
     "asist": 2,
     "cs": 4,
-    "minuty": 1439
+    "minuty": 1439,
+    "ai": null
    },
    {
     "id": 453,
@@ -13471,7 +13555,8 @@
     "goly": 8,
     "asist": 4,
     "cs": 4,
-    "minuty": 1411
+    "minuty": 1411,
+    "ai": null
    },
    {
     "id": 465,
@@ -13534,7 +13619,8 @@
     "goly": 1,
     "asist": 2,
     "cs": 3,
-    "minuty": 665
+    "minuty": 665,
+    "ai": null
    },
    {
     "id": 467,
@@ -13597,7 +13683,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 2,
-    "minuty": 1350
+    "minuty": 1350,
+    "ai": null
    },
    {
     "id": 469,
@@ -13660,7 +13747,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 2,
-    "minuty": 1302
+    "minuty": 1302,
+    "ai": null
    },
    {
     "id": 480,
@@ -13723,7 +13811,8 @@
     "goly": 3,
     "asist": 4,
     "cs": 2,
-    "minuty": 1260
+    "minuty": 1260,
+    "ai": null
    },
    {
     "id": 481,
@@ -13786,7 +13875,8 @@
     "goly": 1,
     "asist": 2,
     "cs": 5,
-    "minuty": 1302
+    "minuty": 1302,
+    "ai": null
    },
    {
     "id": 483,
@@ -13849,7 +13939,8 @@
     "goly": 3,
     "asist": 1,
     "cs": 2,
-    "minuty": 804
+    "minuty": 804,
+    "ai": null
    },
    {
     "id": 491,
@@ -13912,7 +14003,8 @@
     "goly": 2,
     "asist": 0,
     "cs": 1,
-    "minuty": 526
+    "minuty": 526,
+    "ai": null
    },
    {
     "id": 496,
@@ -13975,7 +14067,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 6,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 497,
@@ -14038,7 +14131,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 502,
@@ -14101,7 +14195,8 @@
     "goly": 0,
     "asist": 4,
     "cs": 4,
-    "minuty": 1012
+    "minuty": 1012,
+    "ai": null
    },
    {
     "id": 504,
@@ -14164,7 +14259,8 @@
     "goly": 1,
     "asist": 2,
     "cs": 9,
-    "minuty": 1290
+    "minuty": 1290,
+    "ai": null
    },
    {
     "id": 526,
@@ -14227,7 +14323,8 @@
     "goly": 2,
     "asist": 1,
     "cs": 4,
-    "minuty": 908
+    "minuty": 908,
+    "ai": null
    },
    {
     "id": 529,
@@ -14290,7 +14387,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 5,
-    "minuty": 1350
+    "minuty": 1350,
+    "ai": null
    },
    {
     "id": 533,
@@ -14353,7 +14451,8 @@
     "goly": 0,
     "asist": 1,
     "cs": 4,
-    "minuty": 1130
+    "minuty": 1130,
+    "ai": null
    },
    {
     "id": 534,
@@ -14416,7 +14515,8 @@
     "goly": 1,
     "asist": 2,
     "cs": 5,
-    "minuty": 1090
+    "minuty": 1090,
+    "ai": null
    },
    {
     "id": 552,
@@ -14479,7 +14579,8 @@
     "goly": 3,
     "asist": 1,
     "cs": 3,
-    "minuty": 664
+    "minuty": 664,
+    "ai": null
    },
    {
     "id": 553,
@@ -14542,7 +14643,8 @@
     "goly": 3,
     "asist": 2,
     "cs": 2,
-    "minuty": 629
+    "minuty": 629,
+    "ai": null
    },
    {
     "id": 555,
@@ -14605,7 +14707,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 560,
@@ -14668,7 +14771,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 1,
-    "minuty": 285
+    "minuty": 285,
+    "ai": null
    },
    {
     "id": 564,
@@ -14731,7 +14835,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 360
+    "minuty": 360,
+    "ai": null
    },
    {
     "id": 565,
@@ -14794,7 +14899,8 @@
     "goly": 0,
     "asist": 2,
     "cs": 4,
-    "minuty": 993
+    "minuty": 993,
+    "ai": null
    },
    {
     "id": 566,
@@ -14857,7 +14963,8 @@
     "goly": 1,
     "asist": 0,
     "cs": 5,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 567,
@@ -14920,7 +15027,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 4,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 569,
@@ -14983,7 +15091,8 @@
     "goly": 1,
     "asist": 0,
     "cs": 6,
-    "minuty": 993
+    "minuty": 993,
+    "ai": null
    },
    {
     "id": 572,
@@ -15046,7 +15155,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 6,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 579,
@@ -15109,7 +15219,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 7,
-    "minuty": 1109
+    "minuty": 1109,
+    "ai": null
    },
    {
     "id": 586,
@@ -15172,7 +15283,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 5,
-    "minuty": 1059
+    "minuty": 1059,
+    "ai": null
    },
    {
     "id": 591,
@@ -15235,7 +15347,8 @@
     "goly": 2,
     "asist": 3,
     "cs": 0,
-    "minuty": 1230
+    "minuty": 1230,
+    "ai": null
    },
    {
     "id": 597,
@@ -15298,7 +15411,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 4,
-    "minuty": 1260
+    "minuty": 1260,
+    "ai": null
    },
    {
     "id": 598,
@@ -15361,7 +15475,8 @@
     "goly": 0,
     "asist": 1,
     "cs": 5,
-    "minuty": 1208
+    "minuty": 1208,
+    "ai": null
    },
    {
     "id": 599,
@@ -15424,7 +15539,8 @@
     "goly": 1,
     "asist": 1,
     "cs": 1,
-    "minuty": 415
+    "minuty": 415,
+    "ai": null
    },
    {
     "id": 615,
@@ -15487,7 +15603,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 623,
@@ -15550,7 +15667,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 627,
@@ -15613,7 +15731,8 @@
     "goly": 1,
     "asist": 5,
     "cs": 5,
-    "minuty": 897
+    "minuty": 897,
+    "ai": null
    },
    {
     "id": 634,
@@ -15676,7 +15795,8 @@
     "goly": 3,
     "asist": 0,
     "cs": 1,
-    "minuty": 479
+    "minuty": 479,
+    "ai": null
    },
    {
     "id": 650,
@@ -15739,7 +15859,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 3,
-    "minuty": 1161
+    "minuty": 1161,
+    "ai": null
    },
    {
     "id": 651,
@@ -15802,7 +15923,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 9
+    "minuty": 9,
+    "ai": null
    },
    {
     "id": 661,
@@ -15865,7 +15987,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 664,
@@ -15928,7 +16051,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 667,
@@ -15991,7 +16115,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    },
    {
     "id": 669,
@@ -16054,7 +16179,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 0
+    "minuty": 0,
+    "ai": null
    }
   ],
   "odporucane": 19
@@ -16211,6 +16337,7 @@
    "kurzy": true
   }
  ],
+ "ai": null,
  "kurzy": {
   "zapasov": 15,
   "stiahnute": "2026-12-20T01:16:00.181963+00:00",
@@ -16279,7 +16406,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 6,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 385,
@@ -16342,7 +16470,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 7,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 109,
@@ -16405,7 +16534,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 9,
-    "minuty": 1350
+    "minuty": 1350,
+    "ai": null
    },
    {
     "id": 350,
@@ -16468,7 +16598,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 6,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 567,
@@ -16531,7 +16662,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 4,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 1,
@@ -16594,7 +16726,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 7,
-    "minuty": 1329
+    "minuty": 1329,
+    "ai": null
    },
    {
     "id": 496,
@@ -16657,7 +16790,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 6,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 529,
@@ -16720,7 +16854,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 5,
-    "minuty": 1350
+    "minuty": 1350,
+    "ai": null
    },
    {
     "id": 597,
@@ -16783,7 +16918,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 4,
-    "minuty": 1260
+    "minuty": 1260,
+    "ai": null
    },
    {
     "id": 384,
@@ -16846,7 +16982,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 4,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    }
   ],
   "DEF": [
@@ -16911,7 +17048,8 @@
     "goly": 2,
     "asist": 4,
     "cs": 9,
-    "minuty": 1228
+    "minuty": 1228,
+    "ai": null
    },
    {
     "id": 566,
@@ -16974,7 +17112,8 @@
     "goly": 1,
     "asist": 0,
     "cs": 5,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 60,
@@ -17037,7 +17176,8 @@
     "goly": 1,
     "asist": 2,
     "cs": 5,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 504,
@@ -17100,7 +17240,8 @@
     "goly": 1,
     "asist": 2,
     "cs": 9,
-    "minuty": 1290
+    "minuty": 1290,
+    "ai": null
    },
    {
     "id": 334,
@@ -17163,7 +17304,8 @@
     "goly": 0,
     "asist": 2,
     "cs": 7,
-    "minuty": 1440
+    "minuty": 1440,
+    "ai": null
    },
    {
     "id": 4,
@@ -17226,7 +17368,8 @@
     "goly": 2,
     "asist": 0,
     "cs": 7,
-    "minuty": 1350
+    "minuty": 1350,
+    "ai": null
    },
    {
     "id": 362,
@@ -17289,7 +17432,8 @@
     "goly": 0,
     "asist": 0,
     "cs": 6,
-    "minuty": 1402
+    "minuty": 1402,
+    "ai": null
    },
    {
     "id": 87,
@@ -17352,7 +17496,8 @@
     "goly": 2,
     "asist": 0,
     "cs": 5,
-    "minuty": 1350
+    "minuty": 1350,
+    "ai": null
    },
    {
     "id": 330,
@@ -17415,7 +17560,8 @@
     "goly": 2,
     "asist": 1,
     "cs": 9,
-    "minuty": 1255
+    "minuty": 1255,
+    "ai": null
    },
    {
     "id": 449,
@@ -17478,7 +17624,8 @@
     "goly": 1,
     "asist": 2,
     "cs": 4,
-    "minuty": 1439
+    "minuty": 1439,
+    "ai": null
    }
   ],
   "MID": [
@@ -17543,7 +17690,8 @@
     "goly": 3,
     "asist": 8,
     "cs": 6,
-    "minuty": 1321
+    "minuty": 1321,
+    "ai": null
    },
    {
     "id": 453,
@@ -17606,7 +17754,8 @@
     "goly": 8,
     "asist": 4,
     "cs": 4,
-    "minuty": 1411
+    "minuty": 1411,
+    "ai": null
    },
    {
     "id": 68,
@@ -17669,7 +17818,8 @@
     "goly": 6,
     "asist": 1,
     "cs": 5,
-    "minuty": 1274
+    "minuty": 1274,
+    "ai": null
    },
    {
     "id": 124,
@@ -17732,7 +17882,8 @@
     "goly": 5,
     "asist": 6,
     "cs": 9,
-    "minuty": 1330
+    "minuty": 1330,
+    "ai": null
    },
    {
     "id": 15,
@@ -17795,7 +17946,8 @@
     "goly": 5,
     "asist": 1,
     "cs": 7,
-    "minuty": 1211
+    "minuty": 1211,
+    "ai": null
    },
    {
     "id": 86,
@@ -17858,7 +18010,8 @@
     "goly": 5,
     "asist": 1,
     "cs": 6,
-    "minuty": 1217
+    "minuty": 1217,
+    "ai": null
    },
    {
     "id": 95,
@@ -17921,7 +18074,8 @@
     "goly": 3,
     "asist": 5,
     "cs": 5,
-    "minuty": 893
+    "minuty": 893,
+    "ai": null
    },
    {
     "id": 40,
@@ -17984,7 +18138,8 @@
     "goly": 6,
     "asist": 2,
     "cs": 3,
-    "minuty": 1330
+    "minuty": 1330,
+    "ai": null
    },
    {
     "id": 156,
@@ -18047,7 +18202,8 @@
     "goly": 3,
     "asist": 6,
     "cs": 3,
-    "minuty": 1116
+    "minuty": 1116,
+    "ai": null
    },
    {
     "id": 368,
@@ -18110,7 +18266,8 @@
     "goly": 3,
     "asist": 1,
     "cs": 6,
-    "minuty": 1098
+    "minuty": 1098,
+    "ai": null
    }
   ],
   "FWD": [
@@ -18175,7 +18332,8 @@
     "goly": 15,
     "asist": 0,
     "cs": 4,
-    "minuty": 1429
+    "minuty": 1429,
+    "ai": null
    },
    {
     "id": 379,
@@ -18238,7 +18396,8 @@
     "goly": 7,
     "asist": 1,
     "cs": 7,
-    "minuty": 1229
+    "minuty": 1229,
+    "ai": null
    },
    {
     "id": 166,
@@ -18301,7 +18460,8 @@
     "goly": 9,
     "asist": 2,
     "cs": 4,
-    "minuty": 1098
+    "minuty": 1098,
+    "ai": null
    },
    {
     "id": 249,
@@ -18364,7 +18524,8 @@
     "goly": 7,
     "asist": 2,
     "cs": 4,
-    "minuty": 1242
+    "minuty": 1242,
+    "ai": null
    },
    {
     "id": 79,
@@ -18427,7 +18588,8 @@
     "goly": 6,
     "asist": 5,
     "cs": 8,
-    "minuty": 1314
+    "minuty": 1314,
+    "ai": null
    },
    {
     "id": 106,
@@ -18490,7 +18652,8 @@
     "goly": 3,
     "asist": 4,
     "cs": 4,
-    "minuty": 1084
+    "minuty": 1084,
+    "ai": null
    },
    {
     "id": 346,
@@ -18553,7 +18716,8 @@
     "goly": 9,
     "asist": 2,
     "cs": 8,
-    "minuty": 1389
+    "minuty": 1389,
+    "ai": null
    },
    {
     "id": 26,
@@ -18616,7 +18780,8 @@
     "goly": 5,
     "asist": 1,
     "cs": 6,
-    "minuty": 1057
+    "minuty": 1057,
+    "ai": null
    },
    {
     "id": 223,
@@ -18679,7 +18844,8 @@
     "goly": 5,
     "asist": 0,
     "cs": 2,
-    "minuty": 399
+    "minuty": 399,
+    "ai": null
    },
    {
     "id": 316,
@@ -18742,7 +18908,8 @@
     "goly": 3,
     "asist": 1,
     "cs": 0,
-    "minuty": 930
+    "minuty": 930,
+    "ai": null
    }
   ]
  }

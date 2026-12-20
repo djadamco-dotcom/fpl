@@ -5,6 +5,12 @@
 import json, math, os, urllib.request, datetime
 
 TEAM_ID = int(os.environ.get("FPL_TEAM_ID", "1168956"))
+# Adamove rozhodnutia (napr. v ktorom kole zahrá Free Hit) – nastavenia.json
+try:
+    with open("nastavenia.json", encoding="utf-8") as _fh:
+        NASTAVENIA = json.load(_fh)
+except FileNotFoundError:
+    NASTAVENIA = {}
 HORIZON = 5          # na kolko kol dopredu planujeme transfery
 API = "https://fantasy.premierleague.com/api/"
 POS = {1: "GK", 2: "DEF", 3: "MID", 4: "FWD"}
@@ -196,6 +202,16 @@ def main():
             return ODDS_WEIGHT * lh + (1 - ODDS_WEIGHT) * mh, ODDS_WEIGHT * la + (1 - ODDS_WEIGHT) * ma, True
         return mh, ma, False
 
+    # AI odhady šance, že hráč nastúpi (ai.json z ai_spravy.py), platia pre najbližšie kolo
+    AI = {}
+    if os.path.exists("ai.json"):
+        with open("ai.json", encoding="utf-8") as fh:
+            ai_raw = json.load(fh)
+        if ai_raw.get("kolo") == next_gw:
+            AI = {h["id"]: h for h in ai_raw.get("hraci", [])}
+    else:
+        ai_raw = None
+
     def player_xpts(p, gw, first_gw):
         pos = p["element_type"]
         tid = p["team"]
@@ -208,6 +224,12 @@ def main():
             avail = f(chance) / 100
         if not first_gw and status in ("i", "s") and p.get("chance_of_playing_next_round") is None:
             avail = 0.5  # dlhsie zranenie - neskorsie kola s otaznikom
+        ai_h = AI.get(p["id"])
+        if ai_h and first_gw:
+            # AI odhad je šanca na 60+ minút; podiel štartov nižšie by ho započítal druhýkrát, preto ho tu vydelíme
+            gp_ = max(played.get(tid, 1), 1)
+            ps_ = min(1.0, f(p.get("starts")) / gp_) if gp_ else 0
+            avail = min(1.0, (ai_h["sanca_nastupu"] / 100) / max(ps_ * 0.92, 0.25))
         gp = max(played.get(tid, 1), 1)
         starts = f(p.get("starts"))
         mins = f(p.get("minutes"))
@@ -271,6 +293,7 @@ def main():
             "meno_cele": f"{p.get('first_name','')} {p.get('second_name','')}".strip(),
             "body": p.get("total_points"), "goly": p.get("goals_scored"), "asist": p.get("assists"),
             "cs": p.get("clean_sheets"), "minuty": p.get("minutes"),
+            "ai": ({"sanca": AI[p["id"]]["sanca_nastupu"], "dovod": AI[p["id"]]["dovod"], "zdroj": AI[p["id"]].get("zdroj", "")} if p["id"] in AI else None),
         }
 
     # tvoj tim (posledna zverejnena zostava)
@@ -330,82 +353,6 @@ def main():
             continue
         ft = min(5, max(0, ft - h["event_transfers"]) + 1)
     free_tr = ft
-
-    # ---------- plán prestupov na HORIZON kôl (lúčové hľadanie) ----------
-    HIT = 4
-    FT_VALUE = 1.0          # hodnota uloženého voľného prestupu na konci plánu
-    def squad_pts(sq, k):
-        xi, sc = best_xi(sq, k)
-        return sc + max(p["xp"][k] for p in xi)
-    def remaining(p, k):
-        return sum(p["xp"][k:])
-    cand_by_pos = {}
-    for pos in POS:
-        cand_by_pos[pos] = [p for p in players if p["element_type"] == pos and p.get("status") == "a" and p["xp"]]
-    def singles(sq, bank_, k, n=10):
-        ids = {p["id"] for p in sq}
-        cc = {}
-        for p in sq:
-            cc[p["team"]] = cc.get(p["team"], 0) + 1
-        out_ = []
-        for o in sq:
-            budget_ = bank_ + o["now_cost"] / 10
-            ro = remaining(o, k)
-            best_c = sorted((c for c in cand_by_pos[o["element_type"]] if c["id"] not in ids and c["now_cost"] / 10 <= budget_ + 1e-9
-                             and (c["team"] == o["team"] or cc.get(c["team"], 0) < 3)), key=lambda c: -remaining(c, k))[:4]
-            for c in best_c:
-                g = remaining(c, k) - ro
-                if g > 0.3:
-                    out_.append((g, o, c))
-        out_.sort(key=lambda x: -x[0])
-        return out_[:n]
-    def apply(sq, bank_, moves):
-        new = list(sq); b = bank_
-        for o, c in moves:
-            new = [c if p["id"] == o["id"] else p for p in new]
-            b += (o["now_cost"] - c["now_cost"]) / 10
-        cc = {}
-        for p in new:
-            cc[p["team"]] = cc.get(p["team"], 0) + 1
-        if b < -1e-9 or max(cc.values()) > 3 or len({p["id"] for p in new}) != 15:
-            return None
-        return new, b
-    BEAM = 12
-    beams = [(0.0, squad, bank, free_tr, [])]
-    for k, gw in enumerate(gws):
-        nxt_beams = []
-        for score, sq, b, f_, hist_ in beams:
-            opts = [[]]
-            sg = singles(sq, b, k)
-            opts += [[(o, c)] for _, o, c in sg]
-            for i in range(len(sg)):
-                for j in range(i + 1, len(sg)):
-                    if sg[i][1]["id"] != sg[j][1]["id"] and sg[i][2]["id"] != sg[j][2]["id"]:
-                        opts.append([(sg[i][1], sg[i][2]), (sg[j][1], sg[j][2])])
-            for mv in opts[:40]:
-                r = apply(sq, b, mv) if mv else (sq, b)
-                if not r:
-                    continue
-                nsq, nb = r
-                hits = max(0, len(mv) - f_) * HIT
-                nf = min(5, max(0, f_ - len(mv)) + 1)
-                pts = squad_pts(nsq, k)
-                nxt_beams.append((score + pts - hits, nsq, nb, nf, hist_ + [{"kolo": gw, "moves": mv, "hit": hits, "ft": f_, "body": pts}]))
-        nxt_beams.sort(key=lambda x: -x[0])
-        seen_b, beams = set(), []
-        for bm in nxt_beams:
-            key = (tuple(sorted(p["id"] for p in bm[1])), bm[3])
-            if key in seen_b:
-                continue
-            seen_b.add(key); beams.append(bm)
-            if len(beams) == BEAM:
-                break
-    best_plan = max(beams, key=lambda x: x[0] + x[3] * FT_VALUE)
-    base = sum(squad_pts(squad, k) for k in range(len(gws)))
-    plan = {"volne": free_tr, "body": round(best_plan[0], 1), "bez_prestupov": round(base, 1),
-            "zisk": round(best_plan[0] - base, 1), "kola": [
-                {"kolo": h_["kolo"], "volne": h_["ft"], "hit": h_["hit"], "body": round(h_["body"], 1),
-                 "prestupy": [{"von": card(o), "dnu": card(c)} for o, c in h_["moves"]]} for h_ in best_plan[4]]}
 
     # najlepsie jednotlive transfery (horizont HORIZON kol)
     club_count = {}
@@ -577,6 +524,94 @@ def main():
         if fh["kola"]:
             fh["odporucane"] = max(fh["kola"], key=lambda r: r["zisk"])["kolo"]
 
+    # ---------- plán prestupov na HORIZON kôl (lúčové hľadanie) ----------
+    HIT = 4
+    FT_VALUE = 1.0          # hodnota uloženého voľného prestupu na konci plánu
+    def squad_pts(sq, k):
+        xi, sc = best_xi(sq, k)
+        return sc + max(p["xp"][k] for p in xi)
+    def remaining(p, k):
+        return sum(p["xp"][k:])
+    cand_by_pos = {}
+    for pos in POS:
+        cand_by_pos[pos] = [p for p in players if p["element_type"] == pos and p.get("status") == "a" and p["xp"]]
+    def singles(sq, bank_, k, n=10):
+        ids = {p["id"] for p in sq}
+        cc = {}
+        for p in sq:
+            cc[p["team"]] = cc.get(p["team"], 0) + 1
+        out_ = []
+        for o in sq:
+            budget_ = bank_ + o["now_cost"] / 10
+            ro = remaining(o, k)
+            best_c = sorted((c for c in cand_by_pos[o["element_type"]] if c["id"] not in ids and c["now_cost"] / 10 <= budget_ + 1e-9
+                             and (c["team"] == o["team"] or cc.get(c["team"], 0) < 3)), key=lambda c: -remaining(c, k))[:4]
+            for c in best_c:
+                g = remaining(c, k) - ro
+                if g > 0.3:
+                    out_.append((g, o, c))
+        out_.sort(key=lambda x: -x[0])
+        return out_[:n]
+    def apply(sq, bank_, moves):
+        new = list(sq); b = bank_
+        for o, c in moves:
+            new = [c if p["id"] == o["id"] else p for p in new]
+            b += (o["now_cost"] - c["now_cost"]) / 10
+        cc = {}
+        for p in new:
+            cc[p["team"]] = cc.get(p["team"], 0) + 1
+        if b < -1e-9 or max(cc.values()) > 3 or len({p["id"] for p in new}) != 15:
+            return None
+        return new, b
+    BEAM = 12
+    fh_gw = NASTAVENIA.get("free_hit_kolo")
+    fh_pts = {}
+    if fh and fh_gw:
+        for r in fh["kola"]:
+            if r["kolo"] == fh_gw:
+                fh_pts[fh_gw] = r["free_hit"]
+    beams = [(0.0, squad, bank, free_tr, [])]
+    for k, gw in enumerate(gws):
+        nxt_beams = []
+        if gw in fh_pts:
+            # kolo s Free Hitom: hrá dočasný tím, prestupy sa nerobia a voľné prestupy sa nemenia
+            for score, sq, b, f_, hist_ in beams:
+                nxt_beams.append((score + fh_pts[gw], sq, b, f_, hist_ + [{"kolo": gw, "moves": [], "hit": 0, "ft": f_, "body": fh_pts[gw], "fh": True}]))
+            beams = nxt_beams
+            continue
+        for score, sq, b, f_, hist_ in beams:
+            opts = [[]]
+            sg = singles(sq, b, k)
+            opts += [[(o, c)] for _, o, c in sg]
+            for i in range(len(sg)):
+                for j in range(i + 1, len(sg)):
+                    if sg[i][1]["id"] != sg[j][1]["id"] and sg[i][2]["id"] != sg[j][2]["id"]:
+                        opts.append([(sg[i][1], sg[i][2]), (sg[j][1], sg[j][2])])
+            for mv in opts[:40]:
+                r = apply(sq, b, mv) if mv else (sq, b)
+                if not r:
+                    continue
+                nsq, nb = r
+                hits = max(0, len(mv) - f_) * HIT
+                nf = min(5, max(0, f_ - len(mv)) + 1)
+                pts = squad_pts(nsq, k)
+                nxt_beams.append((score + pts - hits, nsq, nb, nf, hist_ + [{"kolo": gw, "moves": mv, "hit": hits, "ft": f_, "body": pts}]))
+        nxt_beams.sort(key=lambda x: -x[0])
+        seen_b, beams = set(), []
+        for bm in nxt_beams:
+            key = (tuple(sorted(p["id"] for p in bm[1])), bm[3])
+            if key in seen_b:
+                continue
+            seen_b.add(key); beams.append(bm)
+            if len(beams) == BEAM:
+                break
+    best_plan = max(beams, key=lambda x: x[0] + x[3] * FT_VALUE)
+    base = sum(fh_pts.get(gw, squad_pts(squad, k)) for k, gw in enumerate(gws))
+    plan = {"volne": free_tr, "free_hit_kolo": fh_gw if fh_pts else None, "body": round(best_plan[0], 1), "bez_prestupov": round(base, 1),
+            "zisk": round(best_plan[0] - base, 1), "kola": [
+                {"kolo": h_["kolo"], "volne": h_["ft"], "hit": h_["hit"], "body": round(h_["body"], 1), "free_hit": h_.get("fh", False),
+                 "prestupy": [{"von": card(o), "dnu": card(c)} for o, c in h_["moves"]]} for h_ in best_plan[4]]}
+
     zapasy = []
     for fx_ in sorted(fx_by_gw.get(next_gw, []), key=lambda x: x.get("kickoff_time") or ""):
         h, a = fx_["team_h"], fx_["team_a"]
@@ -607,6 +642,7 @@ def main():
         "chipy": chips,
         "free_hit": fh,
         "zapasy": zapasy,
+        "ai": ({"suhrn": ai_raw.get("suhrn", []), "vygenerovane": ai_raw.get("vygenerovane"), "hracov": len(AI)} if AI else None),
         "kurzy": {"zapasov": len(OL), "stiahnute": odds["stiahnute"] if odds else None,
                   "zostava": odds.get("zostava_poziadaviek") if odds else None},
         "top": top,

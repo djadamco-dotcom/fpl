@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "15 */2 * * *"  # kazde 2 hodiny
   workflow_dispatch:          # tlacidlo "Run workflow"
+    inputs:
+      ai:
+        description: "AI súhrn hneď"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -20,11 +25,21 @@ jobs:
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python fpl.py
+      - name: AI suhrn sprav (len pred uzavierkou)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FORCE_AI: ${{ inputs.ai && '1' || '0' }}
+        run: |
+          if [ -n "$ANTHROPIC_API_KEY" ]; then pip install --quiet anthropic; fi
+          python ai_spravy.py
+          if [ -f ai.json ]; then python fpl.py; fi
+        timeout-minutes: 15
       - name: Uloz data.json
         run: |
           git config user.name "fpl-bot"
           git config user.email "fpl-bot@users.noreply.github.com"
           git add data.json data.js
           if [ -f odds.json ]; then git add odds.json; fi
+          if [ -f ai.json ]; then git add ai.json; fi
           git commit -m "Aktualizacia dat" || echo "Bez zmien"
           git push
