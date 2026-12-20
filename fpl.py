@@ -178,7 +178,8 @@ def main():
     squad = [by_id[x["element"]] for x in picks["picks"]]
 
     # najlepsia zostava 11 z tvojich 15 pre najblizsie kolo
-    def best_xi(sq):
+    def best_xi(sq, k=0):
+        val = lambda p: p["xp"][k] if p["xp"] else 0
         best, best_sc = None, -1
         for d in range(3, 6):
             for m in range(2, 6):
@@ -189,13 +190,13 @@ def main():
                 xi = []
                 ok = True
                 for pos, n in need.items():
-                    c = sorted([p for p in sq if p["element_type"] == pos], key=lambda p: -p["xp1"])
+                    c = sorted([p for p in sq if p["element_type"] == pos], key=lambda p: -val(p))
                     if len(c) < n:
                         ok = False
                         break
                     xi += c[:n]
                 if ok:
-                    sc = sum(p["xp1"] for p in xi)
+                    sc = sum(val(p) for p in xi)
                     if sc > best_sc:
                         best, best_sc = xi, sc
         return best, best_sc
@@ -236,6 +237,130 @@ def main():
         if len(top_tr) == 8:
             break
 
+    # ---------- plánovač Free Hitu ----------
+    # Pre každé kolo, v ktorom ešte môže byť Free Hit použitý, nájdi najlepšiu jedenástku na to jedno kolo
+    # (rozpočet = hodnota tvojho tímu + banka, max 3 hráči z klubu, plus najlacnejšia lavička) a porovnaj s tvojou zostavou.
+    squad_value = sum(p["now_cost"] for p in squad) / 10 + bank
+    pool = [p for p in players if p.get("status") in ("a", "d") and p["xp"]]
+
+    def free_hit_xi(k):
+        val = lambda p: p["xp"][k]
+        best = None
+        for d in range(3, 6):
+            for m in range(2, 6):
+                fw = 10 - d - m
+                if fw < 1 or fw > 3:
+                    continue
+                need = {1: 1, 2: d, 3: m, 4: fw}
+                full = {1: 2, 2: 5, 3: 5, 4: 3}
+                # lavička: najlacnejší hráči, ktorí doplnia kádr na 2/5/5/3
+                cheap = {pos: sorted([p for p in players if p["element_type"] == pos and p.get("status") == "a"], key=lambda p: p["now_cost"]) for pos in POS}
+                bench, bclubs = [], set()
+                for pos in POS:
+                    n = full[pos] - need[pos]
+                    for p in cheap[pos]:
+                        if n == 0:
+                            break
+                        if p["team"] in bclubs:
+                            continue
+                        bench.append(p); bclubs.add(p["team"]); n -= 1
+                budget = squad_value - sum(p["now_cost"] for p in bench) / 10
+                # štart: najlepší podľa bodov, potom lacnejšie výmeny s najmenšou stratou, kým sedí rozpočet a kluby
+                cand = {pos: sorted([p for p in pool if p["element_type"] == pos], key=lambda p: -val(p))[:60] for pos in POS}
+                xi = []
+                for pos, n in need.items():
+                    xi += cand[pos][:n]
+                def clubs_ok(team):
+                    cnt = {}
+                    for p in team + bench:
+                        cnt[p["team"]] = cnt.get(p["team"], 0) + 1
+                    return max(cnt.values()) <= 3
+                def cost(team):
+                    return sum(p["now_cost"] for p in team) / 10
+                def club_counts(team):
+                    cnt = {}
+                    for p in team + bench:
+                        cnt[p["team"]] = cnt.get(p["team"], 0) + 1
+                    return cnt
+                for _ in range(400):
+                    over = cost(xi) - budget
+                    cnt = club_counts(xi)
+                    bad = {t for t, n in cnt.items() if n > 3}
+                    if over <= 1e-9 and not bad:
+                        break
+                    ids = {p["id"] for p in xi}
+                    best_sw, best_r = None, None
+                    for i, a in enumerate(xi):
+                        if bad and a["team"] not in bad:
+                            continue                      # najprv oprav prekročený klub
+                        for b in cand[a["element_type"]]:
+                            if b["id"] in ids or (b["team"] != a["team"] and cnt.get(b["team"], 0) >= 3):
+                                continue
+                            if bad and b["team"] in bad:
+                                continue
+                            save = (a["now_cost"] - b["now_cost"]) / 10
+                            loss = val(a) - val(b)
+                            if bad:
+                                if over - save > 1e-9 and save <= 0:
+                                    continue
+                                r = loss
+                            else:
+                                if save <= 0:
+                                    continue
+                                r = loss / save
+                            if best_r is None or r < best_r:
+                                best_sw, best_r = (i, b), r
+                    if best_sw is None:
+                        break
+                    xi[best_sw[0]] = best_sw[1]
+                if cost(xi) > budget + 1e-9 or not clubs_ok(xi):
+                    if os.environ.get("FH_DEBUG"):
+                        print("FH fail", k, d, m, fw, round(cost(xi), 1), round(budget, 1), clubs_ok(xi))
+                    continue
+                # vylepšenia: výmena za lepšieho hráča, ak to rozpočet a kluby dovolia
+                while True:
+                    best_up = None
+                    ids = {p["id"] for p in xi}
+                    for i, a in enumerate(xi):
+                        for b in cand[a["element_type"]]:
+                            g = val(b) - val(a)
+                            if b["id"] in ids or g <= 0.05 or (best_up and g <= best_up[0]):
+                                continue
+                            trial = xi[:i] + [b] + xi[i + 1:]
+                            if cost(trial) <= budget + 1e-9 and clubs_ok(trial):
+                                best_up = (g, trial)
+                    if not best_up:
+                        break
+                    xi = best_up[1]
+                sc = sum(val(p) for p in xi) + max(val(p) for p in xi)   # + kapitán
+                if best is None or sc > best[0]:
+                    best = (sc, xi, bench, cost(xi) + cost(bench))
+        return best
+
+    fh = None
+    fh_chip = next((c for c in chips if c["kod"] == "freehit" and c["od"] <= next_gw <= c["do"] and not c["pouzity"]), None)
+    if fh_chip:
+        fh = {"do": fh_chip["do"], "rozpocet": round(squad_value, 1), "kola": []}
+        for k, gw in enumerate(gws):
+            if gw > fh_chip["do"]:
+                break
+            res = free_hit_xi(k)
+            if not res:
+                continue
+            sc, fxi, fbench, fcost = res
+            own_xi, own_sc = best_xi(squad, k)
+            own_total = own_sc + max(p["xp"][k] for p in own_xi)
+            cap = max(fxi, key=lambda p: p["xp"][k])
+            fh["kola"].append({
+                "kolo": gw, "free_hit": round(sc, 1), "tvoja": round(own_total, 1), "zisk": round(sc - own_total, 1),
+                "kapitan": cap["id"], "cena": round(fcost, 1),
+                "zostava": [dict(card(p), xk=p["xp"][k]) for p in sorted(fxi, key=lambda p: p["element_type"])],
+                "lavicka": [card(p) for p in fbench],
+                "zapasov": sum(len(team_fixtures(t, gw)) for t in teams) // 2,
+            })
+        if fh["kola"]:
+            fh["odporucane"] = max(fh["kola"], key=lambda r: r["zisk"])["kolo"]
+
     top = {}
     for pos, name in POS.items():
         c = [p for p in players if p["element_type"] == pos and p.get("status") == "a"]
@@ -253,6 +378,7 @@ def main():
         "lavicka": [card(p) for p in bench],
         "transfery": top_tr,
         "chipy": chips,
+        "free_hit": fh,
         "top": top,
     }
     with open("data.json", "w", encoding="utf-8") as fh:

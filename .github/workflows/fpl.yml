@@ -2,7 +2,7 @@ name: FPL update
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # kazdych 6 hodin
+    - cron: "15 */2 * * *"  # kazde 2 hodiny
   workflow_dispatch:          # tlacidlo "Run workflow"
 
 permissions:
