@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0b1d14">
+<meta name="theme-color" content="#37003c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>FPL asistent</title>
 <style>
   :root {
-    --bg:#08130d; --panel:#0f2018; --panel2:#132a1f; --line:#1f3a2c; --txt:#f2f7f4; --mut:#8fa89a;
-    --acc:#2bff88; --acc2:#00d1ff; --warn:#ffc531; --bad:#ff4d6a;
-    --pitch1:#1c8a46; --pitch2:#187a3e;
-    --fdr1:#00a35c; --fdr2:#4fd18b; --fdr3:#d7dde0; --fdr4:#ff4d6a; --fdr5:#a3002a;
+    --bg:#1a0220; --panel:#2a0733; --panel2:#3a0d45; --line:#4d1a59; --txt:#ffffff; --mut:#c9add0;
+    --acc:#00ff87; --acc2:#04f5ff; --warn:#ffd23f; --bad:#ff3b6b; --ink:#1a0220;
+    --pitch1:#1fa04f; --pitch2:#17b257;
+    --fdr1:#00a35c; --fdr2:#00ff87; --fdr3:#e7e7e7; --fdr4:#ff3b6b; --fdr5:#9b0a35;
   }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
   html, body { margin:0; background:var(--bg); color:var(--txt); }
@@ -21,21 +21,19 @@
   button { font:inherit; color:inherit; }
 
   /* ---------- hlavička ---------- */
-  header { position:relative; overflow:hidden; padding:calc(18px + env(safe-area-inset-top)) 18px 18px;
-    background:radial-gradient(120% 140% at 100% 0%, rgba(43,255,136,.28), transparent 55%),
-               radial-gradient(90% 120% at 0% 0%, rgba(0,209,255,.22), transparent 60%), linear-gradient(180deg,#0f2a1d,#08130d); }
-  header::after { content:""; position:absolute; right:-40px; top:-40px; width:180px; height:180px; border-radius:50%;
-    border:2px solid rgba(255,255,255,.07); box-shadow:0 0 0 28px rgba(255,255,255,.025); }
-  .kicker { font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--acc); font-weight:700; }
+  header { position:relative; overflow:hidden; padding:calc(18px + env(safe-area-inset-top)) 18px 20px; background:#37003c; }
+  header > svg.swoosh { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+  header > *:not(svg) { position:relative; z-index:1; }
+  .kicker { font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--acc); font-weight:800; }
   h1 { font-size:28px; line-height:1.1; margin:4px 0 2px; font-weight:800; letter-spacing:-.01em; }
   .manager { color:var(--mut); font-size:13px; }
   .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:14px; position:relative; z-index:1; }
   .stat { background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:9px 10px; backdrop-filter:blur(6px); }
   .stat b { display:block; font-size:18px; font-variant-numeric:tabular-nums; }
   .stat span { font-size:11px; color:var(--mut); text-transform:uppercase; letter-spacing:.06em; }
-  .deadline { margin-top:10px; display:flex; align-items:center; gap:10px; background:linear-gradient(90deg, rgba(43,255,136,.16), rgba(0,209,255,.10));
-    border:1px solid rgba(43,255,136,.35); border-radius:14px; padding:10px 12px; position:relative; z-index:1; }
-  .deadline .gw { background:var(--acc); color:#04140b; font-weight:800; border-radius:9px; padding:4px 8px; font-size:13px; white-space:nowrap; }
+  .deadline { margin-top:10px; display:flex; align-items:center; gap:10px; background:linear-gradient(90deg, rgba(0,255,135,.22), rgba(4,245,255,.14));
+    border:1px solid rgba(0,255,135,.45); border-radius:14px; padding:10px 12px; position:relative; z-index:1; }
+  .deadline .gw { background:var(--acc); color:var(--ink); font-weight:800; border-radius:9px; padding:4px 8px; font-size:13px; white-space:nowrap; }
   .deadline .cd { margin-left:auto; font-weight:800; font-variant-numeric:tabular-nums; font-size:17px; }
   .deadline small { display:block; color:var(--mut); font-size:12px; }
 
@@ -44,11 +42,10 @@
   h2 { font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--mut); margin:6px 4px 10px; display:flex; align-items:center; gap:8px; }
   h2 .pill { margin-left:auto; }
   .pill { background:var(--panel2); border:1px solid var(--line); color:var(--txt); border-radius:999px; padding:3px 10px; font-size:12px; font-weight:700; letter-spacing:0; text-transform:none; }
-  .pill.acc { background:var(--acc); color:#04140b; border-color:var(--acc); }
+  .pill.acc { background:var(--acc); color:var(--ink); border-color:var(--acc); }
 
   /* ---------- ihrisko ---------- */
-  .pitch { position:relative; border-radius:18px; overflow:hidden; padding:16px 4px 14px;
-    background:repeating-linear-gradient(180deg, var(--pitch1) 0 44px, var(--pitch2) 44px 88px); box-shadow:inset 0 0 0 2px rgba(255,255,255,.12); }
+  .pitch { position:relative; padding:44px 0 12px; }
   .pitch svg.lines { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
   .prow { position:relative; display:flex; justify-content:space-evenly; align-items:flex-start; margin:6px 0 14px; }
   .prow:last-child { margin-bottom:2px; }
@@ -56,16 +53,16 @@
   .pl:active { transform:scale(.96); }
   .shirt { width:46px; height:46px; filter:drop-shadow(0 3px 4px rgba(0,0,0,.35)); }
   .plate { width:100%; margin-top:-2px; border-radius:6px; overflow:hidden; text-align:center; box-shadow:0 2px 6px rgba(0,0,0,.3); }
-  .plate .n { background:#0b1a12; color:#fff; font-size:11.5px; font-weight:700; padding:3px 3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .plate .o { background:rgba(255,255,255,.92); color:#0b1a12; font-size:11px; font-weight:700; padding:2px 3px; display:flex; justify-content:space-between; gap:2px; }
-  .plate .o .x { color:#007a3f; }
-  .badge { position:absolute; top:-2px; left:10px; width:20px; height:20px; border-radius:50%; background:#0b1a12; color:#fff; font-size:11px; font-weight:800;
+  .plate .n { background:#37003c; color:#fff; font-size:11.5px; font-weight:700; padding:3px 3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .plate .o { background:rgba(255,255,255,.92); color:#37003c; font-size:11px; font-weight:700; padding:2px 3px; display:flex; justify-content:space-between; gap:2px; }
+  .plate .o .x { color:#9b0a6b; }
+  .badge { position:absolute; top:-2px; left:10px; width:20px; height:20px; border-radius:50%; background:#37003c; color:#fff; font-size:11px; font-weight:800;
     display:grid; place-items:center; border:2px solid #fff; z-index:2; }
-  .badge.c { background:var(--acc); color:#04140b; border-color:#04140b; }
+  .badge.c { background:var(--acc); color:var(--ink); border-color:var(--ink); }
   .flag { position:absolute; top:-2px; right:10px; width:20px; height:20px; border-radius:50%; background:var(--warn); color:#1a1300; font-size:12px; font-weight:900;
     display:grid; place-items:center; z-index:2; }
   .flag.bad { background:var(--bad); color:#fff; }
-  .bench { margin-top:10px; border-radius:16px; background:linear-gradient(180deg, #123522, #0e281a); border:1px solid var(--line); padding:12px 4px 10px; }
+  .bench { margin-top:10px; border-radius:16px; background:linear-gradient(180deg, #4a0f55, #2a0733); border:1px solid var(--line); padding:12px 4px 10px; }
   .bench .lbl { font-size:11px; text-transform:uppercase; letter-spacing:.12em; color:var(--mut); text-align:center; margin-bottom:6px; }
   .bench .prow { margin:0; }
 
@@ -88,15 +85,15 @@
   .lab.out { background:rgba(255,77,106,.16); color:var(--bad); } .lab.in { background:rgba(43,255,136,.14); color:var(--acc); }
   .tr .mid { display:flex; flex-direction:column; align-items:center; gap:4px; }
   .tr .arrow { font-size:20px; color:var(--mut); }
-  .gain { background:var(--acc); color:#04140b; font-weight:800; border-radius:999px; padding:3px 9px; font-size:13px; white-space:nowrap; }
+  .gain { background:var(--acc); color:var(--ink); font-weight:800; border-radius:999px; padding:3px 9px; font-size:13px; white-space:nowrap; }
   .news { margin-top:8px; font-size:12.5px; color:var(--warn); background:rgba(255,197,49,.08); border-radius:10px; padding:6px 9px; }
   .fxrow { display:flex; gap:4px; margin-top:8px; justify-content:center; }
-  .fdr { border-radius:6px; font-size:10.5px; font-weight:800; padding:3px 0; width:44px; text-align:center; color:#04140b; }
+  .fdr { border-radius:6px; font-size:10.5px; font-weight:800; padding:3px 0; width:44px; text-align:center; color:var(--ink); }
   .f1 { background:var(--fdr1); color:#fff; } .f2 { background:var(--fdr2); } .f3 { background:var(--fdr3); } .f4 { background:var(--fdr4); color:#fff; } .f5 { background:var(--fdr5); color:#fff; }
 
   .chips { display:flex; gap:6px; margin-bottom:10px; overflow-x:auto; padding:0 2px; }
   .chip { flex:1; border:1px solid var(--line); background:var(--panel); border-radius:12px; padding:8px 0; font-weight:800; font-size:13px; cursor:pointer; }
-  .chip.on { background:var(--acc); color:#04140b; border-color:var(--acc); }
+  .chip.on { background:var(--acc); color:var(--ink); border-color:var(--acc); }
   .prow-list { display:flex; align-items:center; gap:10px; padding:10px 12px; border-bottom:1px solid var(--line); cursor:pointer; }
   .prow-list:last-child { border-bottom:0; }
   .prow-list .shirt { width:36px; height:36px; flex:none; }
@@ -114,7 +111,7 @@
   .help { color:var(--mut); font-size:12.5px; line-height:1.5; margin:4px 4px 12px; }
 
   /* ---------- spodné menu ---------- */
-  nav { position:fixed; left:0; right:0; bottom:0; z-index:20; background:rgba(8,19,13,.92); backdrop-filter:blur(14px); border-top:1px solid var(--line);
+  nav { position:fixed; left:0; right:0; bottom:0; z-index:20; background:rgba(26,2,32,.94); backdrop-filter:blur(14px); border-top:1px solid var(--line);
     padding:6px 8px calc(6px + env(safe-area-inset-bottom)); display:flex; justify-content:center; }
   nav .in { display:flex; width:100%; max-width:560px; }
   nav button { flex:1; background:none; border:0; padding:6px 0; display:flex; flex-direction:column; align-items:center; gap:2px; color:var(--mut); font-size:11px; font-weight:700; cursor:pointer; }
@@ -148,14 +145,14 @@
   .chipc b { display:block; font-size:12px; line-height:1.2; }
   .chipc small { display:block; font-size:10.5px; color:var(--mut); margin-top:3px; }
   .chipc.free { border-color:var(--acc); background:linear-gradient(180deg, rgba(43,255,136,.14), var(--panel)); }
-  .chipc.free .ic { background:var(--acc); color:#04140b; box-shadow:0 0 14px rgba(43,255,136,.5); }
+  .chipc.free .ic { background:var(--acc); color:var(--ink); box-shadow:0 0 14px rgba(43,255,136,.5); }
   .chipc.free small { color:var(--acc); font-weight:700; }
   .chipc.used { opacity:.45; } .chipc.used b { text-decoration:line-through; }
   .fhrow { display:grid; grid-template-columns:88px 1fr 50px; grid-template-rows:auto auto; align-items:center; gap:2px 10px; width:100%; background:none; border:0;
     border-radius:12px; padding:9px 8px; text-align:left; cursor:pointer; }
   .fhrow.on { background:var(--panel2); box-shadow:inset 0 0 0 1px var(--acc); }
   .fhrow .k { font-weight:800; font-size:14px; } .fhrow .k i { display:block; font-style:normal; font-size:10.5px; color:var(--acc); text-transform:uppercase; letter-spacing:.06em; }
-  .fhrow .bar { height:10px; border-radius:6px; background:var(--panel2); overflow:hidden; } .fhrow.on .bar { background:#0b1a12; }
+  .fhrow .bar { height:10px; border-radius:6px; background:var(--panel2); overflow:hidden; } .fhrow.on .bar { background:var(--bg); }
   .fhrow .bar span { display:block; height:100%; border-radius:6px; background:linear-gradient(90deg, var(--acc2), var(--acc)); }
   .fhrow .g { font-weight:800; color:var(--acc); text-align:right; font-variant-numeric:tabular-nums; }
   .fhrow small { grid-column:2 / 4; color:var(--mut); font-size:11.5px; }
@@ -164,7 +161,7 @@
   .fhsum b { display:block; font-size:20px; font-variant-numeric:tabular-nums; }
   .fhsum b.pos { color:var(--acc); } .fhsum b.neg { color:var(--bad); }
   .fhsum span { font-size:10.5px; color:var(--mut); text-transform:uppercase; letter-spacing:.05em; }
-  .bigbtn { display:block; width:100%; margin-top:10px; background:var(--acc); color:#04140b; border:0; border-radius:14px; padding:13px; font-weight:800; font-size:15px; cursor:pointer; }
+  .bigbtn { display:block; width:100%; margin-top:10px; background:var(--acc); color:var(--ink); border:0; border-radius:14px; padding:13px; font-weight:800; font-size:15px; cursor:pointer; }
   .bigbtn.ghost { background:var(--panel2); color:var(--txt); border:1px solid var(--line); }
   .row2 { display:flex; gap:8px; } .row2 .bigbtn { margin-top:0; }
   .opt.dis { opacity:.38; cursor:default; }
@@ -179,6 +176,51 @@
   .plab, .cs { display:flex; justify-content:space-between; font-size:11.5px; color:var(--mut); margin-top:5px; font-variant-numeric:tabular-nums; }
   .plab span:first-child { color:var(--acc); } .plab span:last-child { color:var(--acc2); }
   .cs { color:var(--txt); font-weight:600; }
+  .dash { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .tile { position:relative; background:linear-gradient(160deg, var(--panel2), var(--panel)); border:1px solid var(--line); border-radius:18px; padding:13px; cursor:pointer; overflow:hidden; }
+  .tile:active { transform:scale(.985); }
+  .tile.wide { grid-column:1 / -1; }
+  .tile .lbl { font-size:11px; text-transform:uppercase; letter-spacing:.1em; color:var(--mut); font-weight:700; margin-bottom:8px; display:flex; align-items:center; gap:6px; }
+  .tile .go { margin-left:auto; color:var(--acc); font-size:12px; letter-spacing:0; text-transform:none; font-weight:800; }
+  .hero-t { background:linear-gradient(120deg, #00ff87 0%, #04f5ff 100%); border:0; color:var(--ink); }
+  .hero-t .lbl, .hero-t .sub2 { color:rgba(26,2,32,.7); }
+  .hero-t .go { position:absolute; right:14px; bottom:14px; color:var(--ink); }
+  .bignum { font-size:46px; font-weight:900; line-height:1; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+  .bignum.sm { font-size:38px; } .bignum small { font-size:16px; color:var(--mut); font-weight:700; }
+  .sub2 { font-size:12.5px; color:var(--mut); margin-top:6px; } .sub2 b.g, b.g { color:var(--acc); }
+  .capt { display:flex; align-items:center; gap:8px; } .capt .shirt { width:40px; height:40px; }
+  .capt b { display:block; font-size:15px; } .capt small { color:var(--mut); font-size:11.5px; }
+  .tile .val { font-size:24px; font-weight:900; color:var(--acc); margin-top:8px; } .tile .val small { font-size:12px; color:var(--mut); }
+  .shirt.sm { width:26px; height:26px; flex:none; } .shirt.xs { width:22px; height:22px; flex:none; }
+  .mv { display:flex; align-items:center; gap:6px; padding:7px 0; border-top:1px solid var(--line); font-size:14px; font-weight:700; }
+  .mv:first-of-type { border-top:0; }
+  .mv .o, .mv .i { display:flex; align-items:center; gap:5px; flex:1; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; cursor:pointer; }
+  .mv .o { color:#ff8fab; } .mv .i { color:var(--acc); justify-content:flex-end; } .mv .i small { color:var(--mut); font-weight:600; }
+  .mv .ar { color:var(--mut); } .mv.save { color:var(--mut); font-weight:600; justify-content:center; }
+  .fh-t { background:linear-gradient(135deg, #963cff 0%, #37003c 70%); border-color:#963cff; }
+  .fh-t .lbl { color:#e9d5ff; }
+  .fhmini { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
+  .fhmini div { background:rgba(0,0,0,.25); border-radius:12px; padding:8px; text-align:center; }
+  .fhmini span { display:block; font-size:11px; color:#e9d5ff; } .fhmini b { font-size:18px; }
+  .fhmini .best { background:var(--acc); color:var(--ink); } .fhmini .best span { color:var(--ink); }
+  .warn-t { border-color:rgba(255,210,63,.5); background:linear-gradient(160deg, rgba(255,210,63,.12), var(--panel)); }
+  .warn-t .lbl { color:var(--warn); }
+  .rk { display:flex; align-items:center; gap:7px; padding:6px 0; border-top:1px solid var(--line); font-size:13.5px; cursor:pointer; }
+  .rk:first-of-type { border-top:0; }
+  .rk small { color:var(--mut); font-size:11.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; flex:1; min-width:0; }
+  .rk .no { width:16px; color:var(--mut); font-weight:800; } .rk .v2 { color:var(--acc); font-weight:900; font-size:16px; }
+  .mini { display:flex; align-items:center; gap:6px; padding:4px 0; font-size:13px; font-weight:700; }
+  .mini span { flex:1; min-width:0; white-space:nowrap; overflow:hidden; } .mini small { color:var(--mut); font-weight:600; font-size:11px; }
+  .mini b { color:var(--acc); font-variant-numeric:tabular-nums; }
+  .timeline { position:relative; padding-left:14px; }
+  .timeline::before { content:""; position:absolute; left:4px; top:8px; bottom:8px; width:2px; background:linear-gradient(var(--acc), var(--acc2), var(--line)); border-radius:2px; }
+  .tl { position:relative; background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:10px 12px; margin-bottom:10px; }
+  .tl::before { content:""; position:absolute; left:-15px; top:16px; width:10px; height:10px; border-radius:50%; background:var(--panel2); border:2px solid var(--acc2); }
+  .tl.now { border-color:var(--acc); } .tl.now::before { background:var(--acc); border-color:var(--acc); box-shadow:0 0 10px var(--acc); }
+  .tl-h { display:flex; align-items:center; gap:7px; margin-bottom:4px; }
+  .tl-h b { font-size:15px; } .ftb { font-size:11.5px; color:var(--mut); }
+  .hit { background:rgba(255,59,107,.18); color:var(--bad); font-weight:800; font-size:11.5px; border-radius:6px; padding:1px 6px; }
+  .tl-p { margin-left:auto; font-weight:800; color:var(--acc); font-variant-numeric:tabular-nums; }
   .alert { margin-top:10px; border-radius:12px; padding:9px 11px; font-size:13px; background:rgba(255,197,49,.1); border:1px solid rgba(255,197,49,.35); color:var(--warn); }
 </style>
 </head>
@@ -186,10 +228,10 @@
 <script src="data.js"></script>
 <main id="app"><p class="empty">Načítavam…</p></main>
 <nav><div class="in">
-  <button data-tab="zostava" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18"/><circle cx="12" cy="12" r="3"/><path d="M8 3v4h8V3M8 21v-4h8v4"/></svg>Zostava</button>
+  <button data-tab="prehlad" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="3" width="8" height="10" rx="2"/><rect x="13" y="3" width="8" height="6" rx="2"/><rect x="13" y="11" width="8" height="10" rx="2"/><rect x="3" y="15" width="8" height="6" rx="2"/></svg>Prehľad</button>
+  <button data-tab="zostava"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18"/><circle cx="12" cy="12" r="3"/><path d="M8 3v4h8V3M8 21v-4h8v4"/></svg>Zostava</button>
   <button data-tab="transfery"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>Transfery</button>
   <button data-tab="freehit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Free Hit</button>
-  <button data-tab="hraci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3 3 0 0 1 0 6M18 14c2 .8 3 2.8 3 6"/></svg>Hráči</button>
   <button data-tab="info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3l2.6 3.6 4.3-.6M12 3 9.4 6.6 5.1 6M9.4 6.6 10 11h4l.6-4.4M10 11l-3 3 1.5 4.5M14 11l3 3-1.5 4.5M8.5 18.5h7"/></svg>Zápasy</button>
 </div></nav>
 <div class="sheet-bg" id="shbg"></div>
@@ -241,11 +283,24 @@ function pitchPlayer(p, extra = "", gw = null) {
   return `<button class="pl" data-id="${p.id}">${extra}${flag(p)}${shirt(p.tim, p.poz === "GK")}
     <div class="plate"><div class="n">${esc(p.meno)}</div><div class="o"><span>${opp}</span><span class="x">${v.toFixed(1)}</span></div></div></button>`;
 }
-const PITCH_LINES = `<svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" stroke="rgba(255,255,255,.28)" stroke-width=".5">
-  <rect x="3" y="2" width="94" height="96" rx="1.5" vector-effect="non-scaling-stroke"/>
-  <rect x="26" y="2" width="48" height="15" vector-effect="non-scaling-stroke"/><rect x="38" y="2" width="24" height="6" vector-effect="non-scaling-stroke"/>
-  <path d="M3 98 H97" vector-effect="non-scaling-stroke"/><path d="M38 17 Q50 23 62 17" vector-effect="non-scaling-stroke"/>
-  <path d="M30 98 A20 14 0 0 1 70 98" vector-effect="non-scaling-stroke"/></svg>`;
+// ihrisko v perspektíve: hore brána, trávnik sa smerom dole rozširuje
+const PITCH_LINES = `<svg class="lines" viewBox="0 0 100 140" preserveAspectRatio="none">
+  <defs><linearGradient id="grs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16a34a"/><stop offset="1" stop-color="#0fb85a"/></linearGradient>
+    <clipPath id="fld"><polygon points="7,9 93,9 100,140 0,140"/></clipPath></defs>
+  <polygon points="7,9 93,9 100,140 0,140" fill="url(#grs)"/>
+  <g clip-path="url(#fld)" fill="#ffffff" opacity=".07">${Array.from({length: 9}, (_, i) => `<rect x="0" y="${9 + i * 15.5}" width="100" height="7.7"/>`).join("")}</g>
+  <g fill="none" stroke="rgba(255,255,255,.85)" stroke-width=".55" vector-effect="non-scaling-stroke">
+    <polygon points="9,12 91,12 97.6,140 2.4,140" vector-effect="non-scaling-stroke"/>
+    <polyline points="30,12 29.4,27 70.6,27 70,12" vector-effect="non-scaling-stroke"/>
+    <polyline points="41,12 40.8,18 59.2,18 59,12" vector-effect="non-scaling-stroke"/>
+    <path d="M42 27 Q50 34 58 27" vector-effect="non-scaling-stroke"/>
+    <path d="M4.6 104 H95.4" vector-effect="non-scaling-stroke"/>
+    <ellipse cx="50" cy="104" rx="11" ry="8" vector-effect="non-scaling-stroke"/>
+  </g>
+  <g stroke="rgba(255,255,255,.9)" stroke-width=".5" fill="rgba(255,255,255,.12)" vector-effect="non-scaling-stroke">
+    <path d="M40 12 V5.5 H60 V12" vector-effect="non-scaling-stroke"/></g>
+  <g stroke="rgba(255,255,255,.25)" stroke-width=".25" vector-effect="non-scaling-stroke">${Array.from({length: 8}, (_, i) => `<path d="M${42 + i * 2.5} 5.5 V12"/>`).join("")}</g>
+</svg>`;
 
 function viewZostava() {
   const capId = D.kapitan.id, vId = D.vicekapitan.id;
@@ -254,12 +309,7 @@ function viewZostava() {
   const badge = p => p.id === capId ? `<div class="badge c">C</div>` : p.id === vId ? `<div class="badge">V</div>` : "";
   return `
     <h2>Najlepšia zostava <span class="pill">${form}</span><span class="pill acc">${D.zostava_xp.toFixed(1)} b</span></h2>
-    <div class="pitch">
-      <svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" stroke="rgba(255,255,255,.28)" stroke-width=".5" vector-effect="non-scaling-stroke">
-        <rect x="3" y="2" width="94" height="96" rx="1.5" vector-effect="non-scaling-stroke"/>
-        <rect x="26" y="2" width="48" height="15" vector-effect="non-scaling-stroke"/><rect x="38" y="2" width="24" height="6" vector-effect="non-scaling-stroke"/>
-        <path d="M3 98 H97" vector-effect="non-scaling-stroke"/><path d="M38 17 Q50 23 62 17" vector-effect="non-scaling-stroke"/>
-        <path d="M30 98 A20 14 0 0 1 70 98" vector-effect="non-scaling-stroke"/></svg>
+    <div class="pitch">${PITCH_LINES}
       ${rows.map(r => `<div class="prow">${r.map(p => pitchPlayer(p, badge(p))).join("")}</div>`).join("")}
     </div>
     <div class="bench"><div class="lbl">Lavička</div><div class="prow">${D.lavicka.map((p, i) => pitchPlayer(p, `<div class="badge">${i === 0 ? "B" : i}</div>`)).join("")}</div></div>
@@ -268,7 +318,6 @@ function viewZostava() {
         ${shirt(p.tim, p.poz === "GK")}<div style="text-align:left"><small>${l}</small><b>${esc(p.meno)}</b></div>
         <div class="v">${(p.xp1 * m).toFixed(1)}<small>${m === 2 ? "body × 2" : "body"}</small></div></div>`).join("")}
     </div>
-    ${viewChipy()}
     <div id="fh">${viewFreeHit()}</div>
     <p class="help">Pod menom je najbližší súper a očakávané body v kole ${D.kolo}. Ťukni na hráča a uvidíš detail. Zostava je zložená z tvojich 15 hráčov z kola ${D.tim.zostava_z_kola}.</p>`;
 }
@@ -282,10 +331,25 @@ function trCard(t) {
     <div class="mid"><span class="arrow">→</span><span class="gain">+${t.zisk.toFixed(1)}</span></div>${side(t.dnu, "in", "DNU")}</div>
     ${t.von.sprava ? `<div class="news">⚠ ${esc(t.von.meno)}: ${esc(t.von.sprava)}</div>` : ""}</div>`;
 }
+function viewPlan() {
+  const p = D.plan; if (!p) return "";
+  return `<h2>Plán prestupov <span class="pill acc">+${p.zisk.toFixed(1)} b</span></h2>
+    <p class="help">Najlepší postup na ${p.kola.length} kôl. Máš <b style="color:var(--txt)">${p.volne} ${p.volne === 1 ? "voľný prestup" : p.volne < 5 ? "voľné prestupy" : "voľných prestupov"}</b>. Nevyužitý prestup sa prenesie (najviac 5). Bez prestupov by si mal ${p.bez_prestupov.toFixed(0)} b, s plánom ${p.body.toFixed(0)} b.</p>
+    <div class="timeline">${p.kola.map((k, i) => `<div class="tl ${i === 0 ? "now" : ""}">
+      <div class="tl-h"><b>Kolo ${k.kolo}</b>${i === 0 ? '<span class="pill acc" style="padding:1px 7px">teraz</span>' : ""}
+        <span class="ftb">${k.volne} voľn${k.volne === 1 ? "ý" : k.volne < 5 ? "é" : "ých"}</span>${k.hit ? `<span class="hit">−${k.hit} b</span>` : ""}<span class="tl-p">${k.body.toFixed(1)} b</span></div>
+      ${k.prestupy.length ? k.prestupy.map(t => { reg(t.von); reg(t.dnu); return `<div class="mv">
+        <span class="o" data-id="${t.von.id}">${shirt(t.von.tim, t.von.poz === "GK", "shirt sm")}${esc(t.von.meno)}</span><span class="ar">→</span>
+        <span class="i" data-id="${t.dnu.id}">${shirt(t.dnu.tim, t.dnu.poz === "GK", "shirt sm")}${esc(t.dnu.meno)} <small>£${t.dnu.cena.toFixed(1)}</small></span></div>`; }).join("")
+        : `<div class="mv save">💾 Ušetri prestup na ďalšie kolo</div>`}
+    </div>`).join("")}</div>
+    <p class="help">Plán vychádza z tvojej zostavy z kola ${D.tim.zostava_z_kola}. Ak si už prestupy spravil, appka ich uvidí po uzávierke. Free Hit v pláne nie je, ten rieši vlastná záložka.</p>`;
+}
 function viewTransfery() {
-  return `<h2>Odporúčané transfery <span class="pill">${D.horizont.length} kôl</span></h2>
+  return `${viewPlan()}<h2 style="margin-top:18px">Ďalšie možnosti <span class="pill">${D.horizont.length} kôl</span></h2>
     <p class="help">Číslo v strede je, o koľko bodov viac by si mal získať za najbližších ${D.horizont.length} kôl. Rozpočet: banka £${D.tim.banka.toFixed(1)} plus cena predaného hráča.</p>
-    ${D.transfery.length ? D.transfery.map(trCard).join("") : `<div class="card empty">Žiadny transfer nie je výrazne lepší. Ušetri si ho na ďalšie kolo.</div>`}
+    ${D.transfery.length ? D.transfery.slice(0, 5).map(trCard).join("") : `<div class="card empty">Žiadny transfer nie je výrazne lepší. Ušetri si ho na ďalšie kolo.</div>`}
+    <div id="hraci" style="margin-top:18px">${viewHraci()}</div>
     <div class="legend">Náročnosť zápasu: <span class="fdr f1">1</span><span class="fdr f2">2</span><span class="fdr f3">3</span><span class="fdr f4">4</span><span class="fdr f5">5</span></div>`;
 }
 
@@ -421,11 +485,11 @@ function viewChipy() {
   const later = c.filter(x => x.od > D.kolo);
   const free = cur.filter(x => !x.pouzity);
   const end = cur.length ? Math.max(...cur.map(x => x.do)) : 0;
-  return `<h2 style="margin-top:18px">Chipy <span class="pill">${free.length} z ${cur.length} ostáva</span></h2>
-    <div class="chipgrid">${cur.map(x => `<div class="chipc ${x.pouzity ? "used" : "free"}"><div class="ic">${CHIP_IC[x.kod] || "?"}</div><b>${esc(x.nazov)}</b>
+  return `<h2 style="margin-top:6px;grid-column:1/-1">Chipy <span class="pill">${free.length} z ${cur.length} ostáva</span></h2>
+    <div class="chipgrid" style="grid-column:1/-1">${cur.map(x => `<div class="chipc ${x.pouzity ? "used" : "free"}"><div class="ic">${CHIP_IC[x.kod] || "?"}</div><b>${esc(x.nazov)}</b>
       <small>${x.pouzity ? "kolo " + x.pouzity : "do kola " + x.do}</small></div>`).join("")}</div>
-    ${free.length ? `<div class="alert">⏳ ${free.map(x => esc(x.nazov)).join(", ")} prepadne po kole ${end}. Ostávajú ${end - D.kolo + 1} kolá (${D.kolo}–${end}), kedy ho môžeš použiť.</div>` : ""}
-    ${later.length ? `<p class="help" style="margin-top:8px">Od kola ${Math.min(...later.map(x => x.od))} dostaneš novú sadu: ${later.map(x => esc(x.nazov)).join(", ")}.</p>` : ""}`;
+    ${free.length ? `<div class="alert" style="grid-column:1/-1">⏳ ${free.map(x => esc(x.nazov)).join(", ")} prepadne po kole ${end}. Ostávajú ${end - D.kolo + 1} kolá (${D.kolo}–${end}), kedy ho môžeš použiť.</div>` : ""}
+    ${later.length ? `<p class="help" style="margin-top:8px;grid-column:1/-1">Od kola ${Math.min(...later.map(x => x.od))} dostaneš novú sadu: ${later.map(x => esc(x.nazov)).join(", ")}.</p>` : ""}`;
 }
 
 let topPos = "MID";
@@ -467,12 +531,78 @@ function viewInfo() {
     <div class="card help" style="margin:0 0 10px">Dáta aktualizované: <b style="color:var(--txt)">${esc(D.vygenerovane)}</b>. Odhady sú pomôcka, nie istota.</div>`;
 }
 
-let tab = ["zostava","transfery","freehit","hraci","info"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "zostava";
+function viewPrehlad() {
+  const k = D.kapitan, p = D.plan, f = D.free_hit, now = p && p.kola[0];
+  const fhChip = (D.chipy || []).find(c => c.kod === "freehit" && c.od <= D.kolo && D.kolo <= c.do && !c.pouzity);
+  const z = (D.zapasy || []).slice();
+  const cs = z.flatMap(m => [{t: m.domaci, n: m.domaci_cele, v: m.cs_d, s: m.hostia}, {t: m.hostia, n: m.hostia_cele, v: m.cs_h, s: m.domaci}]).sort((a, b) => b.v - a.v).slice(0, 3);
+  const gl = z.flatMap(m => [{t: m.domaci, n: m.domaci_cele, v: m.gol_d, s: m.hostia}, {t: m.hostia, n: m.hostia_cele, v: m.gol_h, s: m.domaci}]).sort((a, b) => b.v - a.v).slice(0, 3);
+  const all = D.zostava.concat(D.lavicka);
+  const risk = all.filter(x => x.stav !== "a");
+  const top3 = Object.values(D.top).flat().sort((a, b) => b.xp1 - a.xp1).slice(0, 3);
+  sid = 3000;
+  return `<div class="dash">
+    <div class="tile wide hero-t" data-goto="zostava">
+      <div class="lbl">Očakávané body v kole ${D.kolo}</div>
+      <div class="bignum">${D.zostava_xp.toFixed(1)}</div>
+      <div class="sub2">najlepšia zostava ${D.zostava.filter(x => x.poz === "DEF").length}-${D.zostava.filter(x => x.poz === "MID").length}-${D.zostava.filter(x => x.poz === "FWD").length} z tvojich 15 hráčov</div>
+      <span class="go">Zostava →</span>
+    </div>
+    <div class="tile" data-id="${reg(k)}">
+      <div class="lbl">Kapitán</div>
+      <div class="capt">${shirt(k.tim, k.poz === "GK")}<div><b>${esc(k.meno)}</b><small>${(k.fx || []).filter(x => x.kolo === D.kolo).map(oppTxt).join(", ")}</small></div></div>
+      <div class="val">${(k.xp1 * 2).toFixed(1)} <small>b × 2</small></div>
+    </div>
+    <div class="tile" data-goto="transfery">
+      <div class="lbl">Voľné prestupy</div>
+      <div class="bignum sm">${p ? p.volne : "–"}<small> / 5</small></div>
+      <div class="sub2">${p ? `plán na ${p.kola.length} kôl: <b class="g">+${p.zisk.toFixed(1)} b</b>` : ""}</div>
+    </div>
+    ${now ? `<div class="tile wide" data-goto="transfery">
+      <div class="lbl">Prestupy na kolo ${now.kolo} <span class="go">Plán →</span></div>
+      ${now.prestupy.length ? now.prestupy.map(t => `<div class="mv"><span class="o">${shirt(t.von.tim, t.von.poz === "GK", "shirt sm")}${esc(t.von.meno)}</span><span class="ar">→</span><span class="i">${shirt(t.dnu.tim, t.dnu.poz === "GK", "shirt sm")}${esc(t.dnu.meno)}</span></div>`).join("")
+        : `<div class="mv save">💾 Toto kolo prestup ušetri</div>`}
+    </div>` : ""}
+    ${fhChip && f && f.kola ? `<div class="tile wide fh-t" data-goto="freehit">
+      <div class="lbl">⚡ Free Hit · prepadne po kole ${fhChip.do}</div>
+      <div class="fhmini">${f.kola.map(r => `<div class="${r.kolo === f.odporucane ? "best" : ""}"><span>Kolo ${r.kolo}</span><b>+${r.zisk.toFixed(1)}</b></div>`).join("")}</div>
+      <div class="sub2">Najviac ti prinesie v kole <b class="g">${f.odporucane}</b>. Ťukni a namodeluj si tím.</div>
+    </div>` : ""}
+    ${risk.length ? `<div class="tile wide warn-t">
+      <div class="lbl">⚠ Pozor v tvojom tíme</div>
+      ${risk.map(x => `<div class="rk" data-id="${reg(x)}">${shirt(x.tim, x.poz === "GK", "shirt sm")}<b>${esc(x.meno)}</b><small>${esc(x.sprava || "neistý štart")}</small></div>`).join("")}
+    </div>` : ""}
+    <div class="tile" data-goto="info">
+      <div class="lbl">Čisté konto</div>
+      ${cs.map(x => `<div class="mini">${shirt(x.t, false, "shirt xs")}<span>${esc(x.t)} <small>vs ${esc(x.s)}</small></span><b>${Math.round(x.v * 100)}%</b></div>`).join("")}
+    </div>
+    <div class="tile" data-goto="info">
+      <div class="lbl">Najviac gólov</div>
+      ${gl.map(x => `<div class="mini">${shirt(x.t, false, "shirt xs")}<span>${esc(x.t)} <small>vs ${esc(x.s)}</small></span><b>${x.v.toFixed(1)}</b></div>`).join("")}
+    </div>
+    <div class="tile wide">
+      <div class="lbl">Najlepší hráči kola ${D.kolo}</div>
+      ${top3.map((x, i) => `<div class="rk" data-id="${reg(x)}"><span class="no">${i + 1}</span>${shirt(x.tim, x.poz === "GK", "shirt sm")}<b>${esc(x.meno)}</b><small>${esc(x.tim)} · £${x.cena.toFixed(1)}</small><span class="v2">${x.xp1.toFixed(1)}</span></div>`).join("")}
+    </div>
+    ${viewChipy()}
+    <p class="help" style="grid-column:1/-1">Aktualizované ${esc(D.vygenerovane)}${D.kurzy && D.kurzy.zapasov ? " · s kurzami stávkových kancelárií" : ""}. Dáta sa obnovujú samy každé 2 hodiny.</p>
+  </div>`;
+}
+
+let tab = ["prehlad","zostava","transfery","freehit","info"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "prehlad";
 function render() {
   sid = 0;
   const t = D.tim;
   $("#app").innerHTML = `
     <header>
+      <svg class="swoosh" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice">
+        <defs><linearGradient id="sw1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04f5ff"/><stop offset="1" stop-color="#00ff87"/></linearGradient>
+          <linearGradient id="sw2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00ff87" stop-opacity=".9"/><stop offset="1" stop-color="#04f5ff" stop-opacity=".2"/></linearGradient></defs>
+        <path d="M250 0 H400 V120 C360 70 300 60 250 0 Z" fill="url(#sw1)" opacity=".55"/>
+        <path d="M400 150 C340 170 300 230 290 260 H400 Z" fill="url(#sw2)" opacity=".45"/>
+        <path d="M0 210 C60 190 120 215 170 260 H0 Z" fill="#963cff" opacity=".35"/>
+        <path d="M0 0 H120 C90 40 40 50 0 50 Z" fill="#e90052" opacity=".22"/>
+      </svg>
       <div class="kicker">FPL asistent · kolo ${D.kolo}</div>
       <h1>${esc(t.nazov)}</h1>
       <div class="stats">
@@ -482,10 +612,10 @@ function render() {
       </div>
       <div class="deadline"><span class="gw">KOLO ${D.kolo}</span><div>Uzávierka<small>${fmtDate(D.uzavierka)}</small></div><div class="cd" id="cd"></div></div>
     </header>
+    <section id="prehlad">${viewPrehlad()}</section>
     <section id="zostava">${viewZostava()}</section>
     <section id="transfery">${viewTransfery()}</section>
     <section id="freehit">${viewFH()}</section>
-    <section id="hraci">${viewHraci()}</section>
     <section id="info">${viewInfo()}</section>`;
   showTab(tab);
   tick();
@@ -532,7 +662,7 @@ document.addEventListener("click", e => {
   const fg = e.target.closest("[data-fhgw]"); if (fg) { FHS.gw = +fg.dataset.fhgw; fhSave(); rerenderFH(); return; }
   const fa = e.target.closest("[data-fhact]"); if (fa) { fhAction(fa.dataset.fhact, fa.dataset); return; }
   const fp = e.target.closest("[data-fhid]"); if (fp) { openFhPlayer(+fp.dataset.fhid); return; }
-  const ch = e.target.closest(".chip"); if (ch) { topPos = ch.dataset.pos; $("#hraci").innerHTML = viewHraci(); return; }
+  const ch = e.target.closest(".chip[data-pos]"); if (ch) { topPos = ch.dataset.pos; $("#hraci").innerHTML = viewHraci(); return; }
   const pl = e.target.closest("[data-id]"); if (pl && !e.target.closest("#sheet")) { openPlayer(+pl.dataset.id); return; }
 });
 $("#shbg").onclick = closeSheet;
