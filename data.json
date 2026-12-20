@@ -1,5 +1,5 @@
 {
- "vygenerovane": "2026-12-20 01:10 UTC",
+ "vygenerovane": "2026-12-20 01:15 UTC",
  "kolo": 17,
  "uzavierka": "2026-12-26T11:00:00Z",
  "horizont": [
@@ -12,7 +12,7 @@
  "tim": {
   "nazov": "Rovinka FC",
   "body": 849,
-  "poradie": 4304119,
+  "poradie": 4304118,
   "banka": 0.8,
   "zostava_z_kola": 16
  },
