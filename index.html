@@ -561,8 +561,8 @@ function viewPrehlad() {
     ${D.ai ? `<div class="tile wide ai-t">
       <div class="lbl">🤖 Správy pred kolom ${D.kolo} <span class="go" style="color:var(--mut)">${fmtDate(D.ai.vygenerovane)}</span></div>
       <ul>${D.ai.suhrn.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
-      <div class="sub2">AI prečítala správy o ${D.ai.hracov} hráčoch a upravila ich šancu nastúpiť. Číslo v krúžku pri hráčovi = šanca v %.</div>
-    </div>` : `<div class="tile wide ai-t off"><div class="lbl">🤖 Správy pred kolom</div><div class="sub2">AI súhrn tlačoviek a zranení sa spustí sám 36 hodín pred uzávierkou.</div></div>`}
+      <div class="sub2">Správy o ${D.ai.hracov} hráčoch sú započítané a upravila ich šancu nastúpiť. Číslo v krúžku pri hráčovi = šanca v %.</div>
+    </div>` : ""}
     <div class="tile" data-id="${reg(k)}">
       <div class="lbl">Kapitán</div>
       <div class="capt">${shirt(k.tim, k.poz === "GK")}<div><b>${esc(k.meno)}</b><small>${(k.fx || []).filter(x => x.kolo === D.kolo).map(oppTxt).join(", ")}</small></div></div>
