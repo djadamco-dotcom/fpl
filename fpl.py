@@ -358,6 +358,21 @@ def main():
                 "lavicka": [card(p) for p in fbench],
                 "zapasov": sum(len(team_fixtures(t, gw)) for t in teams) // 2,
             })
+        # zásobník hráčov na ručné modelovanie: top 30 na post pre každé kolo Free Hitu
+        pool_ids = set()
+        for k, gw in enumerate(gws):
+            if gw > fh_chip["do"]:
+                break
+            for pos in POS:
+                c = sorted([p for p in pool if p["element_type"] == pos], key=lambda p: -p["xp"][k])[:30]
+                pool_ids.update(p["id"] for p in c)
+        for r in fh["kola"]:
+            pool_ids.update(p["id"] for p in r["zostava"] + r["lavicka"])
+        pool_ids.update(p["id"] for p in squad)
+        cheapest = {pos: sorted([p for p in players if p["element_type"] == pos and p.get("status") == "a"], key=lambda p: p["now_cost"])[:6] for pos in POS}
+        for c in cheapest.values():
+            pool_ids.update(p["id"] for p in c)
+        fh["pool"] = [card(by_id[i]) for i in sorted(pool_ids)]
         if fh["kola"]:
             fh["odporucane"] = max(fh["kola"], key=lambda r: r["zisk"])["kolo"]
 
