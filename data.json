@@ -1,5 +1,5 @@
 {
- "vygenerovane": "2026-12-25 14:00 UTC",
+ "vygenerovane": "2026-12-25 19:53 UTC",
  "kolo": 17,
  "uzavierka": "2026-12-26T11:00:00Z",
  "horizont": [
@@ -12,7 +12,7 @@
  "tim": {
   "nazov": "Rovinka FC",
   "body": 873,
-  "poradie": 4564583,
+  "poradie": 4564577,
   "banka": 0.8,
   "zostava_z_kola": 16
  },
@@ -25,7 +25,7 @@
   "xp1": 7.33,
   "xpH": 36.08,
   "forma": 8.4,
-  "vlastnictvo": 78.8,
+  "vlastnictvo": 78.7,
   "stav": "a",
   "sprava": "",
   "zapasy": [
@@ -89,7 +89,7 @@
   "xp1": 5.53,
   "xpH": 28.04,
   "forma": 5.6,
-  "vlastnictvo": 37.3,
+  "vlastnictvo": 37.2,
   "stav": "a",
   "sprava": "",
   "zapasy": [
@@ -410,7 +410,7 @@
    "xp1": 5.53,
    "xpH": 28.04,
    "forma": 5.6,
-   "vlastnictvo": 37.3,
+   "vlastnictvo": 37.2,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -474,7 +474,7 @@
    "xp1": 4.82,
    "xpH": 22.86,
    "forma": 5.6,
-   "vlastnictvo": 14.7,
+   "vlastnictvo": 14.6,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -666,7 +666,7 @@
    "xp1": 7.33,
    "xpH": 36.08,
    "forma": 8.4,
-   "vlastnictvo": 78.8,
+   "vlastnictvo": 78.7,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -730,7 +730,7 @@
    "xp1": 5.33,
    "xpH": 22.0,
    "forma": 7.0,
-   "vlastnictvo": 29.5,
+   "vlastnictvo": 29.7,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -794,7 +794,7 @@
    "xp1": 4.79,
    "xpH": 22.04,
    "forma": 5.0,
-   "vlastnictvo": 7.2,
+   "vlastnictvo": 7.3,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -1053,7 +1053,7 @@
    "xp1": 0.0,
    "xpH": 11.38,
    "forma": 2.8,
-   "vlastnictvo": 4.7,
+   "vlastnictvo": 4.6,
    "stav": "s",
    "sprava": "Suspended until 30 Dec",
    "zapasy": [
@@ -1251,7 +1251,7 @@
     "xp1": 0.0,
     "xpH": 11.38,
     "forma": 2.8,
-    "vlastnictvo": 4.7,
+    "vlastnictvo": 4.6,
     "stav": "s",
     "sprava": "Suspended until 30 Dec",
     "zapasy": [
@@ -1315,7 +1315,7 @@
     "xp1": 6.14,
     "xpH": 31.74,
     "forma": 5.8,
-    "vlastnictvo": 55.4,
+    "vlastnictvo": 55.5,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -1446,7 +1446,7 @@
     "xp1": 5.29,
     "xpH": 27.1,
     "forma": 7.0,
-    "vlastnictvo": 6.3,
+    "vlastnictvo": 6.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -1708,7 +1708,7 @@
     "xp1": 5.16,
     "xpH": 24.8,
     "forma": 7.8,
-    "vlastnictvo": 5.1,
+    "vlastnictvo": 5.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -1906,7 +1906,7 @@
     "xp1": 0.0,
     "xpH": 11.38,
     "forma": 2.8,
-    "vlastnictvo": 4.7,
+    "vlastnictvo": 4.6,
     "stav": "s",
     "sprava": "Suspended until 30 Dec",
     "zapasy": [
@@ -2101,7 +2101,7 @@
     "xp1": 3.83,
     "xpH": 19.97,
     "forma": 8.4,
-    "vlastnictvo": 4.1,
+    "vlastnictvo": 4.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -2183,7 +2183,7 @@
        "xp1": 0.0,
        "xpH": 11.38,
        "forma": 2.8,
-       "vlastnictvo": 4.7,
+       "vlastnictvo": 4.6,
        "stav": "s",
        "sprava": "Suspended until 30 Dec",
        "zapasy": [
@@ -2247,7 +2247,7 @@
        "xp1": 6.14,
        "xpH": 31.74,
        "forma": 5.8,
-       "vlastnictvo": 55.4,
+       "vlastnictvo": 55.5,
        "stav": "a",
        "sprava": "",
        "zapasy": [
@@ -2599,7 +2599,7 @@
        "xp1": 4.79,
        "xpH": 22.04,
        "forma": 5.0,
-       "vlastnictvo": 7.2,
+       "vlastnictvo": 7.3,
        "stav": "a",
        "sprava": "",
        "zapasy": [
@@ -2663,7 +2663,7 @@
        "xp1": 4.98,
        "xpH": 26.87,
        "forma": 5.4,
-       "vlastnictvo": 29.9,
+       "vlastnictvo": 29.7,
        "stav": "a",
        "sprava": "",
        "zapasy": [
@@ -2738,7 +2738,7 @@
        "xp1": 4.82,
        "xpH": 22.86,
        "forma": 5.6,
-       "vlastnictvo": 14.7,
+       "vlastnictvo": 14.6,
        "stav": "a",
        "sprava": "",
        "zapasy": [
@@ -2802,7 +2802,7 @@
        "xp1": 4.63,
        "xpH": 25.1,
        "forma": 3.6,
-       "vlastnictvo": 33.3,
+       "vlastnictvo": 32.8,
        "stav": "a",
        "sprava": "",
        "zapasy": [
@@ -3006,7 +3006,7 @@
       "xp1": 6.14,
       "xpH": 31.74,
       "forma": 5.8,
-      "vlastnictvo": 55.4,
+      "vlastnictvo": 55.5,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -3136,7 +3136,7 @@
       "xp1": 4.94,
       "xpH": 23.53,
       "forma": 3.6,
-      "vlastnictvo": 31.1,
+      "vlastnictvo": 31.2,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -3201,7 +3201,7 @@
       "xp1": 6.1,
       "xpH": 28.14,
       "forma": 7.8,
-      "vlastnictvo": 20.8,
+      "vlastnictvo": 21.0,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -3266,7 +3266,7 @@
       "xp1": 5.91,
       "xpH": 26.92,
       "forma": 4.4,
-      "vlastnictvo": 20.1,
+      "vlastnictvo": 20.2,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -3396,7 +3396,7 @@
       "xp1": 5.53,
       "xpH": 28.04,
       "forma": 5.6,
-      "vlastnictvo": 37.3,
+      "vlastnictvo": 37.2,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -3526,7 +3526,7 @@
       "xp1": 7.33,
       "xpH": 36.08,
       "forma": 8.4,
-      "vlastnictvo": 78.8,
+      "vlastnictvo": 78.7,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -3591,7 +3591,7 @@
       "xp1": 5.33,
       "xpH": 22.0,
       "forma": 7.0,
-      "vlastnictvo": 29.5,
+      "vlastnictvo": 29.7,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -3722,7 +3722,7 @@
       "xp1": 2.01,
       "xpH": 10.56,
       "forma": 2.0,
-      "vlastnictvo": 6.1,
+      "vlastnictvo": 6.2,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -3850,7 +3850,7 @@
       "xp1": 0.12,
       "xpH": 0.6,
       "forma": 0.0,
-      "vlastnictvo": 3.6,
+      "vlastnictvo": 3.7,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -3990,7 +3990,7 @@
       "xp1": 6.14,
       "xpH": 31.74,
       "forma": 5.8,
-      "vlastnictvo": 55.4,
+      "vlastnictvo": 55.5,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -4185,7 +4185,7 @@
       "xp1": 6.1,
       "xpH": 28.14,
       "forma": 7.8,
-      "vlastnictvo": 20.8,
+      "vlastnictvo": 21.0,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -4315,7 +4315,7 @@
       "xp1": 4.63,
       "xpH": 25.1,
       "forma": 3.6,
-      "vlastnictvo": 33.3,
+      "vlastnictvo": 32.8,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -4380,7 +4380,7 @@
       "xp1": 5.91,
       "xpH": 26.92,
       "forma": 4.4,
-      "vlastnictvo": 20.1,
+      "vlastnictvo": 20.2,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -4445,7 +4445,7 @@
       "xp1": 5.53,
       "xpH": 28.04,
       "forma": 5.6,
-      "vlastnictvo": 37.3,
+      "vlastnictvo": 37.2,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -4510,7 +4510,7 @@
       "xp1": 7.33,
       "xpH": 36.08,
       "forma": 8.4,
-      "vlastnictvo": 78.8,
+      "vlastnictvo": 78.7,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -4575,7 +4575,7 @@
       "xp1": 4.98,
       "xpH": 26.87,
       "forma": 5.4,
-      "vlastnictvo": 29.9,
+      "vlastnictvo": 29.7,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -4706,7 +4706,7 @@
       "xp1": 2.01,
       "xpH": 10.56,
       "forma": 2.0,
-      "vlastnictvo": 6.1,
+      "vlastnictvo": 6.2,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -4834,7 +4834,7 @@
       "xp1": 0.12,
       "xpH": 0.6,
       "forma": 0.0,
-      "vlastnictvo": 3.6,
+      "vlastnictvo": 3.7,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -4974,7 +4974,7 @@
       "xp1": 6.14,
       "xpH": 31.74,
       "forma": 5.8,
-      "vlastnictvo": 55.4,
+      "vlastnictvo": 55.5,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5104,7 +5104,7 @@
       "xp1": 4.94,
       "xpH": 23.53,
       "forma": 3.6,
-      "vlastnictvo": 31.1,
+      "vlastnictvo": 31.2,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5234,7 +5234,7 @@
       "xp1": 5.16,
       "xpH": 24.8,
       "forma": 7.8,
-      "vlastnictvo": 5.1,
+      "vlastnictvo": 5.4,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5299,7 +5299,7 @@
       "xp1": 5.91,
       "xpH": 26.92,
       "forma": 4.4,
-      "vlastnictvo": 20.1,
+      "vlastnictvo": 20.2,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5364,7 +5364,7 @@
       "xp1": 5.53,
       "xpH": 28.04,
       "forma": 5.6,
-      "vlastnictvo": 37.3,
+      "vlastnictvo": 37.2,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5494,7 +5494,7 @@
       "xp1": 7.33,
       "xpH": 36.08,
       "forma": 8.4,
-      "vlastnictvo": 78.8,
+      "vlastnictvo": 78.7,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5559,7 +5559,7 @@
       "xp1": 4.98,
       "xpH": 25.31,
       "forma": 2.0,
-      "vlastnictvo": 22.2,
+      "vlastnictvo": 22.0,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5690,7 +5690,7 @@
       "xp1": 2.01,
       "xpH": 10.56,
       "forma": 2.0,
-      "vlastnictvo": 6.1,
+      "vlastnictvo": 6.2,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5818,7 +5818,7 @@
       "xp1": 0.12,
       "xpH": 0.6,
       "forma": 0.0,
-      "vlastnictvo": 3.6,
+      "vlastnictvo": 3.7,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -6079,7 +6079,7 @@
     "xp1": 4.94,
     "xpH": 23.53,
     "forma": 3.6,
-    "vlastnictvo": 31.1,
+    "vlastnictvo": 31.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -6143,7 +6143,7 @@
     "xp1": 3.46,
     "xpH": 16.29,
     "forma": 1.4,
-    "vlastnictvo": 37.7,
+    "vlastnictvo": 37.5,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -6335,7 +6335,7 @@
     "xp1": 5.91,
     "xpH": 26.92,
     "forma": 4.4,
-    "vlastnictvo": 20.1,
+    "vlastnictvo": 20.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -6463,7 +6463,7 @@
     "xp1": 4.79,
     "xpH": 22.04,
     "forma": 5.0,
-    "vlastnictvo": 7.2,
+    "vlastnictvo": 7.3,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -6655,7 +6655,7 @@
     "xp1": 3.04,
     "xpH": 14.66,
     "forma": 1.0,
-    "vlastnictvo": 16.3,
+    "vlastnictvo": 16.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -6719,7 +6719,7 @@
     "xp1": 4.64,
     "xpH": 23.31,
     "forma": 3.8,
-    "vlastnictvo": 42.4,
+    "vlastnictvo": 42.5,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -6975,7 +6975,7 @@
     "xp1": 3.83,
     "xpH": 19.97,
     "forma": 8.4,
-    "vlastnictvo": 4.1,
+    "vlastnictvo": 4.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -7103,7 +7103,7 @@
     "xp1": 2.77,
     "xpH": 13.81,
     "forma": 2.6,
-    "vlastnictvo": 3.9,
+    "vlastnictvo": 3.8,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -7359,7 +7359,7 @@
     "xp1": 4.63,
     "xpH": 25.1,
     "forma": 3.6,
-    "vlastnictvo": 33.3,
+    "vlastnictvo": 32.8,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -7423,7 +7423,7 @@
     "xp1": 3.95,
     "xpH": 21.42,
     "forma": 3.0,
-    "vlastnictvo": 28.1,
+    "vlastnictvo": 27.5,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -7615,7 +7615,7 @@
     "xp1": 4.19,
     "xpH": 19.8,
     "forma": 4.0,
-    "vlastnictvo": 6.9,
+    "vlastnictvo": 7.0,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -7743,7 +7743,7 @@
     "xp1": 3.18,
     "xpH": 15.1,
     "forma": 2.0,
-    "vlastnictvo": 6.4,
+    "vlastnictvo": 6.3,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -7807,7 +7807,7 @@
     "xp1": 5.16,
     "xpH": 24.8,
     "forma": 7.8,
-    "vlastnictvo": 5.1,
+    "vlastnictvo": 5.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -7935,7 +7935,7 @@
     "xp1": 4.45,
     "xpH": 21.08,
     "forma": 3.2,
-    "vlastnictvo": 10.7,
+    "vlastnictvo": 11.1,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -8191,7 +8191,7 @@
     "xp1": 3.92,
     "xpH": 18.49,
     "forma": 2.4,
-    "vlastnictvo": 19.7,
+    "vlastnictvo": 19.6,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -8255,7 +8255,7 @@
     "xp1": 3.38,
     "xpH": 17.07,
     "forma": 5.2,
-    "vlastnictvo": 1.3,
+    "vlastnictvo": 1.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -8383,7 +8383,7 @@
     "xp1": 6.14,
     "xpH": 31.74,
     "forma": 5.8,
-    "vlastnictvo": 55.4,
+    "vlastnictvo": 55.5,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -8575,7 +8575,7 @@
     "xp1": 5.29,
     "xpH": 27.1,
     "forma": 7.0,
-    "vlastnictvo": 6.3,
+    "vlastnictvo": 6.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -8959,7 +8959,7 @@
     "xp1": 4.78,
     "xpH": 23.98,
     "forma": 6.2,
-    "vlastnictvo": 5.6,
+    "vlastnictvo": 5.7,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -9087,7 +9087,7 @@
     "xp1": 2.06,
     "xpH": 8.36,
     "forma": 0.2,
-    "vlastnictvo": 26.2,
+    "vlastnictvo": 26.6,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -9151,7 +9151,7 @@
     "xp1": 4.98,
     "xpH": 26.87,
     "forma": 5.4,
-    "vlastnictvo": 29.9,
+    "vlastnictvo": 29.7,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -9215,7 +9215,7 @@
     "xp1": 3.81,
     "xpH": 18.07,
     "forma": 4.8,
-    "vlastnictvo": 2.1,
+    "vlastnictvo": 2.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -9407,7 +9407,7 @@
     "xp1": 2.01,
     "xpH": 10.56,
     "forma": 2.0,
-    "vlastnictvo": 6.1,
+    "vlastnictvo": 6.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -10623,7 +10623,7 @@
     "xp1": 4.83,
     "xpH": 22.19,
     "forma": 3.8,
-    "vlastnictvo": 11.5,
+    "vlastnictvo": 11.6,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -10943,7 +10943,7 @@
     "xp1": 0.12,
     "xpH": 0.6,
     "forma": 0.0,
-    "vlastnictvo": 3.6,
+    "vlastnictvo": 3.7,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -11775,7 +11775,7 @@
     "xp1": 5.33,
     "xpH": 22.0,
     "forma": 7.0,
-    "vlastnictvo": 29.5,
+    "vlastnictvo": 29.7,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -11967,7 +11967,7 @@
     "xp1": 4.29,
     "xpH": 21.77,
     "forma": 4.0,
-    "vlastnictvo": 9.1,
+    "vlastnictvo": 9.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -12031,7 +12031,7 @@
     "xp1": 5.53,
     "xpH": 28.04,
     "forma": 5.6,
-    "vlastnictvo": 37.3,
+    "vlastnictvo": 37.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -12095,7 +12095,7 @@
     "xp1": 3.36,
     "xpH": 17.01,
     "forma": 3.6,
-    "vlastnictvo": 5.6,
+    "vlastnictvo": 5.7,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -12159,7 +12159,7 @@
     "xp1": 4.18,
     "xpH": 21.17,
     "forma": 3.8,
-    "vlastnictvo": 16.4,
+    "vlastnictvo": 16.3,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -12287,7 +12287,7 @@
     "xp1": 4.98,
     "xpH": 25.31,
     "forma": 2.0,
-    "vlastnictvo": 22.2,
+    "vlastnictvo": 22.0,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -12543,7 +12543,7 @@
     "xp1": 3.44,
     "xpH": 17.72,
     "forma": 3.2,
-    "vlastnictvo": 11.2,
+    "vlastnictvo": 11.1,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -12735,7 +12735,7 @@
     "xp1": 7.33,
     "xpH": 36.08,
     "forma": 8.4,
-    "vlastnictvo": 78.8,
+    "vlastnictvo": 78.7,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -12927,7 +12927,7 @@
     "xp1": 6.1,
     "xpH": 28.14,
     "forma": 7.8,
-    "vlastnictvo": 20.8,
+    "vlastnictvo": 21.0,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -13631,7 +13631,7 @@
     "xp1": 4.82,
     "xpH": 22.86,
     "forma": 5.6,
-    "vlastnictvo": 14.7,
+    "vlastnictvo": 14.6,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -13887,7 +13887,7 @@
     "xp1": 3.32,
     "xpH": 16.44,
     "forma": 2.8,
-    "vlastnictvo": 16.4,
+    "vlastnictvo": 16.3,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -14335,7 +14335,7 @@
     "xp1": 3.49,
     "xpH": 17.69,
     "forma": 6.0,
-    "vlastnictvo": 2.8,
+    "vlastnictvo": 2.9,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -14399,7 +14399,7 @@
     "xp1": 2.85,
     "xpH": 14.37,
     "forma": 4.6,
-    "vlastnictvo": 3.0,
+    "vlastnictvo": 3.1,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -14911,7 +14911,7 @@
     "xp1": 2.03,
     "xpH": 9.99,
     "forma": 0.8,
-    "vlastnictvo": 2.1,
+    "vlastnictvo": 2.0,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -15039,7 +15039,7 @@
     "xp1": 0.0,
     "xpH": 11.38,
     "forma": 2.8,
-    "vlastnictvo": 4.7,
+    "vlastnictvo": 4.6,
     "stav": "s",
     "sprava": "Suspended until 30 Dec",
     "zapasy": [
@@ -16674,7 +16674,7 @@
     "xp1": 3.32,
     "xpH": 16.44,
     "forma": 2.8,
-    "vlastnictvo": 16.4,
+    "vlastnictvo": 16.3,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -16868,7 +16868,7 @@
     "xp1": 6.14,
     "xpH": 31.74,
     "forma": 5.8,
-    "vlastnictvo": 55.4,
+    "vlastnictvo": 55.5,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -17124,7 +17124,7 @@
     "xp1": 4.94,
     "xpH": 23.53,
     "forma": 3.6,
-    "vlastnictvo": 31.1,
+    "vlastnictvo": 31.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -17380,7 +17380,7 @@
     "xp1": 4.29,
     "xpH": 21.77,
     "forma": 4.0,
-    "vlastnictvo": 9.1,
+    "vlastnictvo": 9.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -17638,7 +17638,7 @@
     "xp1": 6.1,
     "xpH": 28.14,
     "forma": 7.8,
-    "vlastnictvo": 20.8,
+    "vlastnictvo": 21.0,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -17702,7 +17702,7 @@
     "xp1": 5.53,
     "xpH": 28.04,
     "forma": 5.6,
-    "vlastnictvo": 37.3,
+    "vlastnictvo": 37.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -17766,7 +17766,7 @@
     "xp1": 5.29,
     "xpH": 27.1,
     "forma": 7.0,
-    "vlastnictvo": 6.3,
+    "vlastnictvo": 6.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -17830,7 +17830,7 @@
     "xp1": 5.91,
     "xpH": 26.92,
     "forma": 4.4,
-    "vlastnictvo": 20.1,
+    "vlastnictvo": 20.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -17958,7 +17958,7 @@
     "xp1": 4.63,
     "xpH": 25.1,
     "forma": 3.6,
-    "vlastnictvo": 33.3,
+    "vlastnictvo": 32.8,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18022,7 +18022,7 @@
     "xp1": 5.16,
     "xpH": 24.8,
     "forma": 7.8,
-    "vlastnictvo": 5.1,
+    "vlastnictvo": 5.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18086,7 +18086,7 @@
     "xp1": 4.78,
     "xpH": 23.98,
     "forma": 6.2,
-    "vlastnictvo": 5.6,
+    "vlastnictvo": 5.7,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18152,7 +18152,7 @@
     "xp1": 7.33,
     "xpH": 36.08,
     "forma": 8.4,
-    "vlastnictvo": 78.8,
+    "vlastnictvo": 78.7,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18216,7 +18216,7 @@
     "xp1": 4.98,
     "xpH": 26.87,
     "forma": 5.4,
-    "vlastnictvo": 29.9,
+    "vlastnictvo": 29.7,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18280,7 +18280,7 @@
     "xp1": 4.98,
     "xpH": 25.31,
     "forma": 2.0,
-    "vlastnictvo": 22.2,
+    "vlastnictvo": 22.0,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18344,7 +18344,7 @@
     "xp1": 4.83,
     "xpH": 22.19,
     "forma": 3.8,
-    "vlastnictvo": 11.5,
+    "vlastnictvo": 11.6,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18408,7 +18408,7 @@
     "xp1": 4.79,
     "xpH": 22.04,
     "forma": 5.0,
-    "vlastnictvo": 7.2,
+    "vlastnictvo": 7.3,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18472,7 +18472,7 @@
     "xp1": 5.33,
     "xpH": 22.0,
     "forma": 7.0,
-    "vlastnictvo": 29.5,
+    "vlastnictvo": 29.7,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18536,7 +18536,7 @@
     "xp1": 3.95,
     "xpH": 21.42,
     "forma": 3.0,
-    "vlastnictvo": 28.1,
+    "vlastnictvo": 27.5,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18600,7 +18600,7 @@
     "xp1": 4.45,
     "xpH": 21.08,
     "forma": 3.2,
-    "vlastnictvo": 10.7,
+    "vlastnictvo": 11.1,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18664,7 +18664,7 @@
     "xp1": 3.81,
     "xpH": 18.07,
     "forma": 4.8,
-    "vlastnictvo": 2.1,
+    "vlastnictvo": 2.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
