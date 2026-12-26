@@ -61,6 +61,7 @@
   .badge.c { background:var(--acc); color:var(--ink); border-color:var(--ink); }
   .flag { position:absolute; top:-2px; right:10px; width:20px; height:20px; border-radius:50%; background:var(--warn); color:#1a1300; font-size:12px; font-weight:900;
     display:grid; place-items:center; z-index:2; }
+  .flag.new { background:var(--acc); color:var(--ink); font-size:14px !important; }
   .flag.bad { background:var(--bad); color:#fff; }
   .bench { margin-top:10px; border-radius:16px; background:linear-gradient(180deg, #4a0f55, #2a0733); border:1px solid var(--line); padding:12px 4px 10px; }
   .bench .lbl { font-size:11px; text-transform:uppercase; letter-spacing:.12em; color:var(--mut); text-align:center; margin-bottom:6px; }
@@ -237,7 +238,7 @@
 </style>
 </head>
 <body>
-<script src="data.js"></script>
+<script>document.write('<script src="data.js?t=' + Date.now() + '"><\/script>');  // vždy čerstvé dáta, nie z pamäte telefónu</script>
 <main id="app"><p class="empty">Načítavam…</p></main>
 <nav><div class="in">
   <button data-tab="prehlad" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="3" width="8" height="10" rx="2"/><rect x="13" y="3" width="8" height="6" rx="2"/><rect x="13" y="11" width="8" height="10" rx="2"/><rect x="3" y="15" width="8" height="6" rx="2"/></svg>Prehľad</button>
@@ -318,14 +319,16 @@ const PITCH_LINES = `<svg class="lines" viewBox="0 0 100 140" preserveAspectRati
   <g stroke="rgba(255,255,255,.25)" stroke-width=".25" vector-effect="non-scaling-stroke">${Array.from({length: 8}, (_, i) => `<path d="M${42 + i * 2.5} 5.5 V12"/>`).join("")}</g>
 </svg>`;
 
-let zGw = null, zMode = "moja";
+let zGw = null, zMode = "plan";
 function viewKolo() {
   const byId = {}; for (const p of D.kola_hraci || []) byId[p.id] = p;
   // staršie dáta bez zostáv po kolách: ukáž aspoň najbližšie kolo
   const kola = D.kola || [{kolo: D.kolo, liga: null, moja: {xi: D.zostava.map(p => p.id), lavicka: D.lavicka.map(p => p.id), c: D.kapitan.id, v: D.vicekapitan.id, body: D.zostava_xp}}];
   if (!D.kola) for (const p of D.zostava.concat(D.lavicka)) byId[p.id] = p;
   const k = kola.find(x => x.kolo === zGw) || kola[0], gw = k.kolo;
-  const liga = zMode === "liga" && !!k.liga, z = liga ? k.liga : k.moja;
+  const pick = x => x[zMode] || x.moja, z = pick(k), mode = k[zMode] ? zMode : "moja", liga = mode === "liga", plan = mode === "plan";
+  const nove = new Set(plan ? z.nove : []);
+  const novy = id => nove.has(id) ? `<div class="flag new">+</div>` : "";
   const at = id => ({...byId[id], xk: xpAt(byId[id], gw)});
   const xi = z.xi.map(at), rows = ["GK","DEF","MID","FWD"].map(q => xi.filter(p => p.poz === q));
   const plate = (id, extra) => { const x = pitchPlayer(at(id), extra, gw); reg(byId[id]); return x; };
@@ -334,19 +337,21 @@ function viewKolo() {
   sid = 4000;
   return `
     <h2>Najlepšia zostava <span class="pill">${rows[1].length}-${rows[2].length}-${rows[3].length}</span><span class="pill acc">${z.body.toFixed(1)} b</span></h2>
-    <div class="chips">${kola.map(x => `<button class="chip" data-zgw="${x.kolo}" aria-pressed="${x.kolo === gw}">Kolo ${x.kolo}<small>${(zMode === "liga" && x.liga ? x.liga : x.moja).body.toFixed(1)} b</small></button>`).join("")}</div>
-    ${k.liga ? `<div class="chips">${[["moja", "Z mojich 15"], ["liga", "Z celej ligy"]].map(([m, l]) => `<button class="chip" data-zmode="${m}" aria-pressed="${(m === "liga") === liga}">${l}</button>`).join("")}</div>` : ""}
+    <div class="chips">${kola.map(x => `<button class="chip" data-zgw="${x.kolo}" aria-pressed="${x.kolo === gw}">Kolo ${x.kolo}<small>${pick(x).body.toFixed(1)} b</small></button>`).join("")}</div>
+    ${k.liga ? `<div class="chips">${[["plan", "S prestupmi"], ["moja", "Bez prestupov"], ["liga", "Celá liga"]].filter(([m]) => k[m]).map(([m, l]) => `<button class="chip" data-zmode="${m}" aria-pressed="${m === mode}">${l}</button>`).join("")}</div>` : ""}
     <div class="pitch">${PITCH_LINES}
-      ${rows.map(r => `<div class="prow">${r.map(p => plate(p.id, badge(p))).join("")}</div>`).join("")}
+      ${rows.map(r => `<div class="prow">${r.map(p => plate(p.id, badge(p) + novy(p.id))).join("")}</div>`).join("")}
     </div>
-    <div class="bench"><div class="lbl">Lavička</div><div class="prow">${z.lavicka.map((id, i) => plate(id, `<div class="badge">${i === 0 ? "B" : i}</div>`)).join("")}</div></div>
+    <div class="bench"><div class="lbl">Lavička</div><div class="prow">${z.lavicka.map((id, i) => plate(id, `<div class="badge">${i === 0 ? "B" : i}</div>` + novy(id))).join("")}</div></div>
     <div class="capbox">
       ${[["Kapitán", at(z.c), 2], ["Vicekapitán", at(z.v), 1]].map(([l, p, m]) => `<div class="cap pl" data-id="${p.id}" style="width:auto;flex-direction:row">
         ${shirt(p.tim, p.poz === "GK")}<div style="text-align:left"><small>${l}</small><b>${esc(p.meno)}</b></div>
         <div class="v">${(p.xk * m).toFixed(1)}<small>${m === 2 ? "body × 2" : "body"}</small></div></div>`).join("")}
     </div>
-    ${!liga && gw === fhGw ? `<div class="alert" data-goto="freehit" style="cursor:pointer">⚡ V kole ${gw} plánuješ Free Hit, vtedy hráš dočasný tím. Otvoriť →</div>` : ""}
-    <p class="help" style="margin-top:10px">${liga
+    ${mode === "moja" && gw === fhGw ? `<div class="alert" data-goto="freehit" style="cursor:pointer">⚡ V kole ${gw} plánuješ Free Hit, vtedy hráš dočasný tím. Otvoriť →</div>` : ""}
+    <p class="help" style="margin-top:10px">${plan ? (z.free_hit ? `V kole ${gw} hráš Free Hit, toto je tvoj dočasný tím.`
+      : `Tvoj tím po odporúčaných prestupoch zo záložky Transfery. Noví hráči majú zelené <b class="g">+</b>.`)
+      : liga
       ? `Najsilnejší tím, aký model našiel na kolo ${gw} za £${z.cena.toFixed(1)} (tvoj rozpočet £${D.rozpocet.toFixed(1)}), najviac 3 hráči z klubu. Lavička je zámerne najlacnejšia.`
       : `Zostava z tvojich 15 hráčov z kola ${D.tim.zostava_z_kola}, bez plánovaných prestupov.`} Pod menom je súper a očakávané body v kole ${gw}, kapitán sa ráta dvakrát. Vzdialenejšie kolá sú menej isté.</p>`;
 }
@@ -572,7 +577,8 @@ function viewInfo() {
 }
 
 function viewPrehlad() {
-  const k = D.kapitan, p = D.plan, f = D.free_hit, now = p && p.kola[0];
+  const k0 = D.kola && D.kola[0].plan;   // najbližšie kolo po odporúčaných prestupoch
+  const k = (k0 && D.kola_hraci.find(x => x.id === k0.c)) || D.kapitan, p = D.plan, f = D.free_hit, now = p && p.kola[0];
   const fhChip = (D.chipy || []).find(c => c.kod === "freehit" && c.od <= D.kolo && D.kolo <= c.do && !c.pouzity);
   const z = (D.zapasy || []).slice();
   const cs = z.flatMap(m => [{t: m.domaci, n: m.domaci_cele, v: m.cs_d, s: m.hostia}, {t: m.hostia, n: m.hostia_cele, v: m.cs_h, s: m.domaci}]).sort((a, b) => b.v - a.v).slice(0, 3);
@@ -584,8 +590,8 @@ function viewPrehlad() {
   return `<div class="dash">
     <div class="tile wide hero-t" data-goto="zostava">
       <div class="lbl">Očakávané body v kole ${D.kolo}</div>
-      <div class="bignum">${D.zostava_xp.toFixed(1)}</div>
-      <div class="sub2">najlepšia zostava ${D.zostava.filter(x => x.poz === "DEF").length}-${D.zostava.filter(x => x.poz === "MID").length}-${D.zostava.filter(x => x.poz === "FWD").length} z tvojich 15 hráčov</div>
+      <div class="bignum">${(k0 ? k0.body : D.zostava_xp).toFixed(1)}</div>
+      <div class="sub2">${k0 ? `s odporúčanými prestupmi (bez nich ${D.zostava_xp.toFixed(1)})` : "najlepšia zostava z tvojich 15 hráčov"}</div>
       <span class="go">Zostava →</span>
     </div>
     ${D.ai ? `<div class="tile wide ai-t">

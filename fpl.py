@@ -646,6 +646,19 @@ def main():
                 {"kolo": h_["kolo"], "volne": h_["ft"], "hit": h_["hit"], "body": round(h_["body"], 1), "free_hit": h_.get("fh", False), "banka": round(h_["banka"], 1) if "banka" in h_ else None,
                  "prestupy": [{"von": card(o), "dnu": card(c)} for o, c in h_["moves"]]} for h_ in best_plan[4]]}
 
+    # zostava na každé kolo po zapracovaní plánovaných prestupov (v kole s Free Hitom dočasný tím)
+    tim_ = list(squad)
+    for k, h_ in enumerate(best_plan[4]):
+        if h_.get("fh"):
+            kola[k]["plan"] = dict(kola[k]["liga"], nove=[], free_hit=True) if kola[k]["liga"] else None
+            continue
+        for o, c in h_["moves"]:
+            tim_ = [c if p["id"] == o["id"] else p for p in tim_]
+        pxi, _ = best_xi(tim_, k)
+        pids = {p["id"] for p in pxi}
+        kola[k]["plan"] = dict(zostava_kola(pxi, [p for p in tim_ if p["id"] not in pids], k),
+                               nove=[p["id"] for p in tim_ if p["id"] not in squad_ids], free_hit=False)
+
     # záloha na najbližšie kolo: rovnaký počet prestupov, ale s rezervou v banke, keby niekto medzitým zdražel
     REZERVA = 0.2
     teraz = best_plan[4][0]
