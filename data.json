@@ -5643,7 +5643,276 @@
      }
     ]
    }
-  ]
+  ],
+  "zaloha": {
+   "banka": 0.4,
+   "prestupy": [
+    {
+     "von": {
+      "id": 579,
+      "meno": "Araujo",
+      "tim": "LIV",
+      "poz": "DEF",
+      "cena": 5.5,
+      "predaj": 5.4,
+      "xp1": 0.0,
+      "xpH": 11.38,
+      "forma": 2.8,
+      "vlastnictvo": 4.5,
+      "stav": "s",
+      "sprava": "Suspended until 30 Dec",
+      "zapasy": [
+       "HUL(V)",
+       "AVL(V)",
+       "COV(D)"
+      ],
+      "fx": [
+       {
+        "kolo": 17,
+        "super": "HUL",
+        "doma": false,
+        "fdr": 3
+       },
+       {
+        "kolo": 18,
+        "super": "AVL",
+        "doma": false,
+        "fdr": 3
+       },
+       {
+        "kolo": 19,
+        "super": "COV",
+        "doma": true,
+        "fdr": 2
+       },
+       {
+        "kolo": 20,
+        "super": "SUN",
+        "doma": false,
+        "fdr": 3
+       },
+       {
+        "kolo": 21,
+        "super": "CRY",
+        "doma": true,
+        "fdr": 2
+       }
+      ],
+      "xp": [
+       0.0,
+       2.44,
+       3.09,
+       2.86,
+       2.99
+      ],
+      "meno_cele": "Ronald Araujo",
+      "body": 64,
+      "goly": 0,
+      "asist": 0,
+      "cs": 7,
+      "minuty": 1109,
+      "ai": null
+     },
+     "dnu": {
+      "id": 115,
+      "meno": "De Cuyper",
+      "tim": "BHA",
+      "poz": "DEF",
+      "cena": 5.8,
+      "predaj": null,
+      "xp1": 6.18,
+      "xpH": 31.78,
+      "forma": 5.8,
+      "vlastnictvo": 55.8,
+      "stav": "a",
+      "sprava": "",
+      "zapasy": [
+       "FUL(V)",
+       "TOT(V)",
+       "MUN(D)"
+      ],
+      "fx": [
+       {
+        "kolo": 17,
+        "super": "FUL",
+        "doma": false,
+        "fdr": 2
+       },
+       {
+        "kolo": 18,
+        "super": "TOT",
+        "doma": false,
+        "fdr": 3
+       },
+       {
+        "kolo": 19,
+        "super": "MUN",
+        "doma": true,
+        "fdr": 2
+       },
+       {
+        "kolo": 20,
+        "super": "BOU",
+        "doma": true,
+        "fdr": 3
+       },
+       {
+        "kolo": 21,
+        "super": "BRE",
+        "doma": false,
+        "fdr": 4
+       }
+      ],
+      "xp": [
+       6.18,
+       5.38,
+       7.96,
+       6.78,
+       5.48
+      ],
+      "meno_cele": "Maxim De Cuyper",
+      "body": 105,
+      "goly": 2,
+      "asist": 6,
+      "cs": 10,
+      "minuty": 1314,
+      "ai": null
+     }
+    },
+    {
+     "von": {
+      "id": 236,
+      "meno": "Dewsbury-Hall",
+      "tim": "EVE",
+      "poz": "MID",
+      "cena": 6.7,
+      "predaj": 6.6,
+      "xp1": 4.52,
+      "xpH": 20.92,
+      "forma": 4.2,
+      "vlastnictvo": 6.6,
+      "stav": "a",
+      "sprava": "",
+      "zapasy": [
+       "SUN(D)",
+       "MCI(D)",
+       "LEE(V)"
+      ],
+      "fx": [
+       {
+        "kolo": 17,
+        "super": "SUN",
+        "doma": true,
+        "fdr": 2
+       },
+       {
+        "kolo": 18,
+        "super": "MCI",
+        "doma": true,
+        "fdr": 4
+       },
+       {
+        "kolo": 19,
+        "super": "LEE",
+        "doma": false,
+        "fdr": 4
+       },
+       {
+        "kolo": 20,
+        "super": "AVL",
+        "doma": true,
+        "fdr": 3
+       },
+       {
+        "kolo": 21,
+        "super": "COV",
+        "doma": false,
+        "fdr": 2
+       }
+      ],
+      "xp": [
+       4.52,
+       4.03,
+       3.67,
+       4.23,
+       4.47
+      ],
+      "meno_cele": "Kiernan Dewsbury-Hall",
+      "body": 73,
+      "goly": 4,
+      "asist": 2,
+      "cs": 4,
+      "minuty": 1411,
+      "ai": null
+     },
+     "dnu": {
+      "id": 453,
+      "meno": "Barnes",
+      "tim": "NEW",
+      "poz": "MID",
+      "cena": 6.6,
+      "predaj": null,
+      "xp1": 5.39,
+      "xpH": 29.44,
+      "forma": 9.4,
+      "vlastnictvo": 24.9,
+      "stav": "a",
+      "sprava": "",
+      "zapasy": [
+       "MCI(D)",
+       "NFO(D)",
+       "CHE(V)"
+      ],
+      "fx": [
+       {
+        "kolo": 17,
+        "super": "MCI",
+        "doma": true,
+        "fdr": 4
+       },
+       {
+        "kolo": 18,
+        "super": "NFO",
+        "doma": true,
+        "fdr": 2
+       },
+       {
+        "kolo": 19,
+        "super": "CHE",
+        "doma": false,
+        "fdr": 4
+       },
+       {
+        "kolo": 20,
+        "super": "MUN",
+        "doma": false,
+        "fdr": 3
+       },
+       {
+        "kolo": 21,
+        "super": "FUL",
+        "doma": true,
+        "fdr": 2
+       }
+      ],
+      "xp": [
+       5.39,
+       5.85,
+       5.89,
+       6.28,
+       6.03
+      ],
+      "meno_cele": "Harvey Barnes",
+      "body": 98,
+      "goly": 8,
+      "asist": 4,
+      "cs": 4,
+      "minuty": 1411,
+      "ai": null
+     }
+    }
+   ]
+  }
  },
  "chipy": [
   {
