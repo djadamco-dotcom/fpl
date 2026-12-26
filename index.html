@@ -54,7 +54,7 @@
   .shirt { width:46px; height:46px; filter:drop-shadow(0 3px 4px rgba(0,0,0,.35)); }
   .plate { width:100%; margin-top:-2px; border-radius:6px; overflow:hidden; text-align:center; box-shadow:0 2px 6px rgba(0,0,0,.3); }
   .plate .n { background:#37003c; color:#fff; font-size:11.5px; font-weight:700; padding:3px 3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .plate .o { background:rgba(255,255,255,.92); color:#37003c; font-size:11px; font-weight:700; padding:2px 3px; display:flex; justify-content:space-between; gap:2px; }
+  .plate .o { background:rgba(255,255,255,.92); color:#37003c; font-size:10px; letter-spacing:-.02em; white-space:nowrap; font-weight:700; padding:2px 3px; display:flex; justify-content:space-between; gap:2px; }
   .plate .o .x { color:#9b0a6b; }
   .badge { position:absolute; top:-2px; left:10px; width:20px; height:20px; border-radius:50%; background:#37003c; color:#fff; font-size:11px; font-weight:800;
     display:grid; place-items:center; border:2px solid #fff; z-index:2; }
@@ -66,13 +66,15 @@
   .bench .lbl { font-size:11px; text-transform:uppercase; letter-spacing:.12em; color:var(--mut); text-align:center; margin-bottom:6px; }
   .bench .prow { margin:0; }
 
-  .capbox { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:12px; }
+  .capbox { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:10px; margin-top:12px; }
   .cap { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:12px; display:flex; gap:10px; align-items:center; }
   .cap .shirt { width:40px; height:40px; }
   .cap small { color:var(--mut); font-size:11px; text-transform:uppercase; letter-spacing:.06em; }
   .cap b { display:block; font-size:15px; }
   .cap .v { margin-left:auto; text-align:right; font-size:22px; font-weight:800; color:var(--acc); font-variant-numeric:tabular-nums; }
-  .cap .v small { display:block; font-size:10px; }
+  .cap .v small { display:block; font-size:10px; white-space:nowrap; }
+  .capbox .cap { padding:10px 8px; gap:6px; } .capbox .cap .shirt { width:30px; height:30px; flex:none; } .capbox .cap small { font-size:9.5px; letter-spacing:0; }
+  .capbox .cap > div:not(.v) { min-width:0; } .capbox .cap b { font-size:14px; overflow:hidden; text-overflow:ellipsis; } .capbox .cap .v { font-size:19px; }
 
   /* ---------- karty a zoznamy ---------- */
   .card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:12px; margin-bottom:10px; }
@@ -93,7 +95,8 @@
 
   .chips { display:flex; gap:6px; margin-bottom:10px; overflow-x:auto; padding:0 2px; }
   .chip { flex:1; border:1px solid var(--line); background:var(--panel); border-radius:12px; padding:8px 0; font-weight:800; font-size:13px; cursor:pointer; }
-  .chip.on { background:var(--acc); color:var(--ink); border-color:var(--acc); }
+  .chip small { display:block; font-size:11px; font-weight:600; opacity:.75; }
+  .chip.on, .chip[aria-pressed="true"] { background:var(--acc); color:var(--ink); border-color:var(--acc); }
   .prow-list { display:flex; align-items:center; gap:10px; padding:10px 12px; border-bottom:1px solid var(--line); cursor:pointer; }
   .prow-list:last-child { border-bottom:0; }
   .prow-list .shirt { width:36px; height:36px; flex:none; }
@@ -194,6 +197,7 @@
   .shirt.sm { width:26px; height:26px; flex:none; } .shirt.xs { width:22px; height:22px; flex:none; }
   .mv { display:flex; align-items:center; gap:6px; padding:7px 0; border-top:1px solid var(--line); font-size:14px; font-weight:700; }
   .mv:first-of-type { border-top:0; }
+  .tl .mv { font-size:13px; gap:4px; } .tl .mv small { flex:none; font-size:11px; } .tl .mv .o { flex:1.15; }
   .mv .o, .mv .i { display:flex; align-items:center; gap:5px; flex:1; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; cursor:pointer; }
   .mv .o { color:#ff8fab; } .mv .i { color:var(--acc); justify-content:flex-end; } .mv .i small { color:var(--mut); font-weight:600; }
   .mv .ar { color:var(--mut); } .mv.fhm { color:#d8b4fe; cursor:pointer; } .mv.save { color:var(--mut); font-weight:600; justify-content:center; }
@@ -282,6 +286,7 @@ const flag = p => {
 };
 
 let D, ALL = {};
+const sell = p => p.predaj ?? p.cena;   // vlastný hráč: koľko zaň FPL naozaj vráti
 function reg(p) { ALL[p.id] = p; return p.id; }
 
 function pitchPlayer(p, extra = "", gw = null) {
@@ -311,30 +316,46 @@ const PITCH_LINES = `<svg class="lines" viewBox="0 0 100 140" preserveAspectRati
   <g stroke="rgba(255,255,255,.25)" stroke-width=".25" vector-effect="non-scaling-stroke">${Array.from({length: 8}, (_, i) => `<path d="M${42 + i * 2.5} 5.5 V12"/>`).join("")}</g>
 </svg>`;
 
-function viewZostava() {
-  const capId = D.kapitan.id, vId = D.vicekapitan.id;
-  const rows = ["GK","DEF","MID","FWD"].map(k => D.zostava.filter(p => p.poz === k));
-  const form = `${rows[1].length}-${rows[2].length}-${rows[3].length}`;
-  const badge = p => p.id === capId ? `<div class="badge c">C</div>` : p.id === vId ? `<div class="badge">V</div>` : "";
+let zGw = null, zMode = "moja";
+function viewKolo() {
+  const byId = {}; for (const p of D.kola_hraci || []) byId[p.id] = p;
+  // staršie dáta bez zostáv po kolách: ukáž aspoň najbližšie kolo
+  const kola = D.kola || [{kolo: D.kolo, liga: null, moja: {xi: D.zostava.map(p => p.id), lavicka: D.lavicka.map(p => p.id), c: D.kapitan.id, v: D.vicekapitan.id, body: D.zostava_xp}}];
+  if (!D.kola) for (const p of D.zostava.concat(D.lavicka)) byId[p.id] = p;
+  const k = kola.find(x => x.kolo === zGw) || kola[0], gw = k.kolo;
+  const liga = zMode === "liga" && !!k.liga, z = liga ? k.liga : k.moja;
+  const at = id => ({...byId[id], xk: xpAt(byId[id], gw)});
+  const xi = z.xi.map(at), rows = ["GK","DEF","MID","FWD"].map(q => xi.filter(p => p.poz === q));
+  const plate = (id, extra) => { const x = pitchPlayer(at(id), extra, gw); reg(byId[id]); return x; };
+  const badge = p => p.id === z.c ? `<div class="badge c">C</div>` : p.id === z.v ? `<div class="badge">V</div>` : "";
+  const fhGw = D.plan && D.plan.free_hit_kolo;
+  sid = 4000;
   return `
-    <h2>Najlepšia zostava <span class="pill">${form}</span><span class="pill acc">${D.zostava_xp.toFixed(1)} b</span></h2>
+    <h2>Najlepšia zostava <span class="pill">${rows[1].length}-${rows[2].length}-${rows[3].length}</span><span class="pill acc">${z.body.toFixed(1)} b</span></h2>
+    <div class="chips">${kola.map(x => `<button class="chip" data-zgw="${x.kolo}" aria-pressed="${x.kolo === gw}">Kolo ${x.kolo}<small>${(zMode === "liga" && x.liga ? x.liga : x.moja).body.toFixed(1)} b</small></button>`).join("")}</div>
+    ${k.liga ? `<div class="chips">${[["moja", "Z mojich 15"], ["liga", "Z celej ligy"]].map(([m, l]) => `<button class="chip" data-zmode="${m}" aria-pressed="${(m === "liga") === liga}">${l}</button>`).join("")}</div>` : ""}
     <div class="pitch">${PITCH_LINES}
-      ${rows.map(r => `<div class="prow">${r.map(p => pitchPlayer(p, badge(p))).join("")}</div>`).join("")}
+      ${rows.map(r => `<div class="prow">${r.map(p => plate(p.id, badge(p))).join("")}</div>`).join("")}
     </div>
-    <div class="bench"><div class="lbl">Lavička</div><div class="prow">${D.lavicka.map((p, i) => pitchPlayer(p, `<div class="badge">${i === 0 ? "B" : i}</div>`)).join("")}</div></div>
+    <div class="bench"><div class="lbl">Lavička</div><div class="prow">${z.lavicka.map((id, i) => plate(id, `<div class="badge">${i === 0 ? "B" : i}</div>`)).join("")}</div></div>
     <div class="capbox">
-      ${[["Kapitán", D.kapitan, 2], ["Vicekapitán", D.vicekapitan, 1]].map(([l, p, m]) => `<div class="cap pl" data-id="${reg(p)}" style="width:auto;flex-direction:row">
+      ${[["Kapitán", at(z.c), 2], ["Vicekapitán", at(z.v), 1]].map(([l, p, m]) => `<div class="cap pl" data-id="${p.id}" style="width:auto;flex-direction:row">
         ${shirt(p.tim, p.poz === "GK")}<div style="text-align:left"><small>${l}</small><b>${esc(p.meno)}</b></div>
-        <div class="v">${(p.xp1 * m).toFixed(1)}<small>${m === 2 ? "body × 2" : "body"}</small></div></div>`).join("")}
+        <div class="v">${(p.xk * m).toFixed(1)}<small>${m === 2 ? "body × 2" : "body"}</small></div></div>`).join("")}
     </div>
-    <div id="fh">${viewFreeHit()}</div>
-    <p class="help">Pod menom je najbližší súper a očakávané body v kole ${D.kolo}. Ťukni na hráča a uvidíš detail. Zostava je zložená z tvojich 15 hráčov z kola ${D.tim.zostava_z_kola}.</p>`;
+    ${!liga && gw === fhGw ? `<div class="alert" data-goto="freehit" style="cursor:pointer">⚡ V kole ${gw} plánuješ Free Hit, vtedy hráš dočasný tím. Otvoriť →</div>` : ""}
+    <p class="help" style="margin-top:10px">${liga
+      ? `Najsilnejší tím, aký model našiel na kolo ${gw} za £${z.cena.toFixed(1)} (tvoj rozpočet £${D.rozpocet.toFixed(1)}), najviac 3 hráči z klubu. Lavička je zámerne najlacnejšia.`
+      : `Zostava z tvojich 15 hráčov z kola ${D.tim.zostava_z_kola}, bez plánovaných prestupov.`} Pod menom je súper a očakávané body v kole ${gw}, kapitán sa ráta dvakrát. Vzdialenejšie kolá sú menej isté.</p>`;
+}
+function viewZostava() {
+  return `<div id="kolo">${viewKolo()}</div><div id="fh">${viewFreeHit()}</div>`;
 }
 
 function trCard(t) {
   reg(t.von); reg(t.dnu);
   const side = (p, cls, lab) => `<div class="side pl" data-id="${p.id}" style="width:auto"><span class="lab ${cls}">${lab}</span>${shirt(p.tim, p.poz === "GK")}
-    <b>${esc(p.meno)}</b><small>${esc(p.tim)} · £${p.cena.toFixed(1)}</small>
+    <b>${esc(p.meno)}</b><small>${esc(p.tim)} · £${(cls === "out" ? sell(p) : p.cena).toFixed(1)}</small>
     <div class="fxrow">${(p.fx || []).slice(0, 3).map(f => fdr(f, esc(f.super))).join("")}</div></div>`;
   return `<div class="card"><div class="tr">${side(t.von, "out", "VON")}
     <div class="mid"><span class="arrow">→</span><span class="gain">+${t.zisk.toFixed(1)}</span></div>${side(t.dnu, "in", "DNU")}</div>
@@ -348,15 +369,16 @@ function viewPlan() {
       <div class="tl-h"><b>Kolo ${k.kolo}</b>${i === 0 ? '<span class="pill acc" style="padding:1px 7px">teraz</span>' : ""}
         <span class="ftb">${k.volne} voľn${k.volne === 1 ? "ý" : k.volne < 5 ? "é" : "ých"}</span>${k.hit ? `<span class="hit">−${k.hit} b</span>` : ""}<span class="tl-p">${k.body.toFixed(1)} b</span></div>
       ${k.free_hit ? `<div class="mv save fhm" data-goto="freehit">⚡ Free Hit: hráš dočasný tím, tvoj sa nemení →</div>` : k.prestupy.length ? k.prestupy.map(t => { reg(t.von); reg(t.dnu); return `<div class="mv">
-        <span class="o" data-id="${t.von.id}">${shirt(t.von.tim, t.von.poz === "GK", "shirt sm")}${esc(t.von.meno)}</span><span class="ar">→</span>
+        <span class="o" data-id="${t.von.id}">${shirt(t.von.tim, t.von.poz === "GK", "shirt sm")}${esc(t.von.meno)} <small>£${sell(t.von).toFixed(1)}</small></span><span class="ar">→</span>
         <span class="i" data-id="${t.dnu.id}">${shirt(t.dnu.tim, t.dnu.poz === "GK", "shirt sm")}${esc(t.dnu.meno)} <small>£${t.dnu.cena.toFixed(1)}</small></span></div>`; }).join("")
         : `<div class="mv save">💾 Ušetri prestup na ďalšie kolo</div>`}
+      ${k.prestupy.length && k.banka != null ? `<div class="ftb">Po prestupoch ti ostane £${k.banka.toFixed(1)}</div>` : ""}
     </div>`).join("")}</div>
     <p class="help">Plán vychádza z tvojej zostavy z kola ${D.tim.zostava_z_kola}. Ak si už prestupy spravil, appka ich uvidí po uzávierke.${p.free_hit_kolo ? ` V kole ${p.free_hit_kolo} počíta s tvojím Free Hitom.` : ""}</p>`;
 }
 function viewTransfery() {
   return `${viewPlan()}<h2 style="margin-top:18px">Ďalšie možnosti <span class="pill">${D.horizont.length} kôl</span></h2>
-    <p class="help">Číslo v strede je, o koľko bodov viac by si mal získať za najbližších ${D.horizont.length} kôl. Rozpočet: banka £${D.tim.banka.toFixed(1)} plus cena predaného hráča.</p>
+    <p class="help">Číslo v strede je, o koľko bodov viac by si mal získať za najbližších ${D.horizont.length} kôl. Rozpočet: banka £${D.tim.banka.toFixed(1)} plus predajná cena hráča (pri zdražení ti FPL vráti len polovicu zisku).</p>
     ${D.transfery.length ? D.transfery.slice(0, 5).map(trCard).join("") : `<div class="card empty">Žiadny transfer nie je výrazne lepší. Ušetri si ho na ďalšie kolo.</div>`}
     <div id="hraci" style="margin-top:18px">${viewHraci()}</div>
     <div class="legend">Náročnosť zápasu: <span class="fdr f1">1</span><span class="fdr f2">2</span><span class="fdr f3">3</span><span class="fdr f4">4</span><span class="fdr f5">5</span></div>`;
@@ -405,7 +427,7 @@ function fhTeam(gw = FHS.gw) {
 }
 function fhStats(t, gw = FHS.gw) {
   const xi = t.xi.map(id => POOL[id]), all = xi.concat(t.bench.map(id => POOL[id]));
-  const cost = all.reduce((a, p) => a + p.cena, 0);
+  const cost = all.reduce((a, p) => a + sell(p), 0);
   const cap = POOL[t.cap] && t.xi.includes(t.cap) ? POOL[t.cap] : xi.reduce((a, b) => xpAt(b, gw) > xpAt(a, gw) ? b : a);
   const pts = xi.reduce((a, p) => a + xpAt(p, gw), 0) + xpAt(cap, gw);
   const clubs = {}; all.forEach(p => clubs[p.tim] = (clubs[p.tim] || 0) + 1);
@@ -433,7 +455,7 @@ function viewFH() {
     </div>
     ${st.left < -0.001 ? `<div class="alert bad">Prekročený rozpočet o £${(-st.left).toFixed(1)}. Vymeň niekoho za lacnejšieho.</div>` : ""}
     ${overClub.length ? `<div class="alert bad">Viac ako 3 hráči z klubu: ${overClub.join(", ")}.</div>` : ""}
-    <div class="pitch">${PITCH_LINES}
+    <div class="pitch">${PITCH_LINES.replace(/\b(grs|fld)\b/g, "$1F")}
       ${rows.map(rw => `<div class="prow">${rw.map(p => fhPlate(p, gw, p.id === st.cap.id ? '<div class="badge c">C</div>' : "")).join("")}</div>`).join("")}</div>
     <div class="bench"><div class="lbl">Lavička</div><div class="prow">${t.bench.map(id => fhPlate(POOL[id], gw)).join("")}</div></div>
     <p class="help">Ťukni na hráča: uvidíš náhradníkov na rovnakom poste s bodmi na kolo ${gw}, vymeníš ho alebo spravíš kapitánom. Tvoje úpravy sa uložia v telefóne.</p>
@@ -442,7 +464,7 @@ function viewFH() {
     <div class="card list">${xi.concat(t.bench.map(id => POOL[id])).map((p, i) => `<div class="prow-list" data-fhid="${p.id}">
       <span class="rank">${i < 11 ? p.poz : "L"}</span>${shirt(p.tim, p.poz === "GK")}
       <div class="grow"><b>${esc(p.meno)}${p.id === st.cap.id ? ' <span class="pill acc" style="padding:1px 6px">C</span>' : ""}</b><small>${esc(p.tim)} · ${(p.fx || []).filter(x => x.kolo === gw).map(oppTxt).join(", ") || "bez zápasu"}</small></div>
-      <div class="xp">£${p.cena.toFixed(1)}<small>${xpAt(p, gw).toFixed(1)} b</small></div></div>`).join("")}</div>
+      <div class="xp">£${sell(p).toFixed(1)}<small>${xpAt(p, gw).toFixed(1)} b</small></div></div>`).join("")}</div>
     <p class="help">Vo FPL: Transfery → zahraj chip Free Hit → nakúp týchto hráčov → v zostave nastav kapitána. Po kole sa ti vráti pôvodný tím.</p>`;
 }
 function rerenderFH() { $("#freehit").innerHTML = viewFH(); }
@@ -455,12 +477,12 @@ function openFhPlayer(id) {
   sid = 2000;
   const row = c => {
     const inTeam = mine.has(c.id);
-    const left = st.left + p.cena - (inTeam ? 0 : c.cena);
+    const left = st.left + (inTeam ? 0 : sell(p) - sell(c));
     const club = (st.clubs[c.tim] || 0) - (p.tim === c.tim ? 1 : 0) + (inTeam ? 0 : 1);
     const why = !inTeam && left < -0.001 ? `chýba £${(-left).toFixed(1)}` : !inTeam && club > 3 ? "už 3 z klubu" : "";
     const lab = inTeam ? (t.xi.includes(c.id) ? "prehodiť" : "z lavičky") : "";
     return `<div class="prow-list opt ${why ? "dis" : ""}" ${why ? "" : `data-fhact="swap" data-a="${id}" data-b="${c.id}"`}>${shirt(c.tim, c.poz === "GK")}
-      <div class="grow"><b>${esc(c.meno)}</b>${lab ? ` <span class="pill" style="padding:1px 6px">${lab}</span>` : ""}<small>${esc(c.tim)} · £${c.cena.toFixed(1)} · ${(c.fx || []).filter(x => x.kolo === gw).map(oppTxt).join(", ") || "bez zápasu"}${why ? " · " + why : ""}</small></div>
+      <div class="grow"><b>${esc(c.meno)}</b>${lab ? ` <span class="pill" style="padding:1px 6px">${lab}</span>` : ""}<small>${esc(c.tim)} · £${sell(c).toFixed(1)} · ${(c.fx || []).filter(x => x.kolo === gw).map(oppTxt).join(", ") || "bez zápasu"}${why ? " · " + why : ""}</small></div>
       <div class="xp">${xpAt(c, gw).toFixed(1)}<small>${(xpAt(c, gw) - xpAt(p, gw) >= 0 ? "+" : "") + (xpAt(c, gw) - xpAt(p, gw)).toFixed(1)}</small></div></div>`;
   };
   $("#sheet").innerHTML = `<div class="grab"></div>
@@ -656,7 +678,7 @@ function openPlayer(id) {
     ${p.sprava ? `<div class="news">⚠ ${esc(p.sprava)}</div>` : ""}
     ${p.ai ? `<div class="ainote"><b>🤖 AI: ${p.ai.sanca} % šanca, že odohrá 60+ minút</b>${esc(p.ai.dovod)}<small>${esc(p.ai.zdroj)}</small></div>` : ""}
     <div class="kv">
-      <div><b>£${p.cena.toFixed(1)}</b><span>Cena</span></div><div><b>${p.forma}</b><span>Forma</span></div>
+      <div><b>£${p.cena.toFixed(1)}</b><span>Cena</span></div>${p.predaj != null && p.predaj !== p.cena ? `<div><b>£${p.predaj.toFixed(1)}</b><span>Predaj</span></div>` : ""}<div><b>${p.forma}</b><span>Forma</span></div>
       <div><b>${p.body ?? "–"}</b><span>Body</span></div><div><b>${p.vlastnictvo}%</b><span>Vlastní</span></div>
       <div><b>${p.goly ?? "–"}</b><span>Góly</span></div><div><b>${p.asist ?? "–"}</b><span>Asist.</span></div>
       <div><b>${p.cs ?? "–"}</b><span>Č. konto</span></div><div><b>${num(p.minuty)}</b><span>Minúty</span></div>
@@ -674,6 +696,8 @@ function closeSheet() { $("#sheet").classList.remove("on"); $("#shbg").classList
 document.addEventListener("click", e => {
   const nb = e.target.closest("nav button"); if (nb) { showTab(nb.dataset.tab); window.scrollTo({top: 0, behavior: "smooth"}); return; }
   const go = e.target.closest("[data-goto]"); if (go) { showTab(go.dataset.goto); window.scrollTo({top: 0}); return; }
+  const zg = e.target.closest("[data-zgw],[data-zmode]");
+  if (zg) { if (zg.dataset.zgw) zGw = +zg.dataset.zgw; else zMode = zg.dataset.zmode; $("#kolo").innerHTML = viewKolo(); return; }
   const fr = e.target.closest("[data-fh]"); if (fr) { fhSel = +fr.dataset.fh; $("#fh").innerHTML = viewFreeHit(); return; }
   const fg = e.target.closest("[data-fhgw]"); if (fg) { FHS.gw = +fg.dataset.fhgw; fhSave(); rerenderFH(); return; }
   const fa = e.target.closest("[data-fhact]"); if (fa) { fhAction(fa.dataset.fhact, fa.dataset); return; }

@@ -285,7 +285,7 @@ def main():
                 fx.append({"kolo": gw, "super": teams[opp]["short_name"], "doma": home, "fdr": diff or 3})
         return {
             "id": p["id"], "meno": p["web_name"], "tim": teams[p["team"]]["short_name"],
-            "poz": POS[p["element_type"]], "cena": p["now_cost"] / 10,
+            "poz": POS[p["element_type"]], "cena": p["now_cost"] / 10, "predaj": p["sell"] / 10 if p.get("moj") else None,
             "xp1": p["xp1"], "xpH": p["xpH"], "forma": f(p.get("form")),
             "vlastnictvo": f(p.get("selected_by_percent")),
             "stav": p.get("status"), "sprava": p.get("news") or "",
@@ -312,6 +312,21 @@ def main():
         chips.append({"kod": c["name"], "nazov": CHIP_SK.get(c["name"], c["name"]), "od": c["start_event"], "do": c["stop_event"],
                       "pouzity": u["event"] if u else None})
     squad = [by_id[x["element"]] for x in picks["picks"]]
+
+    # predajná cena: pri zdražení FPL vráti nákupnú cenu + polovicu zisku (zaokrúhlenú nadol), pri zlacnení dnešnú cenu.
+    # Nákupná cena = posledný prestup dnu, inak cena zo začiatku sezóny. Prestupy vo Free Hite sú dočasné, preto sa nerátajú.
+    fh_kola = {c["event"] for c in used if c["name"] == "freehit"}
+    kupa = {}
+    for t in sorted(get(f"entry/{TEAM_ID}/transfers/"), key=lambda t: t["time"]):
+        if t["event"] not in fh_kola:
+            kupa[t["element_in"]] = t["element_in_cost"]
+    for p in players:
+        p["sell"] = p["now_cost"]
+    for p in squad:
+        now = p["now_cost"]
+        buy = kupa.get(p["id"], now - (p.get("cost_change_start") or 0))
+        p["sell"] = buy + (now - buy) // 2 if now > buy else now
+        p["moj"] = True
 
     # najlepsia zostava 11 z tvojich 15 pre najblizsie kolo
     def best_xi(sq, k=0):
@@ -361,7 +376,7 @@ def main():
     squad_ids = {p["id"] for p in squad}
     transfers = []
     for out in squad:
-        budget = bank + out["now_cost"] / 10
+        budget = bank + out["sell"] / 10
         for cand in players:
             if cand["id"] in squad_ids or cand["element_type"] != out["element_type"]:
                 continue
@@ -388,7 +403,7 @@ def main():
     # ---------- plánovač Free Hitu ----------
     # Pre každé kolo, v ktorom ešte môže byť Free Hit použitý, nájdi najlepšiu jedenástku na to jedno kolo
     # (rozpočet = hodnota tvojho tímu + banka, max 3 hráči z klubu, plus najlacnejšia lavička) a porovnaj s tvojou zostavou.
-    squad_value = sum(p["now_cost"] for p in squad) / 10 + bank
+    squad_value = sum(p["sell"] for p in squad) / 10 + bank
     pool = [p for p in players if p.get("status") in ("a", "d") and p["xp"]]
 
     def free_hit_xi(k):
@@ -412,9 +427,10 @@ def main():
                         if p["team"] in bclubs:
                             continue
                         bench.append(p); bclubs.add(p["team"]); n -= 1
-                budget = squad_value - sum(p["now_cost"] for p in bench) / 10
+                budget = squad_value - sum(p["sell"] for p in bench) / 10
                 # štart: najlepší podľa bodov, potom lacnejšie výmeny s najmenšou stratou, kým sedí rozpočet a kluby
-                cand = {pos: sorted([p for p in pool if p["element_type"] == pos], key=lambda p: -val(p))[:60] for pos in POS}
+                bench_ids = {p["id"] for p in bench}
+                cand = {pos: sorted([p for p in pool if p["element_type"] == pos and p["id"] not in bench_ids], key=lambda p: -val(p))[:60] for pos in POS}
                 xi = []
                 for pos, n in need.items():
                     xi += cand[pos][:n]
@@ -424,7 +440,7 @@ def main():
                         cnt[p["team"]] = cnt.get(p["team"], 0) + 1
                     return max(cnt.values()) <= 3
                 def cost(team):
-                    return sum(p["now_cost"] for p in team) / 10
+                    return sum(p["sell"] for p in team) / 10   # vlastný hráč, ktorý ostane, stojí len svoju predajnú cenu
                 def club_counts(team):
                     cnt = {}
                     for p in team + bench:
@@ -446,7 +462,7 @@ def main():
                                 continue
                             if bad and b["team"] in bad:
                                 continue
-                            save = (a["now_cost"] - b["now_cost"]) / 10
+                            save = (a["sell"] - b["sell"]) / 10
                             loss = val(a) - val(b)
                             if bad:
                                 if over - save > 1e-9 and save <= 0:
@@ -524,6 +540,24 @@ def main():
         if fh["kola"]:
             fh["odporucane"] = max(fh["kola"], key=lambda r: r["zisk"])["kolo"]
 
+    # ---------- najlepšia zostava na každé kolo: z tvojich 15 hráčov a z celej ligy ----------
+    kola, kola_ids = [], set()
+    def zostava_kola(xi_, bench_, k):
+        val = lambda p: p["xp"][k]
+        order = sorted(xi_, key=lambda p: -val(p))
+        lav = sorted(bench_, key=lambda p: (p["element_type"] != 1, -val(p)))
+        kola_ids.update(p["id"] for p in xi_ + bench_)
+        return {"xi": [p["id"] for p in sorted(xi_, key=lambda p: (p["element_type"], -val(p)))], "lavicka": [p["id"] for p in lav],
+                "c": order[0]["id"], "v": order[1]["id"], "body": round(sum(val(p) for p in xi_) + val(order[0]), 1)}
+    for k, gw in enumerate(gws):
+        mxi, _ = best_xi(squad, k)
+        mids = {p["id"] for p in mxi}
+        rec = {"kolo": gw, "moja": zostava_kola(mxi, [p for p in squad if p["id"] not in mids], k), "liga": None}
+        res = free_hit_xi(k)
+        if res:
+            rec["liga"] = dict(zostava_kola(res[1], res[2], k), cena=round(res[3], 1))
+        kola.append(rec)
+
     # ---------- plán prestupov na HORIZON kôl (lúčové hľadanie) ----------
     HIT = 4
     FT_VALUE = 1.0          # hodnota uloženého voľného prestupu na konci plánu
@@ -542,7 +576,7 @@ def main():
             cc[p["team"]] = cc.get(p["team"], 0) + 1
         out_ = []
         for o in sq:
-            budget_ = bank_ + o["now_cost"] / 10
+            budget_ = bank_ + o["sell"] / 10
             ro = remaining(o, k)
             best_c = sorted((c for c in cand_by_pos[o["element_type"]] if c["id"] not in ids and c["now_cost"] / 10 <= budget_ + 1e-9
                              and (c["team"] == o["team"] or cc.get(c["team"], 0) < 3)), key=lambda c: -remaining(c, k))[:4]
@@ -556,7 +590,7 @@ def main():
         new = list(sq); b = bank_
         for o, c in moves:
             new = [c if p["id"] == o["id"] else p for p in new]
-            b += (o["now_cost"] - c["now_cost"]) / 10
+            b += (o["sell"] - c["now_cost"]) / 10
         cc = {}
         for p in new:
             cc[p["team"]] = cc.get(p["team"], 0) + 1
@@ -595,7 +629,7 @@ def main():
                 hits = max(0, len(mv) - f_) * HIT
                 nf = min(5, max(0, f_ - len(mv)) + 1)
                 pts = squad_pts(nsq, k)
-                nxt_beams.append((score + pts - hits, nsq, nb, nf, hist_ + [{"kolo": gw, "moves": mv, "hit": hits, "ft": f_, "body": pts}]))
+                nxt_beams.append((score + pts - hits, nsq, nb, nf, hist_ + [{"kolo": gw, "moves": mv, "hit": hits, "ft": f_, "body": pts, "banka": nb}]))
         nxt_beams.sort(key=lambda x: -x[0])
         seen_b, beams = set(), []
         for bm in nxt_beams:
@@ -609,7 +643,7 @@ def main():
     base = sum(fh_pts.get(gw, squad_pts(squad, k)) for k, gw in enumerate(gws))
     plan = {"volne": free_tr, "free_hit_kolo": fh_gw if fh_pts else None, "body": round(best_plan[0], 1), "bez_prestupov": round(base, 1),
             "zisk": round(best_plan[0] - base, 1), "kola": [
-                {"kolo": h_["kolo"], "volne": h_["ft"], "hit": h_["hit"], "body": round(h_["body"], 1), "free_hit": h_.get("fh", False),
+                {"kolo": h_["kolo"], "volne": h_["ft"], "hit": h_["hit"], "body": round(h_["body"], 1), "free_hit": h_.get("fh", False), "banka": round(h_["banka"], 1) if "banka" in h_ else None,
                  "prestupy": [{"von": card(o), "dnu": card(c)} for o, c in h_["moves"]]} for h_ in best_plan[4]]}
 
     zapasy = []
@@ -637,6 +671,7 @@ def main():
         "zostava": [card(p) for p in sorted(xi, key=lambda p: p["element_type"])],
         "zostava_xp": round(xi_score + caps[0]["xp1"], 2),
         "lavicka": [card(p) for p in bench],
+        "kola": kola, "kola_hraci": [card(by_id[i]) for i in sorted(kola_ids)], "rozpocet": round(squad_value, 1),
         "transfery": top_tr,
         "plan": plan,
         "chipy": chips,
