@@ -198,7 +198,6 @@
   .shirt.sm { width:26px; height:26px; flex:none; } .shirt.xs { width:22px; height:22px; flex:none; }
   .mv { display:flex; align-items:center; gap:6px; padding:7px 0; border-top:1px solid var(--line); font-size:14px; font-weight:700; }
   .mv:first-of-type { border-top:0; }
-  .tl.zal { border-style:dashed; border-color:var(--warn); } .tl.zal::before { border-color:var(--warn); }
   .mv .o small { font-weight:600; opacity:.85; }
   .tl .mv { font-size:13px; gap:4px; } .tl .mv small { flex:none; font-size:11px; } .tl .mv .o { flex:1.15; }
   .mv .o, .mv .i { display:flex; align-items:center; gap:5px; flex:1; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; cursor:pointer; }
@@ -371,11 +370,6 @@ function trCard(t) {
 const mvRow = t => { reg(t.von); reg(t.dnu); return `<div class="mv">
   <span class="o" data-id="${t.von.id}">${shirt(t.von.tim, t.von.poz === "GK", "shirt sm")}${esc(t.von.meno)} <small>£${sell(t.von).toFixed(1)}</small></span><span class="ar">→</span>
   <span class="i" data-id="${t.dnu.id}">${shirt(t.dnu.tim, t.dnu.poz === "GK", "shirt sm")}${esc(t.dnu.meno)} <small>£${t.dnu.cena.toFixed(1)}</small></span></div>`; };
-function viewZaloha() {
-  const z = D.plan && D.plan.zaloha; if (!z) return "";
-  return `<div class="tl zal"><div class="tl-h"><b>Ak ti nevyjdú peniaze</b><span class="ftb">záloha na kolo ${D.kolo}</span></div>
-    ${z.prestupy.map(mvRow).join("")}<div class="ftb">Sprav toto namiesto hlavného plánu. Ostane ti £${z.banka.toFixed(1)}</div></div>`;
-}
 function viewPlan() {
   const p = D.plan; if (!p) return "";
   return `<h2>Plán prestupov <span class="pill acc">+${p.zisk.toFixed(1)} b</span></h2>
@@ -386,7 +380,7 @@ function viewPlan() {
       ${k.free_hit ? `<div class="mv save fhm" data-goto="freehit">⚡ Free Hit: hráš dočasný tím, tvoj sa nemení →</div>` : k.prestupy.length ? k.prestupy.map(mvRow).join("")
         : `<div class="mv save">💾 Ušetri prestup na ďalšie kolo</div>`}
       ${k.prestupy.length && k.banka != null ? `<div class="ftb">Po prestupoch ti ostane £${k.banka.toFixed(1)}</div>` : ""}
-    </div>${i === 0 ? viewZaloha() : ""}`).join("")}</div>
+    </div>`).join("")}</div>
     <p class="help">Plán vychádza z tvojej zostavy z kola ${D.tim.zostava_z_kola}. Ak si už prestupy spravil, appka ich uvidí po uzávierke.${p.free_hit_kolo ? ` V kole ${p.free_hit_kolo} počíta s tvojím Free Hitom.` : ""}</p>`;
 }
 function viewTransfery() {
@@ -611,7 +605,7 @@ function viewPrehlad() {
     </div>
     ${now ? `<div class="tile wide" data-goto="transfery">
       <div class="lbl">Prestupy na kolo ${now.kolo} <span class="go">Plán →</span></div>
-      ${now.prestupy.length ? now.prestupy.map(mvRow).join("") + (now.banka != null ? `<div class="sub2">Po prestupoch ti ostane £${now.banka.toFixed(1)}.${p.zaloha ? " Ak nevyjdú peniaze, v pláne máš zálohu." : ""}</div>` : "")
+      ${now.prestupy.length ? now.prestupy.map(mvRow).join("") + (now.banka != null ? `<div class="sub2">Po prestupoch ti ostane £${now.banka.toFixed(1)}.</div>` : "")
         : `<div class="mv save">💾 Toto kolo prestup ušetri</div>`}
     </div>` : ""}
     ${fhChip && f && f.kola ? `<div class="tile wide fh-t" data-goto="freehit">

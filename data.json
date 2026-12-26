@@ -1,5 +1,5 @@
 {
- "vygenerovane": "2026-12-26 09:23 UTC",
+ "vygenerovane": "2026-12-26 09:27 UTC",
  "kolo": 17,
  "uzavierka": "2026-12-26T11:00:00Z",
  "horizont": [
@@ -1183,10 +1183,10 @@
      109,
      115,
      504,
+     566,
      330,
      366,
      480,
-     53,
      236,
      411,
      346,
@@ -1196,14 +1196,14 @@
      226,
      183,
      61,
-     579
+     369
     ],
     "c": 411,
     "v": 115,
-    "body": 64.1,
+    "body": 64.0,
     "nove": [
      115,
-     53
+     566
     ],
     "free_hit": false
    }
@@ -1263,11 +1263,11 @@
     "xi": [
      109,
      115,
+     566,
      330,
      504,
      453,
      366,
-     53,
      480,
      411,
      26,
@@ -1277,15 +1277,15 @@
      226,
      183,
      61,
-     579
+     369
     ],
     "c": 411,
     "v": 453,
-    "body": 63.3,
+    "body": 63.8,
     "nove": [
      115,
-     453,
-     53
+     566,
+     453
     ],
     "free_hit": false
    }
@@ -1428,26 +1428,26 @@
      330,
      453,
      366,
-     53,
      183,
      480,
      411,
-     166
+     166,
+     346
     ],
     "lavicka": [
      226,
-     346,
-     579,
-     61
+     566,
+     61,
+     369
     ],
     "c": 115,
     "v": 453,
-    "body": 64.9,
+    "body": 64.2,
     "nove": [
      115,
+     566,
      166,
-     453,
-     53
+     453
     ],
     "free_hit": false
    }
@@ -1506,32 +1506,32 @@
    "plan": {
     "xi": [
      109,
+     566,
      115,
      504,
      330,
      366,
      453,
      68,
-     53,
-     183,
+     480,
      411,
      166
     ],
     "lavicka": [
      226,
+     183,
      346,
-     61,
-     579
+     61
     ],
     "c": 411,
     "v": 166,
-    "body": 69.4,
+    "body": 69.3,
     "nove": [
      115,
-     68,
+     566,
      166,
      453,
-     53
+     68
     ],
     "free_hit": false
    }
@@ -5079,150 +5079,18 @@
  "plan": {
   "volne": 2,
   "free_hit_kolo": 19,
-  "body": 337.2,
+  "body": 336.9,
   "bez_prestupov": 310.8,
-  "zisk": 26.4,
+  "zisk": 26.1,
   "kola": [
    {
     "kolo": 17,
     "volne": 2,
     "hit": 0,
-    "body": 64.1,
+    "body": 64.0,
     "free_hit": false,
-    "banka": 0.0,
+    "banka": 0.6,
     "prestupy": [
-     {
-      "von": {
-       "id": 369,
-       "meno": "Ngumoha",
-       "tim": "LIV",
-       "poz": "MID",
-       "cena": 5.7,
-       "predaj": 5.7,
-       "xp1": 1.45,
-       "xpH": 7.26,
-       "forma": 1.2,
-       "vlastnictvo": 0.7,
-       "stav": "a",
-       "sprava": "",
-       "zapasy": [
-        "HUL(V)",
-        "AVL(V)",
-        "COV(D)"
-       ],
-       "fx": [
-        {
-         "kolo": 17,
-         "super": "HUL",
-         "doma": false,
-         "fdr": 3
-        },
-        {
-         "kolo": 18,
-         "super": "AVL",
-         "doma": false,
-         "fdr": 3
-        },
-        {
-         "kolo": 19,
-         "super": "COV",
-         "doma": true,
-         "fdr": 2
-        },
-        {
-         "kolo": 20,
-         "super": "SUN",
-         "doma": false,
-         "fdr": 3
-        },
-        {
-         "kolo": 21,
-         "super": "CRY",
-         "doma": true,
-         "fdr": 2
-        }
-       ],
-       "xp": [
-        1.45,
-        1.32,
-        1.55,
-        1.33,
-        1.61
-       ],
-       "meno_cele": "Rio Ngumoha",
-       "body": 28,
-       "goly": 1,
-       "asist": 1,
-       "cs": 1,
-       "minuty": 435,
-       "ai": null
-      },
-      "dnu": {
-       "id": 53,
-       "meno": "Manzambi",
-       "tim": "AVL",
-       "poz": "MID",
-       "cena": 6.2,
-       "predaj": null,
-       "xp1": 4.8,
-       "xpH": 25.32,
-       "forma": 6.8,
-       "vlastnictvo": 9.0,
-       "stav": "a",
-       "sprava": "",
-       "zapasy": [
-        "LEE(D)",
-        "LIV(D)",
-        "BOU(V)"
-       ],
-       "fx": [
-        {
-         "kolo": 17,
-         "super": "LEE",
-         "doma": true,
-         "fdr": 3
-        },
-        {
-         "kolo": 18,
-         "super": "LIV",
-         "doma": true,
-         "fdr": 4
-        },
-        {
-         "kolo": 19,
-         "super": "BOU",
-         "doma": false,
-         "fdr": 3
-        },
-        {
-         "kolo": 20,
-         "super": "EVE",
-         "doma": false,
-         "fdr": 3
-        },
-        {
-         "kolo": 21,
-         "super": "MUN",
-         "doma": true,
-         "fdr": 2
-        }
-       ],
-       "xp": [
-        4.8,
-        4.78,
-        4.86,
-        4.94,
-        5.94
-       ],
-       "meno_cele": "Johan Manzambi",
-       "body": 75,
-       "goly": 3,
-       "asist": 7,
-       "cs": 3,
-       "minuty": 871,
-       "ai": null
-      }
-     },
      {
       "von": {
        "id": 391,
@@ -5354,6 +5222,138 @@
        "minuty": 1314,
        "ai": null
       }
+     },
+     {
+      "von": {
+       "id": 579,
+       "meno": "Araujo",
+       "tim": "LIV",
+       "poz": "DEF",
+       "cena": 5.5,
+       "predaj": 5.4,
+       "xp1": 0.0,
+       "xpH": 11.38,
+       "forma": 2.8,
+       "vlastnictvo": 4.5,
+       "stav": "s",
+       "sprava": "Suspended until 30 Dec",
+       "zapasy": [
+        "HUL(V)",
+        "AVL(V)",
+        "COV(D)"
+       ],
+       "fx": [
+        {
+         "kolo": 17,
+         "super": "HUL",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 18,
+         "super": "AVL",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 19,
+         "super": "COV",
+         "doma": true,
+         "fdr": 2
+        },
+        {
+         "kolo": 20,
+         "super": "SUN",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 21,
+         "super": "CRY",
+         "doma": true,
+         "fdr": 2
+        }
+       ],
+       "xp": [
+        0.0,
+        2.44,
+        3.09,
+        2.86,
+        2.99
+       ],
+       "meno_cele": "Ronald Araujo",
+       "body": 64,
+       "goly": 0,
+       "asist": 0,
+       "cs": 7,
+       "minuty": 1109,
+       "ai": null
+      },
+      "dnu": {
+       "id": 566,
+       "meno": "Silva",
+       "tim": "BOU",
+       "poz": "DEF",
+       "cena": 5.3,
+       "predaj": null,
+       "xp1": 4.76,
+       "xpH": 24.82,
+       "forma": 5.2,
+       "vlastnictvo": 7.6,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "TOT(V)",
+        "CRY(V)",
+        "AVL(D)"
+       ],
+       "fx": [
+        {
+         "kolo": 17,
+         "super": "TOT",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 18,
+         "super": "CRY",
+         "doma": false,
+         "fdr": 2
+        },
+        {
+         "kolo": 19,
+         "super": "AVL",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 20,
+         "super": "BHA",
+         "doma": false,
+         "fdr": 4
+        },
+        {
+         "kolo": 21,
+         "super": "IPS",
+         "doma": true,
+         "fdr": 2
+        }
+       ],
+       "xp": [
+        4.76,
+        5.33,
+        4.9,
+        4.01,
+        5.82
+       ],
+       "meno_cele": "António João Pereira de Albuquerque Tavares da Silva",
+       "body": 74,
+       "goly": 1,
+       "asist": 0,
+       "cs": 5,
+       "minuty": 1440,
+       "ai": null
+      }
      }
     ]
    },
@@ -5361,9 +5361,9 @@
     "kolo": 18,
     "volne": 1,
     "hit": 0,
-    "body": 63.3,
+    "body": 63.8,
     "free_hit": false,
-    "banka": 0.0,
+    "banka": 0.6,
     "prestupy": [
      {
       "von": {
@@ -5512,9 +5512,9 @@
     "kolo": 20,
     "volne": 1,
     "hit": 0,
-    "body": 64.9,
+    "body": 64.2,
     "free_hit": false,
-    "banka": 0.5,
+    "banka": 1.1,
     "prestupy": [
      {
       "von": {
@@ -5654,74 +5654,74 @@
     "kolo": 21,
     "volne": 1,
     "hit": 0,
-    "body": 69.4,
+    "body": 69.3,
     "free_hit": false,
-    "banka": 1.6,
+    "banka": 0.0,
     "prestupy": [
      {
       "von": {
-       "id": 480,
-       "meno": "Gibbs-White",
-       "tim": "NFO",
+       "id": 369,
+       "meno": "Ngumoha",
+       "tim": "LIV",
        "poz": "MID",
-       "cena": 8.0,
-       "predaj": 7.9,
-       "xp1": 4.8,
-       "xpH": 22.84,
-       "forma": 5.6,
-       "vlastnictvo": 14.2,
+       "cena": 5.7,
+       "predaj": 5.7,
+       "xp1": 1.45,
+       "xpH": 7.26,
+       "forma": 1.2,
+       "vlastnictvo": 0.7,
        "stav": "a",
        "sprava": "",
        "zapasy": [
-        "MUN(V)",
-        "NEW(V)",
-        "FUL(D)"
+        "HUL(V)",
+        "AVL(V)",
+        "COV(D)"
        ],
        "fx": [
         {
          "kolo": 17,
-         "super": "MUN",
+         "super": "HUL",
          "doma": false,
          "fdr": 3
         },
         {
          "kolo": 18,
-         "super": "NEW",
+         "super": "AVL",
          "doma": false,
          "fdr": 3
         },
         {
          "kolo": 19,
-         "super": "FUL",
+         "super": "COV",
          "doma": true,
          "fdr": 2
         },
         {
          "kolo": 20,
-         "super": "HUL",
-         "doma": true,
+         "super": "SUN",
+         "doma": false,
          "fdr": 3
         },
         {
          "kolo": 21,
-         "super": "MCI",
-         "doma": false,
-         "fdr": 5
+         "super": "CRY",
+         "doma": true,
+         "fdr": 2
         }
        ],
        "xp": [
-        4.8,
-        4.55,
-        4.82,
-        4.37,
-        4.3
+        1.45,
+        1.32,
+        1.55,
+        1.33,
+        1.61
        ],
-       "meno_cele": "Morgan Gibbs-White",
-       "body": 69,
-       "goly": 3,
-       "asist": 4,
-       "cs": 2,
-       "minuty": 1350,
+       "meno_cele": "Rio Ngumoha",
+       "body": 28,
+       "goly": 1,
+       "asist": 1,
+       "cs": 1,
+       "minuty": 435,
        "ai": null
       },
       "dnu": {
@@ -5792,276 +5792,7 @@
      }
     ]
    }
-  ],
-  "zaloha": {
-   "banka": 0.4,
-   "prestupy": [
-    {
-     "von": {
-      "id": 579,
-      "meno": "Araujo",
-      "tim": "LIV",
-      "poz": "DEF",
-      "cena": 5.5,
-      "predaj": 5.4,
-      "xp1": 0.0,
-      "xpH": 11.38,
-      "forma": 2.8,
-      "vlastnictvo": 4.5,
-      "stav": "s",
-      "sprava": "Suspended until 30 Dec",
-      "zapasy": [
-       "HUL(V)",
-       "AVL(V)",
-       "COV(D)"
-      ],
-      "fx": [
-       {
-        "kolo": 17,
-        "super": "HUL",
-        "doma": false,
-        "fdr": 3
-       },
-       {
-        "kolo": 18,
-        "super": "AVL",
-        "doma": false,
-        "fdr": 3
-       },
-       {
-        "kolo": 19,
-        "super": "COV",
-        "doma": true,
-        "fdr": 2
-       },
-       {
-        "kolo": 20,
-        "super": "SUN",
-        "doma": false,
-        "fdr": 3
-       },
-       {
-        "kolo": 21,
-        "super": "CRY",
-        "doma": true,
-        "fdr": 2
-       }
-      ],
-      "xp": [
-       0.0,
-       2.44,
-       3.09,
-       2.86,
-       2.99
-      ],
-      "meno_cele": "Ronald Araujo",
-      "body": 64,
-      "goly": 0,
-      "asist": 0,
-      "cs": 7,
-      "minuty": 1109,
-      "ai": null
-     },
-     "dnu": {
-      "id": 115,
-      "meno": "De Cuyper",
-      "tim": "BHA",
-      "poz": "DEF",
-      "cena": 5.8,
-      "predaj": null,
-      "xp1": 6.18,
-      "xpH": 31.78,
-      "forma": 5.8,
-      "vlastnictvo": 55.8,
-      "stav": "a",
-      "sprava": "",
-      "zapasy": [
-       "FUL(V)",
-       "TOT(V)",
-       "MUN(D)"
-      ],
-      "fx": [
-       {
-        "kolo": 17,
-        "super": "FUL",
-        "doma": false,
-        "fdr": 2
-       },
-       {
-        "kolo": 18,
-        "super": "TOT",
-        "doma": false,
-        "fdr": 3
-       },
-       {
-        "kolo": 19,
-        "super": "MUN",
-        "doma": true,
-        "fdr": 2
-       },
-       {
-        "kolo": 20,
-        "super": "BOU",
-        "doma": true,
-        "fdr": 3
-       },
-       {
-        "kolo": 21,
-        "super": "BRE",
-        "doma": false,
-        "fdr": 4
-       }
-      ],
-      "xp": [
-       6.18,
-       5.38,
-       7.96,
-       6.78,
-       5.48
-      ],
-      "meno_cele": "Maxim De Cuyper",
-      "body": 105,
-      "goly": 2,
-      "asist": 6,
-      "cs": 10,
-      "minuty": 1314,
-      "ai": null
-     }
-    },
-    {
-     "von": {
-      "id": 236,
-      "meno": "Dewsbury-Hall",
-      "tim": "EVE",
-      "poz": "MID",
-      "cena": 6.7,
-      "predaj": 6.6,
-      "xp1": 4.52,
-      "xpH": 20.92,
-      "forma": 4.2,
-      "vlastnictvo": 6.6,
-      "stav": "a",
-      "sprava": "",
-      "zapasy": [
-       "SUN(D)",
-       "MCI(D)",
-       "LEE(V)"
-      ],
-      "fx": [
-       {
-        "kolo": 17,
-        "super": "SUN",
-        "doma": true,
-        "fdr": 2
-       },
-       {
-        "kolo": 18,
-        "super": "MCI",
-        "doma": true,
-        "fdr": 4
-       },
-       {
-        "kolo": 19,
-        "super": "LEE",
-        "doma": false,
-        "fdr": 4
-       },
-       {
-        "kolo": 20,
-        "super": "AVL",
-        "doma": true,
-        "fdr": 3
-       },
-       {
-        "kolo": 21,
-        "super": "COV",
-        "doma": false,
-        "fdr": 2
-       }
-      ],
-      "xp": [
-       4.52,
-       4.03,
-       3.67,
-       4.23,
-       4.47
-      ],
-      "meno_cele": "Kiernan Dewsbury-Hall",
-      "body": 73,
-      "goly": 4,
-      "asist": 2,
-      "cs": 4,
-      "minuty": 1411,
-      "ai": null
-     },
-     "dnu": {
-      "id": 453,
-      "meno": "Barnes",
-      "tim": "NEW",
-      "poz": "MID",
-      "cena": 6.6,
-      "predaj": null,
-      "xp1": 5.39,
-      "xpH": 29.44,
-      "forma": 9.4,
-      "vlastnictvo": 24.9,
-      "stav": "a",
-      "sprava": "",
-      "zapasy": [
-       "MCI(D)",
-       "NFO(D)",
-       "CHE(V)"
-      ],
-      "fx": [
-       {
-        "kolo": 17,
-        "super": "MCI",
-        "doma": true,
-        "fdr": 4
-       },
-       {
-        "kolo": 18,
-        "super": "NFO",
-        "doma": true,
-        "fdr": 2
-       },
-       {
-        "kolo": 19,
-        "super": "CHE",
-        "doma": false,
-        "fdr": 4
-       },
-       {
-        "kolo": 20,
-        "super": "MUN",
-        "doma": false,
-        "fdr": 3
-       },
-       {
-        "kolo": 21,
-        "super": "FUL",
-        "doma": true,
-        "fdr": 2
-       }
-      ],
-      "xp": [
-       5.39,
-       5.85,
-       5.89,
-       6.28,
-       6.03
-      ],
-      "meno_cele": "Harvey Barnes",
-      "body": 98,
-      "goly": 8,
-      "asist": 4,
-      "cs": 4,
-      "minuty": 1411,
-      "ai": null
-     }
-    }
-   ]
-  }
+  ]
  },
  "chipy": [
   {

@@ -598,6 +598,7 @@ def main():
             return None
         return new, b
     BEAM = 12
+    REZERVA = 0.2           # prestupy na najbližšie kolo musia nechať v banke rezervu, inak ich zmarí aj malý rozdiel v cene
     fh_gw = NASTAVENIA.get("free_hit_kolo")
     fh_pts = {}
     if fh and fh_gw:
@@ -626,6 +627,8 @@ def main():
                 if not r:
                     continue
                 nsq, nb = r
+                if k == 0 and mv and nb < REZERVA - 1e-9:
+                    continue
                 hits = max(0, len(mv) - f_) * HIT
                 nf = min(5, max(0, f_ - len(mv)) + 1)
                 pts = squad_pts(nsq, k)
@@ -658,25 +661,6 @@ def main():
         pids = {p["id"] for p in pxi}
         kola[k]["plan"] = dict(zostava_kola(pxi, [p for p in tim_ if p["id"] not in pids], k),
                                nove=[p["id"] for p in tim_ if p["id"] not in squad_ids], free_hit=False)
-
-    # záloha na najbližšie kolo: rovnaký počet prestupov, ale s rezervou v banke, keby niekto medzitým zdražel
-    REZERVA = 0.2
-    teraz = best_plan[4][0]
-    if teraz["moves"] and teraz.get("banka", 0) < REZERVA:
-        n_ = len(teraz["moves"])
-        sg = singles(squad, bank, 0, n=60)
-        combos = [[(o, c)] for _, o, c in sg] if n_ == 1 else [[(a[1], a[2]), (b[1], b[2])] for i, a in enumerate(sg) for b in sg[i + 1:]
-                                                              if a[1]["id"] != b[1]["id"] and a[2]["id"] != b[2]["id"]]
-        best_z = None
-        for mv in combos:
-            r = apply(squad, bank, mv)
-            if not r or r[1] < REZERVA - 1e-9:
-                continue
-            sc = sum(squad_pts(r[0], k) for k, gw in enumerate(gws) if gw not in fh_pts)
-            if best_z is None or sc > best_z[0]:
-                best_z = (sc, mv, r[1])
-        if best_z:
-            plan["zaloha"] = {"banka": round(best_z[2], 1), "prestupy": [{"von": card(o), "dnu": card(c)} for o, c in best_z[1]]}
 
     zapasy = []
     for fx_ in sorted(fx_by_gw.get(next_gw, []), key=lambda x: x.get("kickoff_time") or ""):
