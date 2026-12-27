@@ -1,5 +1,5 @@
 {
- "vygenerovane": "2026-12-26 23:43 UTC",
+ "vygenerovane": "2026-12-27 05:52 UTC",
  "kolo": 18,
  "uzavierka": "2026-12-29T18:00:00Z",
  "horizont": [
@@ -12,7 +12,7 @@
  "tim": {
   "nazov": "Rovinka FC",
   "body": 932,
-  "poradie": 4153308,
+  "poradie": 4157409,
   "banka": 0.6,
   "zostava_z_kola": 17
  },
@@ -23,8 +23,8 @@
   "poz": "FWD",
   "cena": 15.9,
   "predaj": 15.7,
-  "xp1": 7.97,
-  "xpH": 35.83,
+  "xp1": 7.98,
+  "xpH": 35.84,
   "forma": 9.0,
   "vlastnictvo": 78.9,
   "stav": "a",
@@ -67,7 +67,7 @@
    }
   ],
   "xp": [
-   7.97,
+   7.98,
    7.42,
    6.3,
    7.96,
@@ -88,8 +88,8 @@
   "poz": "DEF",
   "cena": 5.8,
   "predaj": 5.8,
-  "xp1": 5.61,
-  "xpH": 32.51,
+  "xp1": 5.62,
+  "xpH": 32.52,
   "forma": 6.5,
   "vlastnictvo": 55.9,
   "stav": "a",
@@ -132,7 +132,7 @@
    }
   ],
   "xp": [
-   5.61,
+   5.62,
    8.03,
    6.88,
    5.59,
@@ -219,8 +219,8 @@
    "poz": "DEF",
    "cena": 5.8,
    "predaj": 5.8,
-   "xp1": 5.61,
-   "xpH": 32.51,
+   "xp1": 5.62,
+   "xpH": 32.52,
    "forma": 6.5,
    "vlastnictvo": 55.9,
    "stav": "a",
@@ -263,7 +263,7 @@
     }
    ],
    "xp": [
-    5.61,
+    5.62,
     8.03,
     6.88,
     5.59,
@@ -349,8 +349,8 @@
    "poz": "DEF",
    "cena": 5.6,
    "predaj": 5.3,
-   "xp1": 4.72,
-   "xpH": 26.02,
+   "xp1": 4.73,
+   "xpH": 26.03,
    "forma": 5.5,
    "vlastnictvo": 15.1,
    "stav": "a",
@@ -393,7 +393,7 @@
     }
    ],
    "xp": [
-    4.72,
+    4.73,
     5.94,
     5.52,
     4.74,
@@ -414,8 +414,8 @@
    "poz": "DEF",
    "cena": 4.9,
    "predaj": 4.8,
-   "xp1": 4.6,
-   "xpH": 23.25,
+   "xp1": 4.59,
+   "xpH": 23.24,
    "forma": 3.8,
    "vlastnictvo": 12.5,
    "stav": "a",
@@ -458,7 +458,7 @@
     }
    ],
    "xp": [
-    4.6,
+    4.59,
     5.04,
     4.37,
     4.46,
@@ -482,7 +482,7 @@
    "xp1": 4.95,
    "xpH": 27.36,
    "forma": 4.8,
-   "vlastnictvo": 37.3,
+   "vlastnictvo": 37.2,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -609,8 +609,8 @@
    "poz": "MID",
    "cena": 6.7,
    "predaj": 6.6,
-   "xp1": 3.96,
-   "xpH": 20.02,
+   "xp1": 3.95,
+   "xpH": 20.01,
    "forma": 3.8,
    "vlastnictvo": 6.4,
    "stav": "a",
@@ -653,7 +653,7 @@
     }
    ],
    "xp": [
-    3.96,
+    3.95,
     3.58,
     4.16,
     4.41,
@@ -674,8 +674,8 @@
    "poz": "FWD",
    "cena": 15.9,
    "predaj": 15.7,
-   "xp1": 7.97,
-   "xpH": 35.83,
+   "xp1": 7.98,
+   "xpH": 35.84,
    "forma": 9.0,
    "vlastnictvo": 78.9,
    "stav": "a",
@@ -718,7 +718,7 @@
     }
    ],
    "xp": [
-    7.97,
+    7.98,
     7.42,
     6.3,
     7.96,
@@ -739,8 +739,8 @@
    "poz": "FWD",
    "cena": 6.5,
    "predaj": 6.3,
-   "xp1": 5.34,
-   "xpH": 26.86,
+   "xp1": 5.33,
+   "xpH": 26.85,
    "forma": 6.2,
    "vlastnictvo": 30.7,
    "stav": "a",
@@ -783,7 +783,7 @@
     }
    ],
    "xp": [
-    5.34,
+    5.33,
     5.49,
     5.34,
     4.74,
@@ -804,8 +804,8 @@
    "poz": "FWD",
    "cena": 7.5,
    "predaj": 7.5,
-   "xp1": 4.28,
-   "xpH": 20.81,
+   "xp1": 4.27,
+   "xpH": 20.8,
    "forma": 4.2,
    "vlastnictvo": 7.5,
    "stav": "a",
@@ -848,7 +848,7 @@
     }
    ],
    "xp": [
-    4.28,
+    4.27,
     4.86,
     3.9,
     3.65,
@@ -872,8 +872,8 @@
    "poz": "GK",
    "cena": 5.5,
    "predaj": 5.5,
-   "xp1": 2.49,
-   "xpH": 13.86,
+   "xp1": 2.48,
+   "xpH": 13.85,
    "forma": 1.7,
    "vlastnictvo": 7.6,
    "stav": "a",
@@ -916,7 +916,7 @@
     }
    ],
    "xp": [
-    2.49,
+    2.48,
     2.79,
     2.75,
     3.09,
@@ -935,12 +935,12 @@
    "meno": "Rudoni",
    "tim": "COV",
    "poz": "MID",
-   "cena": 5.1,
+   "cena": 5.0,
    "predaj": 5.0,
    "xp1": 2.97,
    "xpH": 14.94,
    "forma": 4.0,
-   "vlastnictvo": 3.5,
+   "vlastnictvo": 3.4,
    "stav": "d",
    "sprava": "Shoulder injury - 75% chance of playing",
    "zapasy": [
@@ -1175,8 +1175,8 @@
     ],
     "c": 411,
     "v": 426,
-    "body": 69.8,
-    "cena": 98.8
+    "body": 69.9,
+    "cena": 98.7
    },
    "plan": {
     "xi": [
@@ -1253,7 +1253,7 @@
     ],
     "c": 115,
     "v": 411,
-    "body": 75.5,
+    "body": 75.6,
     "cena": 98.6
    },
    "plan": {
@@ -1278,7 +1278,7 @@
     ],
     "c": 115,
     "v": 411,
-    "body": 75.5,
+    "body": 75.6,
     "cena": 98.6,
     "nove": [],
     "free_hit": true
@@ -1333,7 +1333,7 @@
     "c": 115,
     "v": 411,
     "body": 67.8,
-    "cena": 97.9
+    "cena": 98.0
    },
    "plan": {
     "xi": [
@@ -1413,8 +1413,8 @@
     ],
     "c": 411,
     "v": 166,
-    "body": 75.1,
-    "cena": 97.2
+    "body": 75.2,
+    "cena": 97.1
    },
    "plan": {
     "xi": [
@@ -1424,8 +1424,8 @@
      504,
      330,
      53,
-     366,
      68,
+     366,
      411,
      166,
      346
@@ -1496,7 +1496,7 @@
     "c": 115,
     "v": 411,
     "body": 66.9,
-    "cena": 92.4
+    "cena": 92.5
    },
    "plan": {
     "xi": [
@@ -1536,10 +1536,10 @@
    "meno": "Gabriel",
    "tim": "ARS",
    "poz": "DEF",
-   "cena": 8.3,
+   "cena": 8.4,
    "predaj": null,
-   "xp1": 4.74,
-   "xpH": 22.65,
+   "xp1": 4.75,
+   "xpH": 22.66,
    "forma": 3.0,
    "vlastnictvo": 31.2,
    "stav": "a",
@@ -1582,7 +1582,7 @@
     }
    ],
    "xp": [
-    4.74,
+    4.75,
     5.2,
     4.17,
     4.09,
@@ -1668,8 +1668,8 @@
    "poz": "FWD",
    "cena": 7.5,
    "predaj": 7.5,
-   "xp1": 4.28,
-   "xpH": 20.81,
+   "xp1": 4.27,
+   "xpH": 20.8,
    "forma": 4.2,
    "vlastnictvo": 7.5,
    "stav": "a",
@@ -1712,7 +1712,7 @@
     }
    ],
    "xp": [
-    4.28,
+    4.27,
     4.86,
     3.9,
     3.65,
@@ -1796,7 +1796,7 @@
    "meno": "Manzambi",
    "tim": "AVL",
    "poz": "MID",
-   "cena": 6.2,
+   "cena": 6.3,
    "predaj": null,
    "xp1": 5.17,
    "xpH": 27.55,
@@ -1863,8 +1863,8 @@
    "poz": "DEF",
    "cena": 6.0,
    "predaj": null,
-   "xp1": 4.87,
-   "xpH": 23.23,
+   "xp1": 4.86,
+   "xpH": 23.22,
    "forma": 5.0,
    "vlastnictvo": 13.4,
    "stav": "a",
@@ -1907,7 +1907,7 @@
     }
    ],
    "xp": [
-    4.87,
+    4.86,
     4.52,
     3.86,
     5.26,
@@ -1991,10 +1991,10 @@
    "meno": "Tavernier",
    "tim": "BOU",
    "poz": "MID",
-   "cena": 6.8,
+   "cena": 6.7,
    "predaj": null,
-   "xp1": 5.57,
-   "xpH": 25.51,
+   "xp1": 5.58,
+   "xpH": 25.54,
    "forma": 3.3,
    "vlastnictvo": 31.0,
    "stav": "a",
@@ -2037,10 +2037,10 @@
     }
    ],
    "xp": [
-    5.57,
+    5.58,
     5.14,
-    3.99,
-    6.07,
+    4.0,
+    6.08,
     4.74
    ],
    "meno_cele": "Marcus Tavernier",
@@ -2058,8 +2058,8 @@
    "poz": "MID",
    "cena": 6.4,
    "predaj": null,
-   "xp1": 5.16,
-   "xpH": 24.75,
+   "xp1": 5.2,
+   "xpH": 24.93,
    "forma": 6.7,
    "vlastnictvo": 6.3,
    "stav": "a",
@@ -2102,11 +2102,11 @@
     }
    ],
    "xp": [
-    5.16,
-    5.91,
-    4.39,
-    4.42,
-    4.87
+    5.2,
+    5.97,
+    4.41,
+    4.44,
+    4.91
    ],
    "meno_cele": "Dango Ouattara",
    "body": 69,
@@ -2253,8 +2253,8 @@
    "poz": "DEF",
    "cena": 5.8,
    "predaj": 5.8,
-   "xp1": 5.61,
-   "xpH": 32.51,
+   "xp1": 5.62,
+   "xpH": 32.52,
    "forma": 6.5,
    "vlastnictvo": 55.9,
    "stav": "a",
@@ -2297,7 +2297,7 @@
     }
    ],
    "xp": [
-    5.61,
+    5.62,
     8.03,
     6.88,
     5.59,
@@ -2386,7 +2386,7 @@
    "xp1": 5.51,
    "xpH": 29.72,
    "forma": 6.0,
-   "vlastnictvo": 29.5,
+   "vlastnictvo": 29.6,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -2511,12 +2511,12 @@
    "meno": "Rudoni",
    "tim": "COV",
    "poz": "MID",
-   "cena": 5.1,
+   "cena": 5.0,
    "predaj": 5.0,
    "xp1": 2.97,
    "xpH": 14.94,
    "forma": 4.0,
-   "vlastnictvo": 3.5,
+   "vlastnictvo": 3.4,
    "stav": "d",
    "sprava": "Shoulder injury - 75% chance of playing",
    "zapasy": [
@@ -2578,8 +2578,8 @@
    "poz": "GK",
    "cena": 5.5,
    "predaj": 5.5,
-   "xp1": 2.49,
-   "xpH": 13.86,
+   "xp1": 2.48,
+   "xpH": 13.85,
    "forma": 1.7,
    "vlastnictvo": 7.6,
    "stav": "a",
@@ -2622,7 +2622,7 @@
     }
    ],
    "xp": [
-    2.49,
+    2.48,
     2.79,
     2.75,
     3.09,
@@ -2643,8 +2643,8 @@
    "poz": "MID",
    "cena": 6.7,
    "predaj": 6.6,
-   "xp1": 3.96,
-   "xpH": 20.02,
+   "xp1": 3.95,
+   "xpH": 20.01,
    "forma": 3.8,
    "vlastnictvo": 6.4,
    "stav": "a",
@@ -2687,7 +2687,7 @@
     }
    ],
    "xp": [
-    3.96,
+    3.95,
     3.58,
     4.16,
     4.41,
@@ -2708,8 +2708,8 @@
    "poz": "DEF",
    "cena": 3.8,
    "predaj": null,
-   "xp1": 2.53,
-   "xpH": 12.98,
+   "xp1": 2.55,
+   "xpH": 13.08,
    "forma": 2.3,
    "vlastnictvo": 8.0,
    "stav": "a",
@@ -2752,11 +2752,11 @@
     }
    ],
    "xp": [
-    2.53,
-    2.18,
-    3.08,
-    2.48,
-    2.71
+    2.55,
+    2.2,
+    3.1,
+    2.5,
+    2.73
    ],
    "meno_cele": "Issa Diop",
    "body": 35,
@@ -2838,8 +2838,8 @@
    "poz": "DEF",
    "cena": 4.9,
    "predaj": 4.8,
-   "xp1": 4.6,
-   "xpH": 23.25,
+   "xp1": 4.59,
+   "xpH": 23.24,
    "forma": 3.8,
    "vlastnictvo": 12.5,
    "stav": "a",
@@ -2882,7 +2882,7 @@
     }
    ],
    "xp": [
-    4.6,
+    4.59,
     5.04,
     4.37,
     4.46,
@@ -2903,8 +2903,8 @@
    "poz": "FWD",
    "cena": 6.5,
    "predaj": 6.3,
-   "xp1": 5.34,
-   "xpH": 26.86,
+   "xp1": 5.33,
+   "xpH": 26.85,
    "forma": 6.2,
    "vlastnictvo": 30.7,
    "stav": "a",
@@ -2947,7 +2947,7 @@
     }
    ],
    "xp": [
-    5.34,
+    5.33,
     5.49,
     5.34,
     4.74,
@@ -2971,7 +2971,7 @@
    "xp1": 4.95,
    "xpH": 27.36,
    "forma": 4.8,
-   "vlastnictvo": 37.3,
+   "vlastnictvo": 37.2,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -3096,12 +3096,12 @@
    "meno": "Isak",
    "tim": "LIV",
    "poz": "FWD",
-   "cena": 9.2,
+   "cena": 9.1,
    "predaj": null,
    "xp1": 4.93,
    "xpH": 27.69,
    "forma": 2.0,
-   "vlastnictvo": 20.9,
+   "vlastnictvo": 20.8,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -3228,8 +3228,8 @@
    "poz": "FWD",
    "cena": 15.9,
    "predaj": 15.7,
-   "xp1": 7.97,
-   "xpH": 35.83,
+   "xp1": 7.98,
+   "xpH": 35.84,
    "forma": 9.0,
    "vlastnictvo": 78.9,
    "stav": "a",
@@ -3272,7 +3272,7 @@
     }
    ],
    "xp": [
-    7.97,
+    7.98,
     7.42,
     6.3,
     7.96,
@@ -3293,8 +3293,8 @@
    "poz": "MID",
    "cena": 11.7,
    "predaj": null,
-   "xp1": 6.2,
-   "xpH": 26.05,
+   "xp1": 6.21,
+   "xpH": 26.06,
    "forma": 6.5,
    "vlastnictvo": 21.0,
    "stav": "a",
@@ -3337,7 +3337,7 @@
     }
    ],
    "xp": [
-    6.2,
+    6.21,
     4.34,
     5.37,
     5.13,
@@ -3426,7 +3426,7 @@
    "xp1": 5.64,
    "xpH": 28.06,
    "forma": 8.2,
-   "vlastnictvo": 25.8,
+   "vlastnictvo": 25.9,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -3553,8 +3553,8 @@
    "poz": "DEF",
    "cena": 5.6,
    "predaj": 5.3,
-   "xp1": 4.72,
-   "xpH": 26.02,
+   "xp1": 4.73,
+   "xpH": 26.03,
    "forma": 5.5,
    "vlastnictvo": 15.1,
    "stav": "a",
@@ -3597,7 +3597,7 @@
     }
    ],
    "xp": [
-    4.72,
+    4.73,
     5.94,
     5.52,
     4.74,
@@ -3683,8 +3683,8 @@
    "poz": "GK",
    "cena": 4.7,
    "predaj": null,
-   "xp1": 4.34,
-   "xpH": 23.44,
+   "xp1": 4.35,
+   "xpH": 23.45,
    "forma": 4.8,
    "vlastnictvo": 15.0,
    "stav": "a",
@@ -3727,7 +3727,7 @@
     }
    ],
    "xp": [
-    4.34,
+    4.35,
     4.53,
     4.94,
     4.62,
@@ -3815,7 +3815,7 @@
     "meno": "Manzambi",
     "tim": "AVL",
     "poz": "MID",
-    "cena": 6.2,
+    "cena": 6.3,
     "predaj": null,
     "xp1": 5.17,
     "xpH": 27.55,
@@ -4083,8 +4083,8 @@
     "poz": "DEF",
     "cena": 6.0,
     "predaj": null,
-    "xp1": 4.87,
-    "xpH": 23.23,
+    "xp1": 4.86,
+    "xpH": 23.22,
     "forma": 5.0,
     "vlastnictvo": 13.4,
     "stav": "a",
@@ -4127,7 +4127,7 @@
      }
     ],
     "xp": [
-     4.87,
+     4.86,
      4.52,
      3.86,
      5.26,
@@ -4141,7 +4141,7 @@
     "minuty": 1530,
     "ai": null
    },
-   "zisk": 14.75
+   "zisk": 14.74
   },
   {
    "von": {
@@ -4216,8 +4216,8 @@
     "poz": "MID",
     "cena": 5.7,
     "predaj": null,
-    "xp1": 4.67,
-    "xpH": 22.3,
+    "xp1": 4.68,
+    "xpH": 22.35,
     "forma": 3.5,
     "vlastnictvo": 4.6,
     "stav": "a",
@@ -4260,11 +4260,11 @@
      }
     ],
     "xp": [
-     4.67,
-     5.43,
-     3.89,
-     3.92,
-     4.39
+     4.68,
+     5.44,
+     3.9,
+     3.93,
+     4.4
     ],
     "meno_cele": "Keane Lewis-Potter",
     "body": 76,
@@ -4274,7 +4274,7 @@
     "minuty": 1288,
     "ai": null
    },
-   "zisk": 13.32
+   "zisk": 13.37
   },
   {
    "von": {
@@ -4609,68 +4609,68 @@
     "ai": null
    },
    "dnu": {
-    "id": 533,
-    "meno": "Mukiele",
-    "tim": "SUN",
+    "id": 87,
+    "meno": "Ajer",
+    "tim": "BRE",
     "poz": "DEF",
-    "cena": 5.3,
+    "cena": 4.7,
     "predaj": null,
-    "xp1": 3.88,
+    "xp1": 4.33,
     "xpH": 21.0,
-    "forma": 4.8,
-    "vlastnictvo": 1.6,
+    "forma": 4.5,
+    "vlastnictvo": 7.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
-     "MUN(V)",
-     "HUL(D)",
-     "LIV(D)"
+     "COV(V)",
+     "CRY(D)",
+     "ARS(V)"
     ],
     "fx": [
      {
       "kolo": 18,
-      "super": "MUN",
+      "super": "COV",
       "doma": false,
-      "fdr": 3
+      "fdr": 2
      },
      {
       "kolo": 19,
-      "super": "HUL",
+      "super": "CRY",
       "doma": true,
-      "fdr": 3
+      "fdr": 2
      },
      {
       "kolo": 20,
-      "super": "LIV",
-      "doma": true,
-      "fdr": 4
+      "super": "ARS",
+      "doma": false,
+      "fdr": 5
      },
      {
       "kolo": 21,
-      "super": "CHE",
-      "doma": false,
+      "super": "BHA",
+      "doma": true,
       "fdr": 4
      },
      {
       "kolo": 22,
-      "super": "COV",
-      "doma": true,
-      "fdr": 2
+      "super": "EVE",
+      "doma": false,
+      "fdr": 3
      }
     ],
     "xp": [
-     3.88,
-     4.59,
-     4.11,
-     3.73,
-     4.69
+     4.33,
+     4.81,
+     3.71,
+     3.8,
+     4.35
     ],
-    "meno_cele": "Nordi Mukiele",
-    "body": 66,
-    "goly": 1,
-    "asist": 1,
-    "cs": 5,
-    "minuty": 1310,
+    "meno_cele": "Kristoffer Ajer",
+    "body": 75,
+    "goly": 2,
+    "asist": 0,
+    "cs": 6,
+    "minuty": 1440,
     "ai": null
    },
    "zisk": 12.52
@@ -4742,77 +4742,77 @@
     "ai": null
    },
    "dnu": {
-    "id": 598,
-    "meno": "Elvedi",
-    "tim": "LEE",
+    "id": 533,
+    "meno": "Mukiele",
+    "tim": "SUN",
     "poz": "DEF",
-    "cena": 4.5,
+    "cena": 5.3,
     "predaj": null,
-    "xp1": 4.15,
-    "xpH": 20.92,
-    "forma": 5.2,
-    "vlastnictvo": 0.8,
+    "xp1": 3.88,
+    "xpH": 21.0,
+    "forma": 4.8,
+    "vlastnictvo": 1.6,
     "stav": "a",
     "sprava": "",
     "zapasy": [
-     "HUL(V)",
-     "EVE(D)",
-     "MCI(D)"
+     "MUN(V)",
+     "HUL(D)",
+     "LIV(D)"
     ],
     "fx": [
      {
       "kolo": 18,
-      "super": "HUL",
+      "super": "MUN",
       "doma": false,
       "fdr": 3
      },
      {
       "kolo": 19,
-      "super": "EVE",
+      "super": "HUL",
       "doma": true,
       "fdr": 3
      },
      {
       "kolo": 20,
-      "super": "MCI",
+      "super": "LIV",
       "doma": true,
       "fdr": 4
      },
      {
       "kolo": 21,
-      "super": "TOT",
+      "super": "CHE",
       "doma": false,
-      "fdr": 3
+      "fdr": 4
      },
      {
       "kolo": 22,
-      "super": "CHE",
+      "super": "COV",
       "doma": true,
-      "fdr": 3
+      "fdr": 2
      }
     ],
     "xp": [
-     4.15,
-     4.48,
-     3.95,
-     4.23,
-     4.11
+     3.88,
+     4.59,
+     4.11,
+     3.73,
+     4.69
     ],
-    "meno_cele": "Nico Elvedi",
-    "body": 61,
-    "goly": 0,
+    "meno_cele": "Nordi Mukiele",
+    "body": 66,
+    "goly": 1,
     "asist": 1,
     "cs": 5,
-    "minuty": 1298,
+    "minuty": 1310,
     "ai": null
    },
-   "zisk": 12.44
+   "zisk": 12.52
   }
  ],
  "plan": {
   "volne": 1,
   "free_hit_kolo": 19,
-  "body": 340.6,
+  "body": 340.8,
   "bez_prestupov": 326.6,
   "zisk": 14.1,
   "kola": [
@@ -4829,7 +4829,7 @@
     "kolo": 19,
     "volne": 2,
     "hit": 0,
-    "body": 75.5,
+    "body": 75.6,
     "free_hit": true,
     "banka": null,
     "prestupy": []
@@ -4840,7 +4840,7 @@
     "hit": 0,
     "body": 64.8,
     "free_hit": false,
-    "banka": 0.6,
+    "banka": 0.5,
     "prestupy": [
      {
       "von": {
@@ -4913,7 +4913,7 @@
        "meno": "Manzambi",
        "tim": "AVL",
        "poz": "MID",
-       "cena": 6.2,
+       "cena": 6.3,
        "predaj": null,
        "xp1": 5.17,
        "xpH": 27.55,
@@ -4982,8 +4982,8 @@
        "poz": "FWD",
        "cena": 7.5,
        "predaj": 7.5,
-       "xp1": 4.28,
-       "xpH": 20.81,
+       "xp1": 4.27,
+       "xpH": 20.8,
        "forma": 4.2,
        "vlastnictvo": 7.5,
        "stav": "a",
@@ -5026,7 +5026,7 @@
         }
        ],
        "xp": [
-        4.28,
+        4.27,
         4.86,
         3.9,
         3.65,
@@ -5050,7 +5050,7 @@
        "xp1": 5.51,
        "xpH": 29.72,
        "forma": 6.0,
-       "vlastnictvo": 29.5,
+       "vlastnictvo": 29.6,
        "stav": "a",
        "sprava": "",
        "zapasy": [
@@ -5124,8 +5124,8 @@
        "poz": "MID",
        "cena": 6.7,
        "predaj": 6.6,
-       "xp1": 3.96,
-       "xpH": 20.02,
+       "xp1": 3.95,
+       "xpH": 20.01,
        "forma": 3.8,
        "vlastnictvo": 6.4,
        "stav": "a",
@@ -5168,7 +5168,7 @@
         }
        ],
        "xp": [
-        3.96,
+        3.95,
         3.58,
         4.16,
         4.41,
@@ -5187,10 +5187,10 @@
        "meno": "Tavernier",
        "tim": "BOU",
        "poz": "MID",
-       "cena": 6.8,
+       "cena": 6.7,
        "predaj": null,
-       "xp1": 5.57,
-       "xpH": 25.51,
+       "xp1": 5.58,
+       "xpH": 25.54,
        "forma": 3.3,
        "vlastnictvo": 31.0,
        "stav": "a",
@@ -5233,10 +5233,10 @@
         }
        ],
        "xp": [
-        5.57,
+        5.58,
         5.14,
-        3.99,
-        6.07,
+        4.0,
+        6.08,
         4.74
        ],
        "meno_cele": "Marcus Tavernier",
@@ -5325,11 +5325,11 @@
   "kola": [
    {
     "kolo": 18,
-    "free_hit": 69.8,
+    "free_hit": 69.9,
     "tvoja": 63.4,
     "zisk": 6.5,
     "kapitan": 411,
-    "cena": 98.8,
+    "cena": 98.7,
     "zostava": [
      {
       "id": 385,
@@ -5404,8 +5404,8 @@
       "poz": "DEF",
       "cena": 5.8,
       "predaj": 5.8,
-      "xp1": 5.61,
-      "xpH": 32.51,
+      "xp1": 5.62,
+      "xpH": 32.52,
       "forma": 6.5,
       "vlastnictvo": 55.9,
       "stav": "a",
@@ -5448,7 +5448,7 @@
        }
       ],
       "xp": [
-       5.61,
+       5.62,
        8.03,
        6.88,
        5.59,
@@ -5461,7 +5461,7 @@
       "cs": 11,
       "minuty": 1394,
       "ai": null,
-      "xk": 5.61
+      "xk": 5.62
      },
      {
       "id": 566,
@@ -5536,8 +5536,8 @@
       "poz": "DEF",
       "cena": 6.0,
       "predaj": null,
-      "xp1": 4.87,
-      "xpH": 23.23,
+      "xp1": 4.86,
+      "xpH": 23.22,
       "forma": 5.0,
       "vlastnictvo": 13.4,
       "stav": "a",
@@ -5580,7 +5580,7 @@
        }
       ],
       "xp": [
-       4.87,
+       4.86,
        4.52,
        3.86,
        5.26,
@@ -5593,7 +5593,7 @@
       "cs": 5,
       "minuty": 1530,
       "ai": null,
-      "xk": 4.87
+      "xk": 4.86
      },
      {
       "id": 426,
@@ -5602,8 +5602,8 @@
       "poz": "MID",
       "cena": 11.7,
       "predaj": null,
-      "xp1": 6.2,
-      "xpH": 26.05,
+      "xp1": 6.21,
+      "xpH": 26.06,
       "forma": 6.5,
       "vlastnictvo": 21.0,
       "stav": "a",
@@ -5646,7 +5646,7 @@
        }
       ],
       "xp": [
-       6.2,
+       6.21,
        4.34,
        5.37,
        5.13,
@@ -5659,7 +5659,7 @@
       "cs": 0,
       "minuty": 1350,
       "ai": null,
-      "xk": 6.2
+      "xk": 6.21
      },
      {
       "id": 453,
@@ -5671,7 +5671,7 @@
       "xp1": 5.64,
       "xpH": 28.06,
       "forma": 8.2,
-      "vlastnictvo": 25.8,
+      "vlastnictvo": 25.9,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5732,10 +5732,10 @@
       "meno": "Tavernier",
       "tim": "BOU",
       "poz": "MID",
-      "cena": 6.8,
+      "cena": 6.7,
       "predaj": null,
-      "xp1": 5.57,
-      "xpH": 25.51,
+      "xp1": 5.58,
+      "xpH": 25.54,
       "forma": 3.3,
       "vlastnictvo": 31.0,
       "stav": "a",
@@ -5778,10 +5778,10 @@
        }
       ],
       "xp": [
-       5.57,
+       5.58,
        5.14,
-       3.99,
-       6.07,
+       4.0,
+       6.08,
        4.74
       ],
       "meno_cele": "Marcus Tavernier",
@@ -5791,7 +5791,7 @@
       "cs": 5,
       "minuty": 1364,
       "ai": null,
-      "xk": 5.57
+      "xk": 5.58
      },
      {
       "id": 15,
@@ -5866,8 +5866,8 @@
       "poz": "FWD",
       "cena": 15.9,
       "predaj": 15.7,
-      "xp1": 7.97,
-      "xpH": 35.83,
+      "xp1": 7.98,
+      "xpH": 35.84,
       "forma": 9.0,
       "vlastnictvo": 78.9,
       "stav": "a",
@@ -5910,7 +5910,7 @@
        }
       ],
       "xp": [
-       7.97,
+       7.98,
        7.42,
        6.3,
        7.96,
@@ -5923,7 +5923,7 @@
       "cs": 4,
       "minuty": 1519,
       "ai": null,
-      "xk": 7.97
+      "xk": 7.98
      },
      {
       "id": 166,
@@ -5935,7 +5935,7 @@
       "xp1": 5.51,
       "xpH": 29.72,
       "forma": 6.0,
-      "vlastnictvo": 29.5,
+      "vlastnictvo": 29.6,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5998,8 +5998,8 @@
       "poz": "FWD",
       "cena": 6.5,
       "predaj": 6.3,
-      "xp1": 5.34,
-      "xpH": 26.86,
+      "xp1": 5.33,
+      "xpH": 26.85,
       "forma": 6.2,
       "vlastnictvo": 30.7,
       "stav": "a",
@@ -6042,7 +6042,7 @@
        }
       ],
       "xp": [
-       5.34,
+       5.33,
        5.49,
        5.34,
        4.74,
@@ -6055,7 +6055,7 @@
       "cs": 8,
       "minuty": 1479,
       "ai": null,
-      "xk": 5.34
+      "xk": 5.33
      }
     ],
     "lavicka": [
@@ -6196,8 +6196,8 @@
       "poz": "DEF",
       "cena": 3.8,
       "predaj": null,
-      "xp1": 2.53,
-      "xpH": 12.98,
+      "xp1": 2.55,
+      "xpH": 13.08,
       "forma": 2.3,
       "vlastnictvo": 8.0,
       "stav": "a",
@@ -6240,11 +6240,11 @@
        }
       ],
       "xp": [
-       2.53,
-       2.18,
-       3.08,
-       2.48,
-       2.71
+       2.55,
+       2.2,
+       3.1,
+       2.5,
+       2.73
       ],
       "meno_cele": "Issa Diop",
       "body": 35,
@@ -6324,7 +6324,7 @@
    },
    {
     "kolo": 19,
-    "free_hit": 75.5,
+    "free_hit": 75.6,
     "tvoja": 68.9,
     "zisk": 6.7,
     "kapitan": 115,
@@ -6403,8 +6403,8 @@
       "poz": "DEF",
       "cena": 5.8,
       "predaj": 5.8,
-      "xp1": 5.61,
-      "xpH": 32.51,
+      "xp1": 5.62,
+      "xpH": 32.52,
       "forma": 6.5,
       "vlastnictvo": 55.9,
       "stav": "a",
@@ -6447,7 +6447,7 @@
        }
       ],
       "xp": [
-       5.61,
+       5.62,
        8.03,
        6.88,
        5.59,
@@ -6469,8 +6469,8 @@
       "poz": "DEF",
       "cena": 4.9,
       "predaj": 4.8,
-      "xp1": 4.6,
-      "xpH": 23.25,
+      "xp1": 4.59,
+      "xpH": 23.24,
       "forma": 3.8,
       "vlastnictvo": 12.5,
       "stav": "a",
@@ -6513,7 +6513,7 @@
        }
       ],
       "xp": [
-       4.6,
+       4.59,
        5.04,
        4.37,
        4.46,
@@ -6533,10 +6533,10 @@
       "meno": "Gabriel",
       "tim": "ARS",
       "poz": "DEF",
-      "cena": 8.3,
+      "cena": 8.4,
       "predaj": null,
-      "xp1": 4.74,
-      "xpH": 22.65,
+      "xp1": 4.75,
+      "xpH": 22.66,
       "forma": 3.0,
       "vlastnictvo": 31.2,
       "stav": "a",
@@ -6579,7 +6579,7 @@
        }
       ],
       "xp": [
-       4.74,
+       4.75,
        5.2,
        4.17,
        4.09,
@@ -6670,7 +6670,7 @@
       "xp1": 5.64,
       "xpH": 28.06,
       "forma": 8.2,
-      "vlastnictvo": 25.8,
+      "vlastnictvo": 25.9,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -6799,8 +6799,8 @@
       "poz": "MID",
       "cena": 6.4,
       "predaj": null,
-      "xp1": 5.16,
-      "xpH": 24.75,
+      "xp1": 5.2,
+      "xpH": 24.93,
       "forma": 6.7,
       "vlastnictvo": 6.3,
       "stav": "a",
@@ -6843,11 +6843,11 @@
        }
       ],
       "xp": [
-       5.16,
-       5.91,
-       4.39,
-       4.42,
-       4.87
+       5.2,
+       5.97,
+       4.41,
+       4.44,
+       4.91
       ],
       "meno_cele": "Dango Ouattara",
       "body": 69,
@@ -6856,7 +6856,7 @@
       "cs": 5,
       "minuty": 951,
       "ai": null,
-      "xk": 5.91
+      "xk": 5.97
      },
      {
       "id": 366,
@@ -6868,7 +6868,7 @@
       "xp1": 4.95,
       "xpH": 27.36,
       "forma": 4.8,
-      "vlastnictvo": 37.3,
+      "vlastnictvo": 37.2,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -6931,8 +6931,8 @@
       "poz": "FWD",
       "cena": 15.9,
       "predaj": 15.7,
-      "xp1": 7.97,
-      "xpH": 35.83,
+      "xp1": 7.98,
+      "xpH": 35.84,
       "forma": 9.0,
       "vlastnictvo": 78.9,
       "stav": "a",
@@ -6975,7 +6975,7 @@
        }
       ],
       "xp": [
-       7.97,
+       7.98,
        7.42,
        6.3,
        7.96,
@@ -6995,12 +6995,12 @@
       "meno": "Isak",
       "tim": "LIV",
       "poz": "FWD",
-      "cena": 9.2,
+      "cena": 9.1,
       "predaj": null,
       "xp1": 4.93,
       "xpH": 27.69,
       "forma": 2.0,
-      "vlastnictvo": 20.9,
+      "vlastnictvo": 20.8,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -7195,8 +7195,8 @@
       "poz": "DEF",
       "cena": 3.8,
       "predaj": null,
-      "xp1": 2.53,
-      "xpH": 12.98,
+      "xp1": 2.55,
+      "xpH": 13.08,
       "forma": 2.3,
       "vlastnictvo": 8.0,
       "stav": "a",
@@ -7239,11 +7239,11 @@
        }
       ],
       "xp": [
-       2.53,
-       2.18,
-       3.08,
-       2.48,
-       2.71
+       2.55,
+       2.2,
+       3.1,
+       2.5,
+       2.73
       ],
       "meno_cele": "Issa Diop",
       "body": 35,
@@ -7330,8 +7330,8 @@
     "poz": "GK",
     "cena": 6.2,
     "predaj": null,
-    "xp1": 3.71,
-    "xpH": 17.78,
+    "xp1": 3.72,
+    "xpH": 17.79,
     "forma": 1.8,
     "vlastnictvo": 42.8,
     "stav": "a",
@@ -7374,7 +7374,7 @@
      }
     ],
     "xp": [
-     3.71,
+     3.72,
      3.89,
      3.32,
      3.36,
@@ -7523,10 +7523,10 @@
     "meno": "Gabriel",
     "tim": "ARS",
     "poz": "DEF",
-    "cena": 8.3,
+    "cena": 8.4,
     "predaj": null,
-    "xp1": 4.74,
-    "xpH": 22.65,
+    "xp1": 4.75,
+    "xpH": 22.66,
     "forma": 3.0,
     "vlastnictvo": 31.2,
     "stav": "a",
@@ -7569,7 +7569,7 @@
      }
     ],
     "xp": [
-     4.74,
+     4.75,
      5.2,
      4.17,
      4.09,
@@ -7590,8 +7590,8 @@
     "poz": "DEF",
     "cena": 5.5,
     "predaj": null,
-    "xp1": 3.34,
-    "xpH": 15.85,
+    "xp1": 3.35,
+    "xpH": 15.86,
     "forma": 1.2,
     "vlastnictvo": 36.9,
     "stav": "a",
@@ -7634,7 +7634,7 @@
      }
     ],
     "xp": [
-     3.34,
+     3.35,
      3.73,
      2.87,
      2.8,
@@ -7655,8 +7655,8 @@
     "poz": "DEF",
     "cena": 5.2,
     "predaj": null,
-    "xp1": 3.23,
-    "xpH": 15.46,
+    "xp1": 3.24,
+    "xpH": 15.47,
     "forma": 3.0,
     "vlastnictvo": 3.9,
     "stav": "a",
@@ -7699,7 +7699,7 @@
      }
     ],
     "xp": [
-     3.23,
+     3.24,
      3.55,
      2.85,
      2.79,
@@ -7915,8 +7915,8 @@
     "poz": "FWD",
     "cena": 7.5,
     "predaj": 7.5,
-    "xp1": 4.28,
-    "xpH": 20.81,
+    "xp1": 4.27,
+    "xpH": 20.8,
     "forma": 4.2,
     "vlastnictvo": 7.5,
     "stav": "a",
@@ -7959,7 +7959,7 @@
      }
     ],
     "xp": [
-     4.28,
+     4.27,
      4.86,
      3.9,
      3.65,
@@ -8108,7 +8108,7 @@
     "meno": "Rogers",
     "tim": "CHE",
     "poz": "MID",
-    "cena": 8.0,
+    "cena": 8.1,
     "predaj": null,
     "xp1": 4.57,
     "xpH": 21.71,
@@ -8368,7 +8368,7 @@
     "meno": "Manzambi",
     "tim": "AVL",
     "poz": "MID",
-    "cena": 6.2,
+    "cena": 6.3,
     "predaj": null,
     "xp1": 5.17,
     "xpH": 27.55,
@@ -8435,8 +8435,8 @@
     "poz": "GK",
     "cena": 4.5,
     "predaj": null,
-    "xp1": 2.94,
-    "xpH": 14.2,
+    "xp1": 2.93,
+    "xpH": 14.19,
     "forma": 2.7,
     "vlastnictvo": 3.9,
     "stav": "a",
@@ -8479,7 +8479,7 @@
      }
     ],
     "xp": [
-     2.94,
+     2.93,
      2.69,
      2.34,
      3.2,
@@ -8565,8 +8565,8 @@
     "poz": "DEF",
     "cena": 6.0,
     "predaj": null,
-    "xp1": 4.87,
-    "xpH": 23.23,
+    "xp1": 4.86,
+    "xpH": 23.22,
     "forma": 5.0,
     "vlastnictvo": 13.4,
     "stav": "a",
@@ -8609,7 +8609,7 @@
      }
     ],
     "xp": [
-     4.87,
+     4.86,
      4.52,
      3.86,
      5.26,
@@ -8695,8 +8695,8 @@
     "poz": "MID",
     "cena": 6.3,
     "predaj": null,
-    "xp1": 3.53,
-    "xpH": 16.44,
+    "xp1": 3.54,
+    "xpH": 16.45,
     "forma": 2.0,
     "vlastnictvo": 1.7,
     "stav": "a",
@@ -8739,7 +8739,7 @@
      }
     ],
     "xp": [
-     3.53,
+     3.54,
      3.29,
      2.68,
      3.83,
@@ -8758,10 +8758,10 @@
     "meno": "Tavernier",
     "tim": "BOU",
     "poz": "MID",
-    "cena": 6.8,
+    "cena": 6.7,
     "predaj": null,
-    "xp1": 5.57,
-    "xpH": 25.51,
+    "xp1": 5.58,
+    "xpH": 25.54,
     "forma": 3.3,
     "vlastnictvo": 31.0,
     "stav": "a",
@@ -8804,10 +8804,10 @@
      }
     ],
     "xp": [
-     5.57,
+     5.58,
      5.14,
-     3.99,
-     6.07,
+     4.0,
+     6.08,
      4.74
     ],
     "meno_cele": "Marcus Tavernier",
@@ -8825,8 +8825,8 @@
     "poz": "MID",
     "cena": 5.0,
     "predaj": null,
-    "xp1": 3.56,
-    "xpH": 17.5,
+    "xp1": 3.57,
+    "xpH": 17.55,
     "forma": 3.7,
     "vlastnictvo": 0.3,
     "stav": "a",
@@ -8869,11 +8869,11 @@
      }
     ],
     "xp": [
-     3.56,
-     3.48,
-     3.32,
-     3.65,
-     3.49
+     3.57,
+     3.49,
+     3.33,
+     3.66,
+     3.5
     ],
     "meno_cele": "Tyler Adams",
     "body": 51,
@@ -8888,12 +8888,12 @@
     "meno": "Evanilson",
     "tim": "BOU",
     "poz": "FWD",
-    "cena": 6.7,
+    "cena": 6.6,
     "predaj": null,
     "xp1": 4.59,
     "xpH": 21.08,
     "forma": 2.7,
-    "vlastnictvo": 25.3,
+    "vlastnictvo": 25.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -9085,8 +9085,8 @@
     "poz": "DEF",
     "cena": 4.9,
     "predaj": null,
-    "xp1": 3.35,
-    "xpH": 16.36,
+    "xp1": 3.39,
+    "xpH": 16.54,
     "forma": 4.8,
     "vlastnictvo": 0.6,
     "stav": "a",
@@ -9129,11 +9129,11 @@
      }
     ],
     "xp": [
-     3.35,
-     3.61,
-     2.97,
-     3.04,
-     3.39
+     3.39,
+     3.65,
+     3.01,
+     3.07,
+     3.42
     ],
     "meno_cele": "Sepp van den Berg",
     "body": 49,
@@ -9150,8 +9150,8 @@
     "poz": "MID",
     "cena": 5.7,
     "predaj": null,
-    "xp1": 4.67,
-    "xpH": 22.3,
+    "xp1": 4.68,
+    "xpH": 22.35,
     "forma": 3.5,
     "vlastnictvo": 4.6,
     "stav": "a",
@@ -9194,11 +9194,11 @@
      }
     ],
     "xp": [
-     4.67,
-     5.43,
-     3.89,
-     3.92,
-     4.39
+     4.68,
+     5.44,
+     3.9,
+     3.93,
+     4.4
     ],
     "meno_cele": "Keane Lewis-Potter",
     "body": 76,
@@ -9215,9 +9215,9 @@
     "poz": "DEF",
     "cena": 4.7,
     "predaj": null,
-    "xp1": 4.24,
-    "xpH": 20.55,
-    "forma": 4.3,
+    "xp1": 4.33,
+    "xpH": 21.0,
+    "forma": 4.5,
     "vlastnictvo": 7.4,
     "stav": "a",
     "sprava": "",
@@ -9259,14 +9259,14 @@
      }
     ],
     "xp": [
-     4.24,
-     4.7,
-     3.63,
-     3.72,
-     4.26
+     4.33,
+     4.81,
+     3.71,
+     3.8,
+     4.35
     ],
     "meno_cele": "Kristoffer Ajer",
-    "body": 74,
+    "body": 75,
     "goly": 2,
     "asist": 0,
     "cs": 6,
@@ -9348,7 +9348,7 @@
     "xp1": 3.08,
     "xpH": 14.57,
     "forma": 1.8,
-    "vlastnictvo": 6.2,
+    "vlastnictvo": 6.1,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -9410,8 +9410,8 @@
     "poz": "MID",
     "cena": 6.4,
     "predaj": null,
-    "xp1": 5.16,
-    "xpH": 24.75,
+    "xp1": 5.2,
+    "xpH": 24.93,
     "forma": 6.7,
     "vlastnictvo": 6.3,
     "stav": "a",
@@ -9454,11 +9454,11 @@
      }
     ],
     "xp": [
-     5.16,
-     5.91,
-     4.39,
-     4.42,
-     4.87
+     5.2,
+     5.97,
+     4.41,
+     4.44,
+     4.91
     ],
     "meno_cele": "Dango Ouattara",
     "body": 69,
@@ -9863,7 +9863,7 @@
     "meno": "Van Hecke",
     "tim": "TOT",
     "poz": "DEF",
-    "cena": 5.2,
+    "cena": 5.1,
     "predaj": null,
     "xp1": 3.93,
     "xpH": 20.59,
@@ -9995,8 +9995,8 @@
     "poz": "DEF",
     "cena": 4.5,
     "predaj": null,
-    "xp1": 3.34,
-    "xpH": 18.8,
+    "xp1": 3.35,
+    "xpH": 18.81,
     "forma": 3.3,
     "vlastnictvo": 0.7,
     "stav": "a",
@@ -10039,7 +10039,7 @@
      }
     ],
     "xp": [
-     3.34,
+     3.35,
      4.38,
      4.05,
      3.37,
@@ -10060,8 +10060,8 @@
     "poz": "DEF",
     "cena": 5.8,
     "predaj": 5.8,
-    "xp1": 5.61,
-    "xpH": 32.51,
+    "xp1": 5.62,
+    "xpH": 32.52,
     "forma": 6.5,
     "vlastnictvo": 55.9,
     "stav": "a",
@@ -10104,7 +10104,7 @@
      }
     ],
     "xp": [
-     5.61,
+     5.62,
      8.03,
      6.88,
      5.59,
@@ -10645,8 +10645,8 @@
     "poz": "MID",
     "cena": 6.8,
     "predaj": null,
-    "xp1": 4.17,
-    "xpH": 19.35,
+    "xp1": 4.18,
+    "xpH": 19.36,
     "forma": 5.3,
     "vlastnictvo": 4.0,
     "stav": "a",
@@ -10689,7 +10689,7 @@
      }
     ],
     "xp": [
-     4.17,
+     4.18,
      4.0,
      3.54,
      4.2,
@@ -10773,12 +10773,12 @@
     "meno": "João Pedro",
     "tim": "CHE",
     "poz": "FWD",
-    "cena": 7.5,
+    "cena": 7.6,
     "predaj": null,
     "xp1": 2.09,
     "xpH": 9.91,
     "forma": 0.2,
-    "vlastnictvo": 28.8,
+    "vlastnictvo": 28.9,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -10843,7 +10843,7 @@
     "xp1": 5.51,
     "xpH": 29.72,
     "forma": 6.0,
-    "vlastnictvo": 29.5,
+    "vlastnictvo": 29.6,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -11228,12 +11228,12 @@
     "meno": "Rudoni",
     "tim": "COV",
     "poz": "MID",
-    "cena": 5.1,
+    "cena": 5.0,
     "predaj": 5.0,
     "xp1": 2.97,
     "xpH": 14.94,
     "forma": 4.0,
-    "vlastnictvo": 3.5,
+    "vlastnictvo": 3.4,
     "stav": "d",
     "sprava": "Shoulder injury - 75% chance of playing",
     "zapasy": [
@@ -11558,7 +11558,7 @@
     "xp1": 2.75,
     "xpH": 14.68,
     "forma": 3.2,
-    "vlastnictvo": 3.7,
+    "vlastnictvo": 3.6,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -11620,8 +11620,8 @@
     "poz": "MID",
     "cena": 5.5,
     "predaj": null,
-    "xp1": 3.81,
-    "xpH": 18.8,
+    "xp1": 3.82,
+    "xpH": 18.81,
     "forma": 3.8,
     "vlastnictvo": 0.5,
     "stav": "a",
@@ -11664,7 +11664,7 @@
      }
     ],
     "xp": [
-     3.81,
+     3.82,
      3.51,
      4.21,
      3.5,
@@ -11750,8 +11750,8 @@
     "poz": "FWD",
     "cena": 5.9,
     "predaj": null,
-    "xp1": 1.33,
-    "xpH": 6.62,
+    "xp1": 1.34,
+    "xpH": 6.63,
     "forma": 1.2,
     "vlastnictvo": 0.4,
     "stav": "d",
@@ -11794,7 +11794,7 @@
      }
     ],
     "xp": [
-     1.33,
+     1.34,
      1.25,
      1.5,
      1.23,
@@ -11813,7 +11813,7 @@
     "meno": "Nketiah",
     "tim": "CRY",
     "poz": "FWD",
-    "cena": 5.3,
+    "cena": 5.2,
     "predaj": null,
     "xp1": 0.85,
     "xpH": 4.2,
@@ -11880,8 +11880,8 @@
     "poz": "GK",
     "cena": 5.5,
     "predaj": 5.5,
-    "xp1": 2.49,
-    "xpH": 13.86,
+    "xp1": 2.48,
+    "xpH": 13.85,
     "forma": 1.7,
     "vlastnictvo": 7.6,
     "stav": "a",
@@ -11924,7 +11924,7 @@
      }
     ],
     "xp": [
-     2.49,
+     2.48,
      2.79,
      2.75,
      3.09,
@@ -12010,8 +12010,8 @@
     "poz": "MID",
     "cena": 6.7,
     "predaj": 6.6,
-    "xp1": 3.96,
-    "xpH": 20.02,
+    "xp1": 3.95,
+    "xpH": 20.01,
     "forma": 3.8,
     "vlastnictvo": 6.4,
     "stav": "a",
@@ -12054,7 +12054,7 @@
      }
     ],
     "xp": [
-     3.96,
+     3.95,
      3.58,
      4.16,
      4.41,
@@ -12143,7 +12143,7 @@
     "xp1": 4.21,
     "xpH": 21.09,
     "forma": 3.5,
-    "vlastnictvo": 11.4,
+    "vlastnictvo": 11.3,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -12270,8 +12270,8 @@
     "poz": "DEF",
     "cena": 3.8,
     "predaj": null,
-    "xp1": 2.53,
-    "xpH": 12.98,
+    "xp1": 2.55,
+    "xpH": 13.08,
     "forma": 2.3,
     "vlastnictvo": 8.0,
     "stav": "a",
@@ -12314,11 +12314,11 @@
      }
     ],
     "xp": [
-     2.53,
-     2.18,
-     3.08,
-     2.48,
-     2.71
+     2.55,
+     2.2,
+     3.1,
+     2.5,
+     2.73
     ],
     "meno_cele": "Issa Diop",
     "body": 35,
@@ -12530,8 +12530,8 @@
     "poz": "DEF",
     "cena": 3.9,
     "predaj": null,
-    "xp1": 3.6,
-    "xpH": 19.81,
+    "xp1": 3.61,
+    "xpH": 19.82,
     "forma": 3.8,
     "vlastnictvo": 5.0,
     "stav": "a",
@@ -12574,7 +12574,7 @@
      }
     ],
     "xp": [
-     3.6,
+     3.61,
      3.8,
      4.19,
      3.88,
@@ -12781,6 +12781,71 @@
     "asist": 0,
     "cs": 1,
     "minuty": 1170,
+    "ai": null
+   },
+   {
+    "id": 301,
+    "meno": "Palmer",
+    "tim": "IPS",
+    "poz": "GK",
+    "cena": 3.8,
+    "predaj": null,
+    "xp1": 0.12,
+    "xpH": 0.6,
+    "forma": 0.0,
+    "vlastnictvo": 2.8,
+    "stav": "a",
+    "sprava": "",
+    "zapasy": [
+     "CHE(D)",
+     "ARS(V)",
+     "COV(D)"
+    ],
+    "fx": [
+     {
+      "kolo": 18,
+      "super": "CHE",
+      "doma": true,
+      "fdr": 3
+     },
+     {
+      "kolo": 19,
+      "super": "ARS",
+      "doma": false,
+      "fdr": 5
+     },
+     {
+      "kolo": 20,
+      "super": "COV",
+      "doma": true,
+      "fdr": 2
+     },
+     {
+      "kolo": 21,
+      "super": "BOU",
+      "doma": false,
+      "fdr": 3
+     },
+     {
+      "kolo": 22,
+      "super": "HUL",
+      "doma": true,
+      "fdr": 3
+     }
+    ],
+    "xp": [
+     0.12,
+     0.12,
+     0.12,
+     0.12,
+     0.12
+    ],
+    "meno_cele": "Alex Palmer",
+    "body": 0,
+    "goly": 0,
+    "asist": 0,
+    "cs": 0,
+    "minuty": 0,
     "ai": null
    },
    {
@@ -13115,8 +13180,8 @@
     "poz": "DEF",
     "cena": 4.9,
     "predaj": 4.8,
-    "xp1": 4.6,
-    "xpH": 23.25,
+    "xp1": 4.59,
+    "xpH": 23.24,
     "forma": 3.8,
     "vlastnictvo": 12.5,
     "stav": "a",
@@ -13159,7 +13224,7 @@
      }
     ],
     "xp": [
-     4.6,
+     4.59,
      5.04,
      4.37,
      4.46,
@@ -13310,8 +13375,8 @@
     "poz": "FWD",
     "cena": 6.5,
     "predaj": 6.3,
-    "xp1": 5.34,
-    "xpH": 26.86,
+    "xp1": 5.33,
+    "xpH": 26.85,
     "forma": 6.2,
     "vlastnictvo": 30.7,
     "stav": "a",
@@ -13354,7 +13419,7 @@
      }
     ],
     "xp": [
-     5.34,
+     5.33,
      5.49,
      5.34,
      4.74,
@@ -13508,7 +13573,7 @@
     "xp1": 4.95,
     "xpH": 27.36,
     "forma": 4.8,
-    "vlastnictvo": 37.3,
+    "vlastnictvo": 37.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -13763,12 +13828,12 @@
     "meno": "Isak",
     "tim": "LIV",
     "poz": "FWD",
-    "cena": 9.2,
+    "cena": 9.1,
     "predaj": null,
     "xp1": 4.93,
     "xpH": 27.69,
     "forma": 2.0,
-    "vlastnictvo": 20.9,
+    "vlastnictvo": 20.8,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -14220,8 +14285,8 @@
     "poz": "FWD",
     "cena": 15.9,
     "predaj": 15.7,
-    "xp1": 7.97,
-    "xpH": 35.83,
+    "xp1": 7.98,
+    "xpH": 35.84,
     "forma": 9.0,
     "vlastnictvo": 78.9,
     "stav": "a",
@@ -14264,7 +14329,7 @@
      }
     ],
     "xp": [
-     7.97,
+     7.98,
      7.42,
      6.3,
      7.96,
@@ -14350,8 +14415,8 @@
     "poz": "MID",
     "cena": 11.7,
     "predaj": null,
-    "xp1": 6.2,
-    "xpH": 26.05,
+    "xp1": 6.21,
+    "xpH": 26.06,
     "forma": 6.5,
     "vlastnictvo": 21.0,
     "stav": "a",
@@ -14394,7 +14459,7 @@
      }
     ],
     "xp": [
-     6.2,
+     6.21,
      4.34,
      5.37,
      5.13,
@@ -14415,8 +14480,8 @@
     "poz": "MID",
     "cena": 7.5,
     "predaj": null,
-    "xp1": 4.87,
-    "xpH": 19.93,
+    "xp1": 4.88,
+    "xpH": 19.94,
     "forma": 2.5,
     "vlastnictvo": 10.9,
     "stav": "a",
@@ -14459,7 +14524,7 @@
      }
     ],
     "xp": [
-     4.87,
+     4.88,
      3.21,
      4.13,
      3.91,
@@ -14678,7 +14743,7 @@
     "xp1": 5.64,
     "xpH": 28.06,
     "forma": 8.2,
-    "vlastnictvo": 25.8,
+    "vlastnictvo": 25.9,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -15065,8 +15130,8 @@
     "poz": "MID",
     "cena": 6.2,
     "predaj": null,
-    "xp1": 4.21,
-    "xpH": 20.07,
+    "xp1": 4.22,
+    "xpH": 20.08,
     "forma": 3.8,
     "vlastnictvo": 3.6,
     "stav": "a",
@@ -15109,7 +15174,7 @@
      }
     ],
     "xp": [
-     4.21,
+     4.22,
      4.13,
      3.79,
      4.25,
@@ -15260,9 +15325,9 @@
     "poz": "GK",
     "cena": 4.5,
     "predaj": null,
-    "xp1": 3.33,
-    "xpH": 17.75,
-    "forma": 3.8,
+    "xp1": 3.41,
+    "xpH": 18.14,
+    "forma": 4.0,
     "vlastnictvo": 16.3,
     "stav": "a",
     "sprava": "",
@@ -15304,14 +15369,14 @@
      }
     ],
     "xp": [
-     3.33,
-     3.13,
-     3.93,
-     3.77,
-     3.59
+     3.41,
+     3.21,
+     4.01,
+     3.84,
+     3.67
     ],
     "meno_cele": "Antonín Kinský",
-    "body": 70,
+    "body": 71,
     "goly": 0,
     "asist": 0,
     "cs": 7,
@@ -15390,8 +15455,8 @@
     "poz": "DEF",
     "cena": 5.6,
     "predaj": 5.3,
-    "xp1": 4.72,
-    "xpH": 26.02,
+    "xp1": 4.73,
+    "xpH": 26.03,
     "forma": 5.5,
     "vlastnictvo": 15.1,
     "stav": "a",
@@ -15434,7 +15499,7 @@
      }
     ],
     "xp": [
-     4.72,
+     4.73,
      5.94,
      5.52,
      4.74,
@@ -15518,11 +15583,11 @@
     "meno": "Maddison",
     "tim": "TOT",
     "poz": "MID",
-    "cena": 6.2,
+    "cena": 6.3,
     "predaj": null,
-    "xp1": 3.56,
-    "xpH": 17.69,
-    "forma": 6.7,
+    "xp1": 3.49,
+    "xpH": 17.38,
+    "forma": 6.5,
     "vlastnictvo": 1.6,
     "stav": "a",
     "sprava": "",
@@ -15564,14 +15629,14 @@
      }
     ],
     "xp": [
-     3.56,
-     3.4,
-     3.53,
-     3.31,
-     3.89
+     3.49,
+     3.34,
+     3.47,
+     3.25,
+     3.83
     ],
     "meno_cele": "James Maddison",
-    "body": 56,
+    "body": 55,
     "goly": 5,
     "asist": 0,
     "cs": 4,
@@ -15585,8 +15650,8 @@
     "poz": "FWD",
     "cena": 5.8,
     "predaj": null,
-    "xp1": 2.36,
-    "xpH": 11.61,
+    "xp1": 2.37,
+    "xpH": 11.69,
     "forma": 1.7,
     "vlastnictvo": 1.0,
     "stav": "a",
@@ -15629,11 +15694,11 @@
      }
     ],
     "xp": [
-     2.36,
-     2.24,
-     2.28,
-     2.11,
-     2.62
+     2.37,
+     2.25,
+     2.3,
+     2.12,
+     2.65
     ],
     "meno_cele": "Dominic Solanke-Mitchell",
     "body": 39,
@@ -15778,7 +15843,7 @@
     "meno": "Hume",
     "tim": "SUN",
     "poz": "DEF",
-    "cena": 4.1,
+    "cena": 4.2,
     "predaj": null,
     "xp1": 3.42,
     "xpH": 18.67,
@@ -15845,8 +15910,8 @@
     "poz": "DEF",
     "cena": 3.9,
     "predaj": null,
-    "xp1": 3.06,
-    "xpH": 16.45,
+    "xp1": 3.05,
+    "xpH": 16.44,
     "forma": 5.5,
     "vlastnictvo": 3.1,
     "stav": "a",
@@ -15889,7 +15954,7 @@
      }
     ],
     "xp": [
-     3.06,
+     3.05,
      3.57,
      3.22,
      2.95,
@@ -15966,71 +16031,6 @@
     "asist": 2,
     "cs": 2,
     "minuty": 648,
-    "ai": null
-   },
-   {
-    "id": 555,
-    "meno": "Matthews",
-    "tim": "CRY",
-    "poz": "GK",
-    "cena": 3.9,
-    "predaj": null,
-    "xp1": 0.12,
-    "xpH": 0.6,
-    "forma": 0.0,
-    "vlastnictvo": 1.4,
-    "stav": "a",
-    "sprava": "",
-    "zapasy": [
-     "BOU(D)",
-     "BRE(V)",
-     "CHE(D)"
-    ],
-    "fx": [
-     {
-      "kolo": 18,
-      "super": "BOU",
-      "doma": true,
-      "fdr": 3
-     },
-     {
-      "kolo": 19,
-      "super": "BRE",
-      "doma": false,
-      "fdr": 4
-     },
-     {
-      "kolo": 20,
-      "super": "CHE",
-      "doma": true,
-      "fdr": 3
-     },
-     {
-      "kolo": 21,
-      "super": "LIV",
-      "doma": false,
-      "fdr": 4
-     },
-     {
-      "kolo": 22,
-      "super": "TOT",
-      "doma": true,
-      "fdr": 3
-     }
-    ],
-    "xp": [
-     0.12,
-     0.12,
-     0.12,
-     0.12,
-     0.12
-    ],
-    "meno_cele": "Remi Matthews",
-    "body": 0,
-    "goly": 0,
-    "asist": 0,
-    "cs": 0,
-    "minuty": 0,
     "ai": null
    },
    {
@@ -16430,8 +16430,8 @@
     "poz": "GK",
     "cena": 4.7,
     "predaj": null,
-    "xp1": 4.34,
-    "xpH": 23.44,
+    "xp1": 4.35,
+    "xpH": 23.45,
     "forma": 4.8,
     "vlastnictvo": 15.0,
     "stav": "a",
@@ -16474,7 +16474,7 @@
      }
     ],
     "xp": [
-     4.34,
+     4.35,
      4.53,
      4.94,
      4.62,
@@ -16560,8 +16560,8 @@
     "poz": "DEF",
     "cena": 4.1,
     "predaj": null,
-    "xp1": 2.78,
-    "xpH": 19.09,
+    "xp1": 2.79,
+    "xpH": 19.1,
     "forma": 4.3,
     "vlastnictvo": 4.4,
     "stav": "d",
@@ -16604,7 +16604,7 @@
      }
     ],
     "xp": [
-     2.78,
+     2.79,
      3.86,
      4.22,
      3.95,
@@ -17475,10 +17475,10 @@
    "cas": "2026-12-29T19:30:00Z",
    "gol_d": 0.95,
    "gol_h": 1.41,
-   "vyhra_d": 0.252,
-   "remiza": 0.27,
-   "vyhra_h": 0.478,
-   "cs_d": 0.243,
+   "vyhra_d": 0.253,
+   "remiza": 0.271,
+   "vyhra_h": 0.476,
+   "cs_d": 0.245,
    "cs_h": 0.388,
    "kurzy": true
   },
@@ -17488,13 +17488,13 @@
    "domaci_cele": "Spurs",
    "hostia_cele": "Brighton",
    "cas": "2026-12-29T19:30:00Z",
-   "gol_d": 1.19,
+   "gol_d": 1.18,
    "gol_h": 1.43,
-   "vyhra_d": 0.313,
+   "vyhra_d": 0.311,
    "remiza": 0.261,
-   "vyhra_h": 0.427,
+   "vyhra_h": 0.428,
    "cs_d": 0.239,
-   "cs_h": 0.305,
+   "cs_h": 0.307,
    "kurzy": true
   },
   {
@@ -17505,10 +17505,10 @@
    "cas": "2026-12-29T20:15:00Z",
    "gol_d": 1.15,
    "gol_h": 1.89,
-   "vyhra_d": 0.229,
+   "vyhra_d": 0.228,
    "remiza": 0.224,
-   "vyhra_h": 0.546,
-   "cs_d": 0.152,
+   "vyhra_h": 0.548,
+   "cs_d": 0.151,
    "cs_h": 0.318,
    "kurzy": true
   },
@@ -17533,13 +17533,13 @@
    "domaci_cele": "Crystal Palace",
    "hostia_cele": "Bournemouth",
    "cas": "2026-12-30T19:30:00Z",
-   "gol_d": 1.3,
+   "gol_d": 1.31,
    "gol_h": 1.78,
-   "vyhra_d": 0.281,
-   "remiza": 0.233,
+   "vyhra_d": 0.282,
+   "remiza": 0.232,
    "vyhra_h": 0.486,
-   "cs_d": 0.169,
-   "cs_h": 0.272,
+   "cs_d": 0.168,
+   "cs_h": 0.27,
    "kurzy": true
   },
   {
@@ -17548,13 +17548,13 @@
    "domaci_cele": "Fulham",
    "hostia_cele": "Arsenal",
    "cas": "2026-12-30T19:30:00Z",
-   "gol_d": 0.88,
-   "gol_h": 1.87,
-   "vyhra_d": 0.172,
-   "remiza": 0.221,
+   "gol_d": 0.87,
+   "gol_h": 1.86,
+   "vyhra_d": 0.171,
+   "remiza": 0.222,
    "vyhra_h": 0.607,
-   "cs_d": 0.154,
-   "cs_h": 0.415,
+   "cs_d": 0.155,
+   "cs_h": 0.418,
    "kurzy": true
   },
   {
@@ -17563,13 +17563,13 @@
    "domaci_cele": "Man Utd",
    "hostia_cele": "Sunderland",
    "cas": "2026-12-30T19:30:00Z",
-   "gol_d": 1.8,
+   "gol_d": 1.81,
    "gol_h": 1.11,
-   "vyhra_d": 0.537,
-   "remiza": 0.231,
-   "vyhra_h": 0.232,
+   "vyhra_d": 0.538,
+   "remiza": 0.23,
+   "vyhra_h": 0.231,
    "cs_d": 0.33,
-   "cs_h": 0.165,
+   "cs_h": 0.163,
    "kurzy": true
   },
   {
@@ -17610,19 +17610,19 @@
    "cas": "2026-12-30T20:15:00Z",
    "gol_d": 1.27,
    "gol_h": 2.06,
-   "vyhra_d": 0.233,
+   "vyhra_d": 0.232,
    "remiza": 0.212,
-   "vyhra_h": 0.555,
+   "vyhra_h": 0.557,
    "cs_d": 0.127,
-   "cs_h": 0.28,
+   "cs_h": 0.281,
    "kurzy": true
   }
  ],
  "ai": null,
  "kurzy": {
   "zapasov": 14,
-  "stiahnute": "2026-12-26T23:43:07.379347+00:00",
-  "zostava": "462"
+  "stiahnute": "2026-12-27T05:52:40.983614+00:00",
+  "zostava": "460"
  },
  "top": {
   "GK": [
@@ -17763,8 +17763,8 @@
     "poz": "GK",
     "cena": 4.7,
     "predaj": null,
-    "xp1": 4.34,
-    "xpH": 23.44,
+    "xp1": 4.35,
+    "xpH": 23.45,
     "forma": 4.8,
     "vlastnictvo": 15.0,
     "stav": "a",
@@ -17807,7 +17807,7 @@
      }
     ],
     "xp": [
-     4.34,
+     4.35,
      4.53,
      4.94,
      4.62,
@@ -18017,14 +18017,79 @@
     "ai": null
    },
    {
+    "id": 496,
+    "meno": "Kinsky",
+    "tim": "TOT",
+    "poz": "GK",
+    "cena": 4.5,
+    "predaj": null,
+    "xp1": 3.41,
+    "xpH": 18.14,
+    "forma": 4.0,
+    "vlastnictvo": 16.3,
+    "stav": "a",
+    "sprava": "",
+    "zapasy": [
+     "BHA(D)",
+     "MCI(V)",
+     "FUL(V)"
+    ],
+    "fx": [
+     {
+      "kolo": 18,
+      "super": "BHA",
+      "doma": true,
+      "fdr": 4
+     },
+     {
+      "kolo": 19,
+      "super": "MCI",
+      "doma": false,
+      "fdr": 5
+     },
+     {
+      "kolo": 20,
+      "super": "FUL",
+      "doma": false,
+      "fdr": 2
+     },
+     {
+      "kolo": 21,
+      "super": "LEE",
+      "doma": true,
+      "fdr": 3
+     },
+     {
+      "kolo": 22,
+      "super": "CRY",
+      "doma": false,
+      "fdr": 2
+     }
+    ],
+    "xp": [
+     3.41,
+     3.21,
+     4.01,
+     3.84,
+     3.67
+    ],
+    "meno_cele": "Antonín Kinský",
+    "body": 71,
+    "goly": 0,
+    "asist": 0,
+    "cs": 7,
+    "minuty": 1530,
+    "ai": null
+   },
+   {
     "id": 1,
     "meno": "Raya",
     "tim": "ARS",
     "poz": "GK",
     "cena": 6.2,
     "predaj": null,
-    "xp1": 3.71,
-    "xpH": 17.78,
+    "xp1": 3.72,
+    "xpH": 17.79,
     "forma": 1.8,
     "vlastnictvo": 42.8,
     "stav": "a",
@@ -18067,7 +18132,7 @@
      }
     ],
     "xp": [
-     3.71,
+     3.72,
      3.89,
      3.32,
      3.36,
@@ -18079,71 +18144,6 @@
     "asist": 0,
     "cs": 7,
     "minuty": 1419,
-    "ai": null
-   },
-   {
-    "id": 496,
-    "meno": "Kinsky",
-    "tim": "TOT",
-    "poz": "GK",
-    "cena": 4.5,
-    "predaj": null,
-    "xp1": 3.33,
-    "xpH": 17.75,
-    "forma": 3.8,
-    "vlastnictvo": 16.3,
-    "stav": "a",
-    "sprava": "",
-    "zapasy": [
-     "BHA(D)",
-     "MCI(V)",
-     "FUL(V)"
-    ],
-    "fx": [
-     {
-      "kolo": 18,
-      "super": "BHA",
-      "doma": true,
-      "fdr": 4
-     },
-     {
-      "kolo": 19,
-      "super": "MCI",
-      "doma": false,
-      "fdr": 5
-     },
-     {
-      "kolo": 20,
-      "super": "FUL",
-      "doma": false,
-      "fdr": 2
-     },
-     {
-      "kolo": 21,
-      "super": "LEE",
-      "doma": true,
-      "fdr": 3
-     },
-     {
-      "kolo": 22,
-      "super": "CRY",
-      "doma": false,
-      "fdr": 2
-     }
-    ],
-    "xp": [
-     3.33,
-     3.13,
-     3.93,
-     3.77,
-     3.59
-    ],
-    "meno_cele": "Antonín Kinský",
-    "body": 70,
-    "goly": 0,
-    "asist": 0,
-    "cs": 7,
-    "minuty": 1530,
     "ai": null
    },
    {
@@ -18285,8 +18285,8 @@
     "poz": "DEF",
     "cena": 5.8,
     "predaj": 5.8,
-    "xp1": 5.61,
-    "xpH": 32.51,
+    "xp1": 5.62,
+    "xpH": 32.52,
     "forma": 6.5,
     "vlastnictvo": 55.9,
     "stav": "a",
@@ -18329,7 +18329,7 @@
      }
     ],
     "xp": [
-     5.61,
+     5.62,
      8.03,
      6.88,
      5.59,
@@ -18350,8 +18350,8 @@
     "poz": "DEF",
     "cena": 5.6,
     "predaj": 5.3,
-    "xp1": 4.72,
-    "xpH": 26.02,
+    "xp1": 4.73,
+    "xpH": 26.03,
     "forma": 5.5,
     "vlastnictvo": 15.1,
     "stav": "a",
@@ -18394,7 +18394,7 @@
      }
     ],
     "xp": [
-     4.72,
+     4.73,
      5.94,
      5.52,
      4.74,
@@ -18545,8 +18545,8 @@
     "poz": "DEF",
     "cena": 4.9,
     "predaj": 4.8,
-    "xp1": 4.6,
-    "xpH": 23.25,
+    "xp1": 4.59,
+    "xpH": 23.24,
     "forma": 3.8,
     "vlastnictvo": 12.5,
     "stav": "a",
@@ -18589,7 +18589,7 @@
      }
     ],
     "xp": [
-     4.6,
+     4.59,
      5.04,
      4.37,
      4.46,
@@ -18610,8 +18610,8 @@
     "poz": "DEF",
     "cena": 6.0,
     "predaj": null,
-    "xp1": 4.87,
-    "xpH": 23.23,
+    "xp1": 4.86,
+    "xpH": 23.22,
     "forma": 5.0,
     "vlastnictvo": 13.4,
     "stav": "a",
@@ -18654,7 +18654,7 @@
      }
     ],
     "xp": [
-     4.87,
+     4.86,
      4.52,
      3.86,
      5.26,
@@ -18673,10 +18673,10 @@
     "meno": "Gabriel",
     "tim": "ARS",
     "poz": "DEF",
-    "cena": 8.3,
+    "cena": 8.4,
     "predaj": null,
-    "xp1": 4.74,
-    "xpH": 22.65,
+    "xp1": 4.75,
+    "xpH": 22.66,
     "forma": 3.0,
     "vlastnictvo": 31.2,
     "stav": "a",
@@ -18719,7 +18719,7 @@
      }
     ],
     "xp": [
-     4.74,
+     4.75,
      5.2,
      4.17,
      4.09,
@@ -18864,68 +18864,68 @@
     "ai": null
    },
    {
-    "id": 533,
-    "meno": "Mukiele",
-    "tim": "SUN",
+    "id": 87,
+    "meno": "Ajer",
+    "tim": "BRE",
     "poz": "DEF",
-    "cena": 5.3,
+    "cena": 4.7,
     "predaj": null,
-    "xp1": 3.88,
+    "xp1": 4.33,
     "xpH": 21.0,
-    "forma": 4.8,
-    "vlastnictvo": 1.6,
+    "forma": 4.5,
+    "vlastnictvo": 7.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
-     "MUN(V)",
-     "HUL(D)",
-     "LIV(D)"
+     "COV(V)",
+     "CRY(D)",
+     "ARS(V)"
     ],
     "fx": [
      {
       "kolo": 18,
-      "super": "MUN",
+      "super": "COV",
       "doma": false,
-      "fdr": 3
+      "fdr": 2
      },
      {
       "kolo": 19,
-      "super": "HUL",
+      "super": "CRY",
       "doma": true,
-      "fdr": 3
+      "fdr": 2
      },
      {
       "kolo": 20,
-      "super": "LIV",
-      "doma": true,
-      "fdr": 4
+      "super": "ARS",
+      "doma": false,
+      "fdr": 5
      },
      {
       "kolo": 21,
-      "super": "CHE",
-      "doma": false,
+      "super": "BHA",
+      "doma": true,
       "fdr": 4
      },
      {
       "kolo": 22,
-      "super": "COV",
-      "doma": true,
-      "fdr": 2
+      "super": "EVE",
+      "doma": false,
+      "fdr": 3
      }
     ],
     "xp": [
-     3.88,
-     4.59,
-     4.11,
-     3.73,
-     4.69
+     4.33,
+     4.81,
+     3.71,
+     3.8,
+     4.35
     ],
-    "meno_cele": "Nordi Mukiele",
-    "body": 66,
-    "goly": 1,
-    "asist": 1,
-    "cs": 5,
-    "minuty": 1310,
+    "meno_cele": "Kristoffer Ajer",
+    "body": 75,
+    "goly": 2,
+    "asist": 0,
+    "cs": 6,
+    "minuty": 1440,
     "ai": null
    }
   ],
@@ -19005,7 +19005,7 @@
     "xp1": 5.64,
     "xpH": 28.06,
     "forma": 8.2,
-    "vlastnictvo": 25.8,
+    "vlastnictvo": 25.9,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19065,7 +19065,7 @@
     "meno": "Manzambi",
     "tim": "AVL",
     "poz": "MID",
-    "cena": 6.2,
+    "cena": 6.3,
     "predaj": null,
     "xp1": 5.17,
     "xpH": 27.55,
@@ -19135,7 +19135,7 @@
     "xp1": 4.95,
     "xpH": 27.36,
     "forma": 4.8,
-    "vlastnictvo": 37.3,
+    "vlastnictvo": 37.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19262,8 +19262,8 @@
     "poz": "MID",
     "cena": 11.7,
     "predaj": null,
-    "xp1": 6.2,
-    "xpH": 26.05,
+    "xp1": 6.21,
+    "xpH": 26.06,
     "forma": 6.5,
     "vlastnictvo": 21.0,
     "stav": "a",
@@ -19306,7 +19306,7 @@
      }
     ],
     "xp": [
-     6.2,
+     6.21,
      4.34,
      5.37,
      5.13,
@@ -19390,10 +19390,10 @@
     "meno": "Tavernier",
     "tim": "BOU",
     "poz": "MID",
-    "cena": 6.8,
+    "cena": 6.7,
     "predaj": null,
-    "xp1": 5.57,
-    "xpH": 25.51,
+    "xp1": 5.58,
+    "xpH": 25.54,
     "forma": 3.3,
     "vlastnictvo": 31.0,
     "stav": "a",
@@ -19436,10 +19436,10 @@
      }
     ],
     "xp": [
-     5.57,
+     5.58,
      5.14,
-     3.99,
-     6.07,
+     4.0,
+     6.08,
      4.74
     ],
     "meno_cele": "Marcus Tavernier",
@@ -19457,8 +19457,8 @@
     "poz": "MID",
     "cena": 6.4,
     "predaj": null,
-    "xp1": 5.16,
-    "xpH": 24.75,
+    "xp1": 5.2,
+    "xpH": 24.93,
     "forma": 6.7,
     "vlastnictvo": 6.3,
     "stav": "a",
@@ -19501,11 +19501,11 @@
      }
     ],
     "xp": [
-     5.16,
-     5.91,
-     4.39,
-     4.42,
-     4.87
+     5.2,
+     5.97,
+     4.41,
+     4.44,
+     4.91
     ],
     "meno_cele": "Dango Ouattara",
     "body": 69,
@@ -19589,8 +19589,8 @@
     "poz": "FWD",
     "cena": 15.9,
     "predaj": 15.7,
-    "xp1": 7.97,
-    "xpH": 35.83,
+    "xp1": 7.98,
+    "xpH": 35.84,
     "forma": 9.0,
     "vlastnictvo": 78.9,
     "stav": "a",
@@ -19633,7 +19633,7 @@
      }
     ],
     "xp": [
-     7.97,
+     7.98,
      7.42,
      6.3,
      7.96,
@@ -19657,7 +19657,7 @@
     "xp1": 5.51,
     "xpH": 29.72,
     "forma": 6.0,
-    "vlastnictvo": 29.5,
+    "vlastnictvo": 29.6,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19717,12 +19717,12 @@
     "meno": "Isak",
     "tim": "LIV",
     "poz": "FWD",
-    "cena": 9.2,
+    "cena": 9.1,
     "predaj": null,
     "xp1": 4.93,
     "xpH": 27.69,
     "forma": 2.0,
-    "vlastnictvo": 20.9,
+    "vlastnictvo": 20.8,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19784,8 +19784,8 @@
     "poz": "FWD",
     "cena": 6.5,
     "predaj": 6.3,
-    "xp1": 5.34,
-    "xpH": 26.86,
+    "xp1": 5.33,
+    "xpH": 26.85,
     "forma": 6.2,
     "vlastnictvo": 30.7,
     "stav": "a",
@@ -19828,7 +19828,7 @@
      }
     ],
     "xp": [
-     5.34,
+     5.33,
      5.49,
      5.34,
      4.74,
@@ -19917,7 +19917,7 @@
     "xp1": 4.21,
     "xpH": 21.09,
     "forma": 3.5,
-    "vlastnictvo": 11.4,
+    "vlastnictvo": 11.3,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19977,12 +19977,12 @@
     "meno": "Evanilson",
     "tim": "BOU",
     "poz": "FWD",
-    "cena": 6.7,
+    "cena": 6.6,
     "predaj": null,
     "xp1": 4.59,
     "xpH": 21.08,
     "forma": 2.7,
-    "vlastnictvo": 25.3,
+    "vlastnictvo": 25.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -20109,8 +20109,8 @@
     "poz": "FWD",
     "cena": 7.5,
     "predaj": 7.5,
-    "xp1": 4.28,
-    "xpH": 20.81,
+    "xp1": 4.27,
+    "xpH": 20.8,
     "forma": 4.2,
     "vlastnictvo": 7.5,
     "stav": "a",
@@ -20153,7 +20153,7 @@
      }
     ],
     "xp": [
-     4.28,
+     4.27,
      4.86,
      3.9,
      3.65,
