@@ -1,5 +1,5 @@
 {
- "vygenerovane": "2026-12-27 13:27 UTC",
+ "vygenerovane": "2026-12-27 18:54 UTC",
  "kolo": 18,
  "uzavierka": "2026-12-29T18:00:00Z",
  "horizont": [
@@ -11,8 +11,8 @@
  ],
  "tim": {
   "nazov": "Rovinka FC",
-  "body": 932,
-  "poradie": 4157404,
+  "body": 934,
+  "poradie": 4423376,
   "banka": 0.6,
   "zostava_z_kola": 17
  },
@@ -91,7 +91,7 @@
   "xp1": 5.58,
   "xpH": 31.37,
   "forma": 6.5,
-  "vlastnictvo": 55.9,
+  "vlastnictvo": 56.0,
   "stav": "a",
   "sprava": "",
   "zapasy": [
@@ -222,7 +222,7 @@
    "xp1": 5.58,
    "xpH": 31.37,
    "forma": 6.5,
-   "vlastnictvo": 55.9,
+   "vlastnictvo": 56.0,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -352,7 +352,7 @@
    "xp1": 4.69,
    "xpH": 25.45,
    "forma": 5.5,
-   "vlastnictvo": 15.1,
+   "vlastnictvo": 15.2,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -482,7 +482,7 @@
    "xp1": 4.94,
    "xpH": 27.75,
    "forma": 4.8,
-   "vlastnictvo": 37.1,
+   "vlastnictvo": 36.8,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -544,10 +544,10 @@
    "poz": "MID",
    "cena": 8.0,
    "predaj": 7.9,
-   "xp1": 4.38,
-   "xpH": 22.11,
-   "forma": 4.7,
-   "vlastnictvo": 14.1,
+   "xp1": 4.65,
+   "xpH": 23.48,
+   "forma": 5.0,
+   "vlastnictvo": 13.9,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -588,18 +588,18 @@
     }
    ],
    "xp": [
-    4.38,
-    4.9,
-    4.19,
-    4.12,
-    4.52
+    4.65,
+    5.22,
+    4.44,
+    4.37,
+    4.8
    ],
    "meno_cele": "Morgan Gibbs-White",
-   "body": 69,
+   "body": 71,
    "goly": 3,
    "asist": 4,
    "cs": 2,
-   "minuty": 1350,
+   "minuty": 1440,
    "ai": null
   },
   {
@@ -742,7 +742,7 @@
    "xp1": 5.35,
    "xpH": 26.89,
    "forma": 6.2,
-   "vlastnictvo": 30.8,
+   "vlastnictvo": 30.4,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -863,7 +863,7 @@
    "ai": null
   }
  ],
- "zostava_xp": 63.28,
+ "zostava_xp": 63.55,
  "lavicka": [
   {
    "id": 226,
@@ -940,7 +940,7 @@
    "xp1": 3.95,
    "xpH": 20.18,
    "forma": 3.8,
-   "vlastnictvo": 6.4,
+   "vlastnictvo": 6.3,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -1151,7 +1151,7 @@
     ],
     "c": 411,
     "v": 115,
-    "body": 63.3
+    "body": 63.6
    },
    "liga": {
     "xi": [
@@ -1175,7 +1175,7 @@
     ],
     "c": 411,
     "v": 426,
-    "body": 69.8,
+    "body": 70.2,
     "cena": 98.7
    },
    "plan": {
@@ -1200,7 +1200,7 @@
     ],
     "c": 411,
     "v": 115,
-    "body": 63.3,
+    "body": 63.6,
     "nove": [],
     "free_hit": false
    }
@@ -1229,7 +1229,7 @@
     ],
     "c": 411,
     "v": 115,
-    "body": 68.4
+    "body": 68.7
    },
    "liga": {
     "xi": [
@@ -1308,7 +1308,7 @@
     ],
     "c": 115,
     "v": 411,
-    "body": 61.5
+    "body": 61.8
    },
    "liga": {
     "xi": [
@@ -1319,7 +1319,7 @@
      453,
      426,
      53,
-     366,
+     156,
      411,
      166,
      346
@@ -1332,8 +1332,8 @@
     ],
     "c": 115,
     "v": 411,
-    "body": 67.8,
-    "cena": 98.0
+    "body": 68.3,
+    "cena": 96.8
    },
    "plan": {
     "xi": [
@@ -1357,7 +1357,7 @@
     ],
     "c": 115,
     "v": 411,
-    "body": 64.8,
+    "body": 65.1,
     "nove": [
      166,
      53
@@ -1389,7 +1389,7 @@
     ],
     "c": 411,
     "v": 366,
-    "body": 63.8
+    "body": 64.1
    },
    "liga": {
     "xi": [
@@ -1407,8 +1407,8 @@
     ],
     "lavicka": [
      111,
-     259,
      175,
+     259,
      51
     ],
     "c": 411,
@@ -1471,7 +1471,7 @@
     ],
     "c": 115,
     "v": 411,
-    "body": 62.4
+    "body": 62.6
    },
    "liga": {
     "xi": [
@@ -1481,8 +1481,8 @@
      330,
      124,
      366,
+     426,
      53,
-     15,
      411,
      346,
      166
@@ -1495,8 +1495,8 @@
     ],
     "c": 115,
     "v": 411,
-    "body": 66.9,
-    "cena": 92.5
+    "body": 67.2,
+    "cena": 97.4
    },
    "plan": {
     "xi": [
@@ -1507,20 +1507,20 @@
      330,
      366,
      53,
-     68,
+     480,
      411,
      346,
      166
     ],
     "lavicka": [
      226,
-     480,
+     68,
      183,
      61
     ],
     "c": 115,
     "v": 411,
-    "body": 65.6,
+    "body": 65.7,
     "nove": [
      68,
      166,
@@ -1606,7 +1606,7 @@
    "xp1": 5.32,
    "xpH": 25.93,
    "forma": 3.7,
-   "vlastnictvo": 20.6,
+   "vlastnictvo": 20.7,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -1801,7 +1801,7 @@
    "xp1": 5.16,
    "xpH": 27.41,
    "forma": 7.0,
-   "vlastnictvo": 9.9,
+   "vlastnictvo": 10.2,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -1996,7 +1996,7 @@
    "xp1": 5.58,
    "xpH": 25.69,
    "forma": 3.3,
-   "vlastnictvo": 30.8,
+   "vlastnictvo": 30.5,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -2191,7 +2191,7 @@
    "xp1": 5.58,
    "xpH": 31.37,
    "forma": 6.5,
-   "vlastnictvo": 55.9,
+   "vlastnictvo": 56.0,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -2256,7 +2256,7 @@
    "xp1": 5.1,
    "xpH": 28.07,
    "forma": 4.8,
-   "vlastnictvo": 50.1,
+   "vlastnictvo": 50.0,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -2312,6 +2312,71 @@
    "ai": null
   },
   {
+   "id": 156,
+   "meno": "Neto",
+   "tim": "CHE",
+   "poz": "MID",
+   "cena": 6.6,
+   "predaj": null,
+   "xp1": 4.87,
+   "xpH": 23.37,
+   "forma": 5.5,
+   "vlastnictvo": 5.8,
+   "stav": "a",
+   "sprava": "",
+   "zapasy": [
+    "IPS(V)",
+    "NEW(D)",
+    "CRY(V)"
+   ],
+   "fx": [
+    {
+     "kolo": 18,
+     "super": "IPS",
+     "doma": false,
+     "fdr": 2
+    },
+    {
+     "kolo": 19,
+     "super": "NEW",
+     "doma": true,
+     "fdr": 3
+    },
+    {
+     "kolo": 20,
+     "super": "CRY",
+     "doma": false,
+     "fdr": 2
+    },
+    {
+     "kolo": 21,
+     "super": "SUN",
+     "doma": true,
+     "fdr": 2
+    },
+    {
+     "kolo": 22,
+     "super": "LEE",
+     "doma": false,
+     "fdr": 4
+    }
+   ],
+   "xp": [
+    4.87,
+    4.66,
+    5.07,
+    4.87,
+    3.9
+   ],
+   "meno_cele": "Pedro Lomba Neto",
+   "body": 75,
+   "goly": 3,
+   "asist": 6,
+   "cs": 3,
+   "minuty": 1296,
+   "ai": null
+  },
+  {
    "id": 166,
    "meno": "N.Jackson",
    "tim": "AVL",
@@ -2321,7 +2386,7 @@
    "xp1": 5.5,
    "xpH": 29.55,
    "forma": 6.0,
-   "vlastnictvo": 29.7,
+   "vlastnictvo": 29.6,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -2383,10 +2448,10 @@
    "poz": "DEF",
    "cena": 3.8,
    "predaj": null,
-   "xp1": 1.99,
-   "xpH": 10.45,
-   "forma": 1.7,
-   "vlastnictvo": 5.9,
+   "xp1": 2.22,
+   "xpH": 11.63,
+   "forma": 2.2,
+   "vlastnictvo": 6.0,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -2427,18 +2492,18 @@
     }
    ],
    "xp": [
-    1.99,
-    1.65,
-    2.13,
-    2.34,
-    2.34
+    2.22,
+    1.86,
+    2.37,
+    2.59,
+    2.59
    ],
    "meno_cele": "Milan van Ewijk",
-   "body": 31,
+   "body": 34,
    "goly": 0,
    "asist": 1,
    "cs": 1,
-   "minuty": 1322,
+   "minuty": 1412,
    "ai": null
   },
   {
@@ -2581,7 +2646,7 @@
    "xp1": 3.95,
    "xpH": 20.18,
    "forma": 3.8,
-   "vlastnictvo": 6.4,
+   "vlastnictvo": 6.3,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -2646,7 +2711,7 @@
    "xp1": 2.55,
    "xpH": 12.95,
    "forma": 2.3,
-   "vlastnictvo": 8.0,
+   "vlastnictvo": 8.1,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -2776,7 +2841,7 @@
    "xp1": 5.35,
    "xpH": 26.89,
    "forma": 6.2,
-   "vlastnictvo": 30.8,
+   "vlastnictvo": 30.4,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -2841,7 +2906,7 @@
    "xp1": 4.94,
    "xpH": 27.75,
    "forma": 4.8,
-   "vlastnictvo": 37.1,
+   "vlastnictvo": 36.8,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -2906,7 +2971,7 @@
    "xp1": 4.49,
    "xpH": 25.01,
    "forma": 4.8,
-   "vlastnictvo": 16.1,
+   "vlastnictvo": 16.2,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -3036,7 +3101,7 @@
    "xp1": 4.92,
    "xpH": 28.25,
    "forma": 2.0,
-   "vlastnictvo": 20.7,
+   "vlastnictvo": 19.9,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -3228,10 +3293,10 @@
    "poz": "MID",
    "cena": 11.7,
    "predaj": null,
-   "xp1": 6.18,
-   "xpH": 26.33,
-   "forma": 6.5,
-   "vlastnictvo": 21.0,
+   "xp1": 6.64,
+   "xpH": 28.35,
+   "forma": 7.5,
+   "vlastnictvo": 21.1,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -3272,18 +3337,18 @@
     }
    ],
    "xp": [
-    6.18,
-    4.64,
-    5.37,
-    5.13,
-    5.01
+    6.64,
+    5.01,
+    5.78,
+    5.52,
+    5.4
    ],
    "meno_cele": "Bruno Borges Fernandes",
-   "body": 86,
+   "body": 92,
    "goly": 7,
-   "asist": 4,
-   "cs": 0,
-   "minuty": 1350,
+   "asist": 5,
+   "cs": 1,
+   "minuty": 1440,
    "ai": null
   },
   {
@@ -3296,7 +3361,7 @@
    "xp1": 4.55,
    "xpH": 21.5,
    "forma": 5.3,
-   "vlastnictvo": 18.0,
+   "vlastnictvo": 18.1,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -3361,7 +3426,7 @@
    "xp1": 5.64,
    "xpH": 27.68,
    "forma": 8.2,
-   "vlastnictvo": 26.0,
+   "vlastnictvo": 26.4,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -3423,10 +3488,10 @@
    "poz": "MID",
    "cena": 8.0,
    "predaj": 7.9,
-   "xp1": 4.38,
-   "xpH": 22.11,
-   "forma": 4.7,
-   "vlastnictvo": 14.1,
+   "xp1": 4.65,
+   "xpH": 23.48,
+   "forma": 5.0,
+   "vlastnictvo": 13.9,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -3467,18 +3532,18 @@
     }
    ],
    "xp": [
-    4.38,
-    4.9,
-    4.19,
-    4.12,
-    4.52
+    4.65,
+    5.22,
+    4.44,
+    4.37,
+    4.8
    ],
    "meno_cele": "Morgan Gibbs-White",
-   "body": 69,
+   "body": 71,
    "goly": 3,
    "asist": 4,
    "cs": 2,
-   "minuty": 1350,
+   "minuty": 1440,
    "ai": null
   },
   {
@@ -3491,7 +3556,7 @@
    "xp1": 4.69,
    "xpH": 25.45,
    "forma": 5.5,
-   "vlastnictvo": 15.1,
+   "vlastnictvo": 15.2,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -3621,7 +3686,7 @@
    "xp1": 4.33,
    "xpH": 23.47,
    "forma": 4.8,
-   "vlastnictvo": 15.0,
+   "vlastnictvo": 15.1,
    "stav": "a",
    "sprava": "",
    "zapasy": [
@@ -3755,7 +3820,7 @@
     "xp1": 5.16,
     "xpH": 27.41,
     "forma": 7.0,
-    "vlastnictvo": 9.9,
+    "vlastnictvo": 10.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -4154,7 +4219,7 @@
     "xp1": 4.55,
     "xpH": 21.5,
     "forma": 5.3,
-    "vlastnictvo": 18.0,
+    "vlastnictvo": 18.1,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -4686,7 +4751,7 @@
     "xp1": 4.33,
     "xpH": 20.78,
     "forma": 4.5,
-    "vlastnictvo": 7.4,
+    "vlastnictvo": 7.5,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -4747,15 +4812,15 @@
  "plan": {
   "volne": 1,
   "free_hit_kolo": 19,
-  "body": 339.6,
-  "bez_prestupov": 325.4,
-  "zisk": 14.1,
+  "body": 340.1,
+  "bez_prestupov": 326.5,
+  "zisk": 13.6,
   "kola": [
    {
     "kolo": 18,
     "volne": 1,
     "hit": 0,
-    "body": 63.3,
+    "body": 63.6,
     "free_hit": false,
     "banka": 0.6,
     "prestupy": []
@@ -4773,7 +4838,7 @@
     "kolo": 20,
     "volne": 2,
     "hit": 0,
-    "body": 64.8,
+    "body": 65.1,
     "free_hit": false,
     "banka": 0.5,
     "prestupy": [
@@ -4853,7 +4918,7 @@
        "xp1": 5.16,
        "xpH": 27.41,
        "forma": 7.0,
-       "vlastnictvo": 9.9,
+       "vlastnictvo": 10.2,
        "stav": "a",
        "sprava": "",
        "zapasy": [
@@ -4985,7 +5050,7 @@
        "xp1": 5.5,
        "xpH": 29.55,
        "forma": 6.0,
-       "vlastnictvo": 29.7,
+       "vlastnictvo": 29.6,
        "stav": "a",
        "sprava": "",
        "zapasy": [
@@ -5062,7 +5127,7 @@
        "xp1": 3.95,
        "xpH": 20.18,
        "forma": 3.8,
-       "vlastnictvo": 6.4,
+       "vlastnictvo": 6.3,
        "stav": "a",
        "sprava": "",
        "zapasy": [
@@ -5127,7 +5192,7 @@
        "xp1": 5.58,
        "xpH": 25.69,
        "forma": 3.3,
-       "vlastnictvo": 30.8,
+       "vlastnictvo": 30.5,
        "stav": "a",
        "sprava": "",
        "zapasy": [
@@ -5189,7 +5254,7 @@
     "kolo": 22,
     "volne": 1,
     "hit": 0,
-    "body": 65.6,
+    "body": 65.7,
     "free_hit": false,
     "banka": 0.4,
     "prestupy": []
@@ -5260,9 +5325,9 @@
   "kola": [
    {
     "kolo": 18,
-    "free_hit": 69.8,
-    "tvoja": 63.3,
-    "zisk": 6.5,
+    "free_hit": 70.2,
+    "tvoja": 63.6,
+    "zisk": 6.7,
     "kapitan": 411,
     "cena": 98.7,
     "zostava": [
@@ -5342,7 +5407,7 @@
       "xp1": 5.58,
       "xpH": 31.37,
       "forma": 6.5,
-      "vlastnictvo": 55.9,
+      "vlastnictvo": 56.0,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5537,10 +5602,10 @@
       "poz": "MID",
       "cena": 11.7,
       "predaj": null,
-      "xp1": 6.18,
-      "xpH": 26.33,
-      "forma": 6.5,
-      "vlastnictvo": 21.0,
+      "xp1": 6.64,
+      "xpH": 28.35,
+      "forma": 7.5,
+      "vlastnictvo": 21.1,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5581,20 +5646,20 @@
        }
       ],
       "xp": [
-       6.18,
-       4.64,
-       5.37,
-       5.13,
-       5.01
+       6.64,
+       5.01,
+       5.78,
+       5.52,
+       5.4
       ],
       "meno_cele": "Bruno Borges Fernandes",
-      "body": 86,
+      "body": 92,
       "goly": 7,
-      "asist": 4,
-      "cs": 0,
-      "minuty": 1350,
+      "asist": 5,
+      "cs": 1,
+      "minuty": 1440,
       "ai": null,
-      "xk": 6.18
+      "xk": 6.64
      },
      {
       "id": 453,
@@ -5606,7 +5671,7 @@
       "xp1": 5.64,
       "xpH": 27.68,
       "forma": 8.2,
-      "vlastnictvo": 26.0,
+      "vlastnictvo": 26.4,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5672,7 +5737,7 @@
       "xp1": 5.58,
       "xpH": 25.69,
       "forma": 3.3,
-      "vlastnictvo": 30.8,
+      "vlastnictvo": 30.5,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5738,7 +5803,7 @@
       "xp1": 5.32,
       "xpH": 25.93,
       "forma": 3.7,
-      "vlastnictvo": 20.6,
+      "vlastnictvo": 20.7,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5870,7 +5935,7 @@
       "xp1": 5.5,
       "xpH": 29.55,
       "forma": 6.0,
-      "vlastnictvo": 29.7,
+      "vlastnictvo": 29.6,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -5936,7 +6001,7 @@
       "xp1": 5.35,
       "xpH": 26.89,
       "forma": 6.2,
-      "vlastnictvo": 30.8,
+      "vlastnictvo": 30.4,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -6066,10 +6131,10 @@
       "poz": "DEF",
       "cena": 3.8,
       "predaj": null,
-      "xp1": 1.99,
-      "xpH": 10.45,
-      "forma": 1.7,
-      "vlastnictvo": 5.9,
+      "xp1": 2.22,
+      "xpH": 11.63,
+      "forma": 2.2,
+      "vlastnictvo": 6.0,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -6110,18 +6175,18 @@
        }
       ],
       "xp": [
-       1.99,
-       1.65,
-       2.13,
-       2.34,
-       2.34
+       2.22,
+       1.86,
+       2.37,
+       2.59,
+       2.59
       ],
       "meno_cele": "Milan van Ewijk",
-      "body": 31,
+      "body": 34,
       "goly": 0,
       "asist": 1,
       "cs": 1,
-      "minuty": 1322,
+      "minuty": 1412,
       "ai": null
      },
      {
@@ -6134,7 +6199,7 @@
       "xp1": 2.55,
       "xpH": 12.95,
       "forma": 2.3,
-      "vlastnictvo": 8.0,
+      "vlastnictvo": 8.1,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -6260,8 +6325,8 @@
    {
     "kolo": 19,
     "free_hit": 74.5,
-    "tvoja": 68.4,
-    "zisk": 6.1,
+    "tvoja": 68.7,
+    "zisk": 5.8,
     "kapitan": 411,
     "cena": 99.3,
     "zostava": [
@@ -6341,7 +6406,7 @@
       "xp1": 5.58,
       "xpH": 31.37,
       "forma": 6.5,
-      "vlastnictvo": 55.9,
+      "vlastnictvo": 56.0,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -6539,7 +6604,7 @@
       "xp1": 5.32,
       "xpH": 25.93,
       "forma": 3.7,
-      "vlastnictvo": 20.6,
+      "vlastnictvo": 20.7,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -6605,7 +6670,7 @@
       "xp1": 4.94,
       "xpH": 27.75,
       "forma": 4.8,
-      "vlastnictvo": 37.1,
+      "vlastnictvo": 36.8,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -6671,7 +6736,7 @@
       "xp1": 5.1,
       "xpH": 28.07,
       "forma": 4.8,
-      "vlastnictvo": 50.1,
+      "vlastnictvo": 50.0,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -6737,7 +6802,7 @@
       "xp1": 4.49,
       "xpH": 25.01,
       "forma": 4.8,
-      "vlastnictvo": 16.1,
+      "vlastnictvo": 16.2,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -6869,7 +6934,7 @@
       "xp1": 4.92,
       "xpH": 28.25,
       "forma": 2.0,
-      "vlastnictvo": 20.7,
+      "vlastnictvo": 19.9,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -6935,7 +7000,7 @@
       "xp1": 5.35,
       "xpH": 26.89,
       "forma": 6.2,
-      "vlastnictvo": 30.8,
+      "vlastnictvo": 30.4,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -7065,10 +7130,10 @@
       "poz": "DEF",
       "cena": 3.8,
       "predaj": null,
-      "xp1": 1.99,
-      "xpH": 10.45,
-      "forma": 1.7,
-      "vlastnictvo": 5.9,
+      "xp1": 2.22,
+      "xpH": 11.63,
+      "forma": 2.2,
+      "vlastnictvo": 6.0,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -7109,18 +7174,18 @@
        }
       ],
       "xp": [
-       1.99,
-       1.65,
-       2.13,
-       2.34,
-       2.34
+       2.22,
+       1.86,
+       2.37,
+       2.59,
+       2.59
       ],
       "meno_cele": "Milan van Ewijk",
-      "body": 31,
+      "body": 34,
       "goly": 0,
       "asist": 1,
       "cs": 1,
-      "minuty": 1322,
+      "minuty": 1412,
       "ai": null
      },
      {
@@ -7133,7 +7198,7 @@
       "xp1": 2.55,
       "xpH": 12.95,
       "forma": 2.3,
-      "vlastnictvo": 8.0,
+      "vlastnictvo": 8.1,
       "stav": "a",
       "sprava": "",
       "zapasy": [
@@ -7528,7 +7593,7 @@
     "xp1": 3.35,
     "xpH": 16.0,
     "forma": 1.2,
-    "vlastnictvo": 36.8,
+    "vlastnictvo": 36.7,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -7593,7 +7658,7 @@
     "xp1": 3.24,
     "xpH": 15.58,
     "forma": 3.0,
-    "vlastnictvo": 3.9,
+    "vlastnictvo": 4.0,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -7723,7 +7788,7 @@
     "xp1": 5.32,
     "xpH": 25.93,
     "forma": 3.7,
-    "vlastnictvo": 20.6,
+    "vlastnictvo": 20.7,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -7915,9 +7980,9 @@
     "poz": "GK",
     "cena": 4.9,
     "predaj": null,
-    "xp1": 2.68,
-    "xpH": 12.63,
-    "forma": 2.0,
+    "xp1": 2.96,
+    "xpH": 13.98,
+    "forma": 2.5,
     "vlastnictvo": 3.3,
     "stav": "a",
     "sprava": "",
@@ -7959,18 +8024,18 @@
      }
     ],
     "xp": [
-     2.68,
-     2.58,
-     2.3,
-     2.8,
-     2.27
+     2.96,
+     2.85,
+     2.55,
+     3.1,
+     2.52
     ],
     "meno_cele": "Emiliano Martínez Romero",
-    "body": 33,
+    "body": 36,
     "goly": 0,
     "asist": 0,
     "cs": 2,
-    "minuty": 1064,
+    "minuty": 1154,
     "ai": null
    },
    {
@@ -8039,80 +8104,15 @@
     "ai": null
    },
    {
-    "id": 36,
-    "meno": "Maatsen",
-    "tim": "AVL",
-    "poz": "DEF",
-    "cena": 4.4,
-    "predaj": null,
-    "xp1": 3.09,
-    "xpH": 16.4,
-    "forma": 4.2,
-    "vlastnictvo": 0.6,
-    "stav": "a",
-    "sprava": "",
-    "zapasy": [
-     "LIV(D)",
-     "BOU(V)",
-     "EVE(V)"
-    ],
-    "fx": [
-     {
-      "kolo": 18,
-      "super": "LIV",
-      "doma": true,
-      "fdr": 4
-     },
-     {
-      "kolo": 19,
-      "super": "BOU",
-      "doma": false,
-      "fdr": 3
-     },
-     {
-      "kolo": 20,
-      "super": "EVE",
-      "doma": false,
-      "fdr": 3
-     },
-     {
-      "kolo": 21,
-      "super": "MUN",
-      "doma": true,
-      "fdr": 2
-     },
-     {
-      "kolo": 22,
-      "super": "FUL",
-      "doma": false,
-      "fdr": 2
-     }
-    ],
-    "xp": [
-     3.09,
-     2.97,
-     3.27,
-     3.64,
-     3.43
-    ],
-    "meno_cele": "Ian Maatsen",
-    "body": 43,
-    "goly": 0,
-    "asist": 0,
-    "cs": 5,
-    "minuty": 1235,
-    "ai": null
-   },
-   {
     "id": 40,
     "meno": "Rogers",
     "tim": "CHE",
     "poz": "MID",
     "cena": 8.1,
     "predaj": null,
-    "xp1": 4.57,
-    "xpH": 21.81,
-    "forma": 3.2,
+    "xp1": 4.69,
+    "xpH": 22.41,
+    "forma": 4.0,
     "vlastnictvo": 42.9,
     "stav": "a",
     "sprava": "",
@@ -8154,18 +8154,83 @@
      }
     ],
     "xp": [
-     4.57,
-     4.34,
-     4.81,
-     4.57,
-     3.52
+     4.69,
+     4.46,
+     4.92,
+     4.69,
+     3.65
     ],
     "meno_cele": "Morgan Rogers",
-    "body": 76,
+    "body": 81,
     "goly": 6,
-    "asist": 2,
+    "asist": 3,
     "cs": 3,
-    "minuty": 1420,
+    "minuty": 1510,
+    "ai": null
+   },
+   {
+    "id": 43,
+    "meno": "Tielemans",
+    "tim": "MUN",
+    "poz": "MID",
+    "cena": 5.5,
+    "predaj": null,
+    "xp1": 3.89,
+    "xpH": 17.7,
+    "forma": 3.5,
+    "vlastnictvo": 1.0,
+    "stav": "a",
+    "sprava": "",
+    "zapasy": [
+     "SUN(D)",
+     "BHA(V)",
+     "NEW(D)"
+    ],
+    "fx": [
+     {
+      "kolo": 18,
+      "super": "SUN",
+      "doma": true,
+      "fdr": 2
+     },
+     {
+      "kolo": 19,
+      "super": "BHA",
+      "doma": false,
+      "fdr": 4
+     },
+     {
+      "kolo": 20,
+      "super": "NEW",
+      "doma": true,
+      "fdr": 3
+     },
+     {
+      "kolo": 21,
+      "super": "AVL",
+      "doma": false,
+      "fdr": 3
+     },
+     {
+      "kolo": 22,
+      "super": "LIV",
+      "doma": true,
+      "fdr": 4
+     }
+    ],
+    "xp": [
+     3.89,
+     3.33,
+     3.56,
+     3.46,
+     3.46
+    ],
+    "meno_cele": "Youri Tielemans",
+    "body": 56,
+    "goly": 2,
+    "asist": 1,
+    "cs": 1,
+    "minuty": 1136,
     "ai": null
    },
    {
@@ -8308,7 +8373,7 @@
     "xp1": 5.16,
     "xpH": 27.41,
     "forma": 7.0,
-    "vlastnictvo": 9.9,
+    "vlastnictvo": 10.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -8698,7 +8763,7 @@
     "xp1": 5.58,
     "xpH": 25.69,
     "forma": 3.3,
-    "vlastnictvo": 30.8,
+    "vlastnictvo": 30.5,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -8828,7 +8893,7 @@
     "xp1": 4.59,
     "xpH": 21.19,
     "forma": 2.7,
-    "vlastnictvo": 25.1,
+    "vlastnictvo": 23.9,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -8893,7 +8958,7 @@
     "xp1": 3.98,
     "xpH": 3.98,
     "forma": 3.7,
-    "vlastnictvo": 5.6,
+    "vlastnictvo": 5.7,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -9153,7 +9218,7 @@
     "xp1": 4.33,
     "xpH": 20.78,
     "forma": 4.5,
-    "vlastnictvo": 7.4,
+    "vlastnictvo": 7.5,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -9283,7 +9348,7 @@
     "xp1": 5.2,
     "xpH": 24.43,
     "forma": 6.7,
-    "vlastnictvo": 6.3,
+    "vlastnictvo": 6.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -9478,7 +9543,7 @@
     "xp1": 4.51,
     "xpH": 20.58,
     "forma": 3.0,
-    "vlastnictvo": 12.3,
+    "vlastnictvo": 12.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -9606,8 +9671,8 @@
     "cena": 4.4,
     "predaj": null,
     "xp1": 2.58,
-    "xpH": 13.39,
-    "forma": 2.3,
+    "xpH": 13.43,
+    "forma": 2.5,
     "vlastnictvo": 0.8,
     "stav": "a",
     "sprava": "",
@@ -9650,17 +9715,17 @@
     ],
     "xp": [
      2.58,
-     2.22,
-     2.71,
-     2.94,
-     2.94
+     2.23,
+     2.72,
+     2.95,
+     2.95
     ],
     "meno_cele": "Carl Rushworth",
-    "body": 42,
+    "body": 43,
     "goly": 0,
     "asist": 1,
     "cs": 2,
-    "minuty": 1440,
+    "minuty": 1530,
     "ai": null
    },
    {
@@ -9933,7 +9998,7 @@
     "xp1": 5.58,
     "xpH": 31.37,
     "forma": 6.5,
-    "vlastnictvo": 55.9,
+    "vlastnictvo": 56.0,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -9998,7 +10063,7 @@
     "xp1": 5.1,
     "xpH": 28.07,
     "forma": 4.8,
-    "vlastnictvo": 50.1,
+    "vlastnictvo": 50.0,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -10128,7 +10193,7 @@
     "xp1": 4.83,
     "xpH": 25.85,
     "forma": 6.2,
-    "vlastnictvo": 6.8,
+    "vlastnictvo": 6.9,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -10255,10 +10320,10 @@
     "poz": "FWD",
     "cena": 5.7,
     "predaj": null,
-    "xp1": 0.94,
-    "xpH": 4.6,
-    "forma": 1.2,
-    "vlastnictvo": 0.7,
+    "xp1": 0.96,
+    "xpH": 4.7,
+    "forma": 1.3,
+    "vlastnictvo": 0.6,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -10299,18 +10364,18 @@
      }
     ],
     "xp": [
+     0.96,
      0.94,
-     0.92,
-     0.97,
-     0.93,
-     0.84
+     0.99,
+     0.95,
+     0.86
     ],
     "meno_cele": "Danny Welbeck",
-    "body": 17,
+    "body": 18,
     "goly": 0,
     "asist": 0,
     "cs": 1,
-    "minuty": 400,
+    "minuty": 424,
     "ai": null
    },
    {
@@ -10379,16 +10444,16 @@
     "ai": null
    },
    {
-    "id": 154,
-    "meno": "Palmer",
+    "id": 149,
+    "meno": "Colwill",
     "tim": "CHE",
-    "poz": "MID",
-    "cena": 9.5,
+    "poz": "DEF",
+    "cena": 4.8,
     "predaj": null,
-    "xp1": 4.04,
-    "xpH": 19.27,
-    "forma": 2.8,
-    "vlastnictvo": 16.6,
+    "xp1": 3.27,
+    "xpH": 3.27,
+    "forma": 3.0,
+    "vlastnictvo": 0.8,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -10429,18 +10494,83 @@
      }
     ],
     "xp": [
-     4.04,
-     3.83,
-     4.23,
-     4.04,
-     3.13
+     3.27,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "meno_cele": "Levi Samuels Colwill",
+    "body": 38,
+    "goly": 2,
+    "asist": 0,
+    "cs": 3,
+    "minuty": 1230,
+    "ai": null
+   },
+   {
+    "id": 154,
+    "meno": "Palmer",
+    "tim": "CHE",
+    "poz": "MID",
+    "cena": 9.5,
+    "predaj": null,
+    "xp1": 4.43,
+    "xpH": 21.17,
+    "forma": 3.8,
+    "vlastnictvo": 16.7,
+    "stav": "a",
+    "sprava": "",
+    "zapasy": [
+     "IPS(V)",
+     "NEW(D)",
+     "CRY(V)"
+    ],
+    "fx": [
+     {
+      "kolo": 18,
+      "super": "IPS",
+      "doma": false,
+      "fdr": 2
+     },
+     {
+      "kolo": 19,
+      "super": "NEW",
+      "doma": true,
+      "fdr": 3
+     },
+     {
+      "kolo": 20,
+      "super": "CRY",
+      "doma": false,
+      "fdr": 2
+     },
+     {
+      "kolo": 21,
+      "super": "SUN",
+      "doma": true,
+      "fdr": 2
+     },
+     {
+      "kolo": 22,
+      "super": "LEE",
+      "doma": false,
+      "fdr": 4
+     }
+    ],
+    "xp": [
+     4.43,
+     4.21,
+     4.64,
+     4.43,
+     3.46
     ],
     "meno_cele": "Cole Palmer",
-    "body": 66,
+    "body": 72,
     "goly": 4,
-    "asist": 5,
+    "asist": 6,
     "cs": 3,
-    "minuty": 1348,
+    "minuty": 1438,
     "ai": null
    },
    {
@@ -10515,10 +10645,10 @@
     "poz": "MID",
     "cena": 6.6,
     "predaj": null,
-    "xp1": 4.63,
-    "xpH": 22.22,
-    "forma": 5.2,
-    "vlastnictvo": 5.9,
+    "xp1": 4.87,
+    "xpH": 23.37,
+    "forma": 5.5,
+    "vlastnictvo": 5.8,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -10559,18 +10689,18 @@
      }
     ],
     "xp": [
-     4.63,
-     4.43,
-     4.82,
-     4.62,
-     3.72
+     4.87,
+     4.66,
+     5.07,
+     4.87,
+     3.9
     ],
     "meno_cele": "Pedro Lomba Neto",
-    "body": 73,
+    "body": 75,
     "goly": 3,
     "asist": 6,
     "cs": 3,
-    "minuty": 1206,
+    "minuty": 1296,
     "ai": null
    },
    {
@@ -10580,12 +10710,12 @@
     "poz": "FWD",
     "cena": 7.6,
     "predaj": null,
-    "xp1": 2.09,
-    "xpH": 9.94,
-    "forma": 0.2,
-    "vlastnictvo": 29.0,
-    "stav": "a",
-    "sprava": "",
+    "xp1": 2.48,
+    "xpH": 14.95,
+    "forma": 3.0,
+    "vlastnictvo": 32.1,
+    "stav": "d",
+    "sprava": "Knee injury - 75% chance of playing",
     "zapasy": [
      "IPS(V)",
      "NEW(D)",
@@ -10624,18 +10754,18 @@
      }
     ],
     "xp": [
-     2.09,
-     1.97,
-     2.27,
-     2.08,
-     1.53
+     2.48,
+     3.13,
+     3.57,
+     3.28,
+     2.49
     ],
     "meno_cele": "João Pedro Junqueira de Jesus",
-    "body": 48,
-    "goly": 5,
+    "body": 65,
+    "goly": 8,
     "asist": 3,
-    "cs": 1,
-    "minuty": 549,
+    "cs": 2,
+    "minuty": 614,
     "ai": null
    },
    {
@@ -10648,7 +10778,7 @@
     "xp1": 5.5,
     "xpH": 29.55,
     "forma": 6.0,
-    "vlastnictvo": 29.7,
+    "vlastnictvo": 29.6,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -10710,9 +10840,9 @@
     "poz": "FWD",
     "cena": 5.3,
     "predaj": null,
-    "xp1": 3.47,
-    "xpH": 17.34,
-    "forma": 4.0,
+    "xp1": 3.62,
+    "xpH": 18.09,
+    "forma": 4.2,
     "vlastnictvo": 2.3,
     "stav": "a",
     "sprava": "",
@@ -10754,18 +10884,18 @@
      }
     ],
     "xp": [
-     3.47,
-     3.75,
-     3.29,
-     3.31,
-     3.52
+     3.62,
+     3.91,
+     3.43,
+     3.46,
+     3.67
     ],
     "meno_cele": "Liam Delap",
-    "body": 55,
+    "body": 56,
     "goly": 5,
     "asist": 2,
     "cs": 2,
-    "minuty": 1060,
+    "minuty": 1150,
     "ai": null
    },
    {
@@ -10840,9 +10970,9 @@
     "poz": "DEF",
     "cena": 3.9,
     "predaj": null,
-    "xp1": 3.13,
-    "xpH": 16.1,
-    "forma": 2.5,
+    "xp1": 3.26,
+    "xpH": 16.81,
+    "forma": 2.7,
     "vlastnictvo": 5.9,
     "stav": "a",
     "sprava": "",
@@ -10884,18 +11014,18 @@
      }
     ],
     "xp": [
-     3.13,
-     2.74,
-     3.32,
+     3.26,
+     2.85,
      3.47,
-     3.44
+     3.63,
+     3.6
     ],
     "meno_cele": "Bobby Thomas",
-    "body": 50,
+    "body": 51,
     "goly": 0,
     "asist": 0,
     "cs": 3,
-    "minuty": 1216,
+    "minuty": 1306,
     "ai": null
    },
    {
@@ -10905,10 +11035,10 @@
     "poz": "DEF",
     "cena": 3.8,
     "predaj": null,
-    "xp1": 1.99,
-    "xpH": 10.45,
-    "forma": 1.7,
-    "vlastnictvo": 5.9,
+    "xp1": 2.22,
+    "xpH": 11.63,
+    "forma": 2.2,
+    "vlastnictvo": 6.0,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -10949,18 +11079,18 @@
      }
     ],
     "xp": [
-     1.99,
-     1.65,
-     2.13,
-     2.34,
-     2.34
+     2.22,
+     1.86,
+     2.37,
+     2.59,
+     2.59
     ],
     "meno_cele": "Milan van Ewijk",
-    "body": 31,
+    "body": 34,
     "goly": 0,
     "asist": 1,
     "cs": 1,
-    "minuty": 1322,
+    "minuty": 1412,
     "ai": null
    },
    {
@@ -10970,9 +11100,9 @@
     "poz": "DEF",
     "cena": 3.8,
     "predaj": null,
-    "xp1": 0.68,
-    "xpH": 3.56,
-    "forma": 0.3,
+    "xp1": 0.86,
+    "xpH": 4.48,
+    "forma": 0.5,
     "vlastnictvo": 0.4,
     "stav": "a",
     "sprava": "",
@@ -11014,18 +11144,18 @@
      }
     ],
     "xp": [
-     0.68,
-     0.56,
-     0.73,
-     0.8,
-     0.79
+     0.86,
+     0.7,
+     0.93,
+     1.0,
+     0.99
     ],
     "meno_cele": "Aurèle Amenda",
-    "body": 6,
+    "body": 7,
     "goly": 0,
     "asist": 0,
     "cs": 0,
-    "minuty": 424,
+    "minuty": 497,
     "ai": null
    },
    {
@@ -11165,9 +11295,9 @@
     "poz": "FWD",
     "cena": 5.0,
     "predaj": null,
-    "xp1": 2.35,
-    "xpH": 11.78,
-    "forma": 3.3,
+    "xp1": 2.48,
+    "xpH": 12.42,
+    "forma": 4.0,
     "vlastnictvo": 0.9,
     "stav": "a",
     "sprava": "",
@@ -11209,18 +11339,18 @@
      }
     ],
     "xp": [
-     2.35,
-     2.18,
-     2.52,
-     2.4,
-     2.33
+     2.48,
+     2.31,
+     2.64,
+     2.53,
+     2.46
     ],
     "meno_cele": "Brandon Thomas-Asante",
-    "body": 47,
+    "body": 51,
     "goly": 2,
-    "asist": 3,
+    "asist": 4,
     "cs": 3,
-    "minuty": 871,
+    "minuty": 904,
     "ai": null
    },
    {
@@ -11360,9 +11490,9 @@
     "poz": "DEF",
     "cena": 5.2,
     "predaj": null,
-    "xp1": 2.75,
-    "xpH": 14.69,
-    "forma": 3.2,
+    "xp1": 2.95,
+    "xpH": 15.79,
+    "forma": 3.3,
     "vlastnictvo": 3.6,
     "stav": "a",
     "sprava": "",
@@ -11404,18 +11534,18 @@
      }
     ],
     "xp": [
-     2.75,
-     3.4,
-     2.99,
-     2.47,
-     3.08
+     2.95,
+     3.66,
+     3.22,
+     2.65,
+     3.31
     ],
     "meno_cele": "Daniel Muñoz Mejía",
-    "body": 36,
+    "body": 37,
     "goly": 0,
     "asist": 2,
     "cs": 1,
-    "minuty": 1167,
+    "minuty": 1212,
     "ai": null
    },
    {
@@ -11555,12 +11685,12 @@
     "poz": "FWD",
     "cena": 5.9,
     "predaj": null,
-    "xp1": 1.34,
-    "xpH": 6.63,
+    "xp1": 1.78,
+    "xpH": 7.07,
     "forma": 1.2,
     "vlastnictvo": 0.4,
-    "stav": "d",
-    "sprava": "Ankle injury - 75% chance of playing",
+    "stav": "a",
+    "sprava": "",
     "zapasy": [
      "BOU(D)",
      "BRE(V)",
@@ -11599,7 +11729,7 @@
      }
     ],
     "xp": [
-     1.34,
+     1.78,
      1.25,
      1.5,
      1.23,
@@ -11818,7 +11948,7 @@
     "xp1": 3.95,
     "xpH": 20.18,
     "forma": 3.8,
-    "vlastnictvo": 6.4,
+    "vlastnictvo": 6.3,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -11883,7 +12013,7 @@
     "xp1": 3.91,
     "xpH": 18.16,
     "forma": 3.0,
-    "vlastnictvo": 4.2,
+    "vlastnictvo": 4.1,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -11948,7 +12078,7 @@
     "xp1": 4.2,
     "xpH": 21.33,
     "forma": 3.5,
-    "vlastnictvo": 11.3,
+    "vlastnictvo": 10.9,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -12078,7 +12208,7 @@
     "xp1": 2.55,
     "xpH": 12.95,
     "forma": 2.3,
-    "vlastnictvo": 8.0,
+    "vlastnictvo": 8.1,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -12403,7 +12533,7 @@
     "xp1": 3.56,
     "xpH": 19.68,
     "forma": 4.8,
-    "vlastnictvo": 12.2,
+    "vlastnictvo": 12.3,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -13183,7 +13313,7 @@
     "xp1": 5.35,
     "xpH": 26.89,
     "forma": 6.2,
-    "vlastnictvo": 30.8,
+    "vlastnictvo": 30.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -13378,7 +13508,7 @@
     "xp1": 4.94,
     "xpH": 27.75,
     "forma": 4.8,
-    "vlastnictvo": 37.1,
+    "vlastnictvo": 36.8,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -13443,7 +13573,7 @@
     "xp1": 2.24,
     "xpH": 15.92,
     "forma": 3.0,
-    "vlastnictvo": 5.8,
+    "vlastnictvo": 5.7,
     "stav": "d",
     "sprava": "Unspecified injury - 75% chance of playing",
     "zapasy": [
@@ -13508,7 +13638,7 @@
     "xp1": 4.49,
     "xpH": 25.01,
     "forma": 4.8,
-    "vlastnictvo": 16.1,
+    "vlastnictvo": 16.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -13703,7 +13833,7 @@
     "xp1": 4.92,
     "xpH": 28.25,
     "forma": 2.0,
-    "vlastnictvo": 20.7,
+    "vlastnictvo": 19.9,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -14220,9 +14350,9 @@
     "poz": "GK",
     "cena": 4.7,
     "predaj": null,
-    "xp1": 3.21,
-    "xpH": 12.3,
-    "forma": 1.3,
+    "xp1": 3.45,
+    "xpH": 13.49,
+    "forma": 2.5,
     "vlastnictvo": 5.8,
     "stav": "a",
     "sprava": "",
@@ -14264,31 +14394,31 @@
      }
     ],
     "xp": [
-     3.21,
-     2.25,
-     2.38,
-     1.99,
-     2.47
+     3.45,
+     2.49,
+     2.62,
+     2.22,
+     2.71
     ],
     "meno_cele": "Senne Lammens",
-    "body": 31,
+    "body": 38,
     "goly": 0,
     "asist": 0,
-    "cs": 0,
-    "minuty": 1440,
+    "cs": 1,
+    "minuty": 1530,
     "ai": null
    },
    {
-    "id": 426,
-    "meno": "B.Fernandes",
+    "id": 418,
+    "meno": "Maguire",
     "tim": "MUN",
-    "poz": "MID",
-    "cena": 11.7,
+    "poz": "DEF",
+    "cena": 4.5,
     "predaj": null,
-    "xp1": 6.18,
-    "xpH": 26.33,
-    "forma": 6.5,
-    "vlastnictvo": 21.0,
+    "xp1": 3.25,
+    "xpH": 11.86,
+    "forma": 1.8,
+    "vlastnictvo": 3.8,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -14329,18 +14459,83 @@
      }
     ],
     "xp": [
-     6.18,
-     4.64,
-     5.37,
-     5.13,
-     5.01
+     3.25,
+     2.05,
+     2.32,
+     1.91,
+     2.33
+    ],
+    "meno_cele": "Harry Maguire",
+    "body": 30,
+    "goly": 0,
+    "asist": 2,
+    "cs": 1,
+    "minuty": 1359,
+    "ai": null
+   },
+   {
+    "id": 426,
+    "meno": "B.Fernandes",
+    "tim": "MUN",
+    "poz": "MID",
+    "cena": 11.7,
+    "predaj": null,
+    "xp1": 6.64,
+    "xpH": 28.35,
+    "forma": 7.5,
+    "vlastnictvo": 21.1,
+    "stav": "a",
+    "sprava": "",
+    "zapasy": [
+     "SUN(D)",
+     "BHA(V)",
+     "NEW(D)"
+    ],
+    "fx": [
+     {
+      "kolo": 18,
+      "super": "SUN",
+      "doma": true,
+      "fdr": 2
+     },
+     {
+      "kolo": 19,
+      "super": "BHA",
+      "doma": false,
+      "fdr": 4
+     },
+     {
+      "kolo": 20,
+      "super": "NEW",
+      "doma": true,
+      "fdr": 3
+     },
+     {
+      "kolo": 21,
+      "super": "AVL",
+      "doma": false,
+      "fdr": 3
+     },
+     {
+      "kolo": 22,
+      "super": "LIV",
+      "doma": true,
+      "fdr": 4
+     }
+    ],
+    "xp": [
+     6.64,
+     5.01,
+     5.78,
+     5.52,
+     5.4
     ],
     "meno_cele": "Bruno Borges Fernandes",
-    "body": 86,
+    "body": 92,
     "goly": 7,
-    "asist": 4,
-    "cs": 0,
-    "minuty": 1350,
+    "asist": 5,
+    "cs": 1,
+    "minuty": 1440,
     "ai": null
    },
    {
@@ -14350,9 +14545,9 @@
     "poz": "MID",
     "cena": 7.5,
     "predaj": null,
-    "xp1": 4.86,
-    "xpH": 20.19,
-    "forma": 2.5,
+    "xp1": 5.07,
+    "xpH": 21.12,
+    "forma": 3.0,
     "vlastnictvo": 10.9,
     "stav": "a",
     "sprava": "",
@@ -14394,18 +14589,18 @@
      }
     ],
     "xp": [
-     4.86,
-     3.48,
-     4.13,
-     3.91,
-     3.81
+     5.07,
+     3.65,
+     4.32,
+     4.09,
+     3.99
     ],
     "meno_cele": "Bryan Mbeumo",
-    "body": 62,
+    "body": 65,
     "goly": 5,
     "asist": 2,
-    "cs": 0,
-    "minuty": 1246,
+    "cs": 1,
+    "minuty": 1324,
     "ai": null
    },
    {
@@ -14415,9 +14610,9 @@
     "poz": "FWD",
     "cena": 5.3,
     "predaj": null,
-    "xp1": 1.06,
-    "xpH": 4.79,
-    "forma": 1.3,
+    "xp1": 1.09,
+    "xpH": 4.96,
+    "forma": 1.5,
     "vlastnictvo": 0.4,
     "stav": "a",
     "sprava": "",
@@ -14459,18 +14654,18 @@
      }
     ],
     "xp": [
-     1.06,
-     0.88,
-     0.97,
-     0.95,
-     0.93
+     1.09,
+     0.92,
+     1.01,
+     0.98,
+     0.96
     ],
     "meno_cele": "Joshua Zirkzee",
-    "body": 18,
+    "body": 19,
     "goly": 1,
     "asist": 0,
     "cs": 0,
-    "minuty": 346,
+    "minuty": 348,
     "ai": null
    },
    {
@@ -14483,7 +14678,7 @@
     "xp1": 4.55,
     "xpH": 21.5,
     "forma": 5.3,
-    "vlastnictvo": 18.0,
+    "vlastnictvo": 18.1,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -14539,71 +14734,6 @@
     "ai": null
    },
    {
-    "id": 452,
-    "meno": "Bruno G.",
-    "tim": "ARS",
-    "poz": "MID",
-    "cena": 6.7,
-    "predaj": null,
-    "xp1": 3.14,
-    "xpH": 15.42,
-    "forma": 3.0,
-    "vlastnictvo": 1.8,
-    "stav": "a",
-    "sprava": "",
-    "zapasy": [
-     "FUL(V)",
-     "IPS(D)",
-     "BRE(D)"
-    ],
-    "fx": [
-     {
-      "kolo": 18,
-      "super": "FUL",
-      "doma": false,
-      "fdr": 2
-     },
-     {
-      "kolo": 19,
-      "super": "IPS",
-      "doma": true,
-      "fdr": 2
-     },
-     {
-      "kolo": 20,
-      "super": "BRE",
-      "doma": true,
-      "fdr": 3
-     },
-     {
-      "kolo": 21,
-      "super": "HUL",
-      "doma": false,
-      "fdr": 3
-     },
-     {
-      "kolo": 22,
-      "super": "NEW",
-      "doma": true,
-      "fdr": 3
-     }
-    ],
-    "xp": [
-     3.14,
-     3.55,
-     2.91,
-     2.79,
-     3.03
-    ],
-    "meno_cele": "Bruno Guimarães Rodriguez Moura",
-    "body": 48,
-    "goly": 3,
-    "asist": 0,
-    "cs": 4,
-    "minuty": 856,
-    "ai": null
-   },
-   {
     "id": 453,
     "meno": "Barnes",
     "tim": "NEW",
@@ -14613,7 +14743,7 @@
     "xp1": 5.64,
     "xpH": 27.68,
     "forma": 8.2,
-    "vlastnictvo": 26.0,
+    "vlastnictvo": 26.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -14805,9 +14935,9 @@
     "poz": "GK",
     "cena": 4.9,
     "predaj": null,
-    "xp1": 2.6,
-    "xpH": 14.18,
-    "forma": 2.2,
+    "xp1": 2.62,
+    "xpH": 14.27,
+    "forma": 2.3,
     "vlastnictvo": 1.2,
     "stav": "a",
     "sprava": "",
@@ -14849,18 +14979,18 @@
      }
     ],
     "xp": [
-     2.6,
-     3.28,
-     2.98,
-     2.33,
-     2.99
+     2.62,
+     3.3,
+     3.0,
+     2.35,
+     3.0
     ],
     "meno_cele": "Matz Sels",
-    "body": 38,
+    "body": 39,
     "goly": 0,
     "asist": 0,
     "cs": 2,
-    "minuty": 1440,
+    "minuty": 1530,
     "ai": null
    },
    {
@@ -14870,9 +15000,9 @@
     "poz": "DEF",
     "cena": 5.5,
     "predaj": null,
-    "xp1": 3.47,
-    "xpH": 18.45,
-    "forma": 3.0,
+    "xp1": 3.6,
+    "xpH": 19.19,
+    "forma": 3.2,
     "vlastnictvo": 1.7,
     "stav": "a",
     "sprava": "",
@@ -14914,18 +15044,18 @@
      }
     ],
     "xp": [
-     3.47,
-     4.22,
-     3.76,
-     3.15,
-     3.85
+     3.6,
+     4.4,
+     3.91,
+     3.27,
+     4.01
     ],
     "meno_cele": "Murillo Costa dos Santos",
-    "body": 53,
+    "body": 54,
     "goly": 0,
     "asist": 1,
     "cs": 2,
-    "minuty": 1349,
+    "minuty": 1439,
     "ai": null
    },
    {
@@ -14935,10 +15065,10 @@
     "poz": "MID",
     "cena": 8.0,
     "predaj": 7.9,
-    "xp1": 4.38,
-    "xpH": 22.11,
-    "forma": 4.7,
-    "vlastnictvo": 14.1,
+    "xp1": 4.65,
+    "xpH": 23.48,
+    "forma": 5.0,
+    "vlastnictvo": 13.9,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -14979,18 +15109,18 @@
      }
     ],
     "xp": [
-     4.38,
-     4.9,
-     4.19,
-     4.12,
-     4.52
+     4.65,
+     5.22,
+     4.44,
+     4.37,
+     4.8
     ],
     "meno_cele": "Morgan Gibbs-White",
-    "body": 69,
+    "body": 71,
     "goly": 3,
     "asist": 4,
     "cs": 2,
-    "minuty": 1350,
+    "minuty": 1440,
     "ai": null
    },
    {
@@ -15065,9 +15195,9 @@
     "poz": "MID",
     "cena": 5.4,
     "predaj": null,
-    "xp1": 3.8,
-    "xpH": 19.18,
-    "forma": 3.7,
+    "xp1": 3.97,
+    "xpH": 20.03,
+    "forma": 4.0,
     "vlastnictvo": 0.5,
     "stav": "a",
     "sprava": "",
@@ -15109,18 +15239,18 @@
      }
     ],
     "xp": [
+     3.97,
+     4.44,
      3.8,
-     4.26,
-     3.63,
-     3.57,
-     3.92
+     3.73,
+     4.09
     ],
     "meno_cele": "Dan Ndoye",
-    "body": 52,
+    "body": 54,
     "goly": 4,
     "asist": 1,
     "cs": 2,
-    "minuty": 880,
+    "minuty": 945,
     "ai": null
    },
    {
@@ -15130,9 +15260,9 @@
     "poz": "FWD",
     "cena": 5.6,
     "predaj": null,
-    "xp1": 1.34,
-    "xpH": 6.7,
-    "forma": 1.8,
+    "xp1": 1.36,
+    "xpH": 6.81,
+    "forma": 2.0,
     "vlastnictvo": 1.1,
     "stav": "a",
     "sprava": "",
@@ -15174,18 +15304,18 @@
      }
     ],
     "xp": [
-     1.34,
-     1.42,
-     1.29,
-     1.3,
-     1.35
+     1.36,
+     1.44,
+     1.31,
+     1.32,
+     1.38
     ],
     "meno_cele": "Igor Jesus Maciel da Cruz",
-    "body": 24,
+    "body": 25,
     "goly": 2,
     "asist": 0,
     "cs": 1,
-    "minuty": 548,
+    "minuty": 573,
     "ai": null
    },
    {
@@ -15328,7 +15458,7 @@
     "xp1": 4.69,
     "xpH": 25.45,
     "forma": 5.5,
-    "vlastnictvo": 15.1,
+    "vlastnictvo": 15.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -15653,7 +15783,7 @@
     "xp1": 3.43,
     "xpH": 18.72,
     "forma": 5.8,
-    "vlastnictvo": 3.2,
+    "vlastnictvo": 3.3,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -16238,7 +16368,7 @@
     "xp1": 4.33,
     "xpH": 23.47,
     "forma": 4.8,
-    "vlastnictvo": 15.0,
+    "vlastnictvo": 15.1,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -16291,71 +16421,6 @@
     "asist": 0,
     "cs": 6,
     "minuty": 1530,
-    "ai": null
-   },
-   {
-    "id": 579,
-    "meno": "Araujo",
-    "tim": "LIV",
-    "poz": "DEF",
-    "cena": 5.5,
-    "predaj": null,
-    "xp1": 3.13,
-    "xpH": 3.13,
-    "forma": 2.3,
-    "vlastnictvo": 4.5,
-    "stav": "a",
-    "sprava": "",
-    "zapasy": [
-     "AVL(V)",
-     "COV(D)",
-     "SUN(V)"
-    ],
-    "fx": [
-     {
-      "kolo": 18,
-      "super": "AVL",
-      "doma": false,
-      "fdr": 3
-     },
-     {
-      "kolo": 19,
-      "super": "COV",
-      "doma": true,
-      "fdr": 2
-     },
-     {
-      "kolo": 20,
-      "super": "SUN",
-      "doma": false,
-      "fdr": 3
-     },
-     {
-      "kolo": 21,
-      "super": "CRY",
-      "doma": true,
-      "fdr": 2
-     },
-     {
-      "kolo": 22,
-      "super": "MUN",
-      "doma": false,
-      "fdr": 3
-     }
-    ],
-    "xp": [
-     3.13,
-     0.0,
-     0.0,
-     0.0,
-     0.0
-    ],
-    "meno_cele": "Ronald Araujo",
-    "body": 64,
-    "goly": 0,
-    "asist": 0,
-    "cs": 7,
-    "minuty": 1109,
     "ai": null
    },
    {
@@ -16498,7 +16563,7 @@
     "xp1": 4.17,
     "xpH": 20.71,
     "forma": 5.2,
-    "vlastnictvo": 0.8,
+    "vlastnictvo": 0.9,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -16560,9 +16625,9 @@
     "poz": "FWD",
     "cena": 5.0,
     "predaj": null,
-    "xp1": 0.89,
-    "xpH": 4.45,
-    "forma": 1.0,
+    "xp1": 1.05,
+    "xpH": 5.24,
+    "forma": 1.2,
     "vlastnictvo": 0.3,
     "stav": "a",
     "sprava": "",
@@ -16604,18 +16669,18 @@
      }
     ],
     "xp": [
-     0.89,
-     0.85,
-     0.92,
-     0.9,
-     0.89
+     1.05,
+     1.01,
+     1.08,
+     1.06,
+     1.04
     ],
     "meno_cele": "Sidiki Cherif",
-    "body": 25,
+    "body": 26,
     "goly": 1,
     "asist": 1,
     "cs": 1,
-    "minuty": 415,
+    "minuty": 471,
     "ai": null
    },
    {
@@ -17636,7 +17701,7 @@
     "xp1": 4.33,
     "xpH": 23.47,
     "forma": 4.8,
-    "vlastnictvo": 15.0,
+    "vlastnictvo": 15.1,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18158,7 +18223,7 @@
     "xp1": 5.58,
     "xpH": 31.37,
     "forma": 6.5,
-    "vlastnictvo": 55.9,
+    "vlastnictvo": 56.0,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18223,7 +18288,7 @@
     "xp1": 4.69,
     "xpH": 25.45,
     "forma": 5.5,
-    "vlastnictvo": 15.1,
+    "vlastnictvo": 15.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18613,7 +18678,7 @@
     "xp1": 4.55,
     "xpH": 21.5,
     "forma": 5.3,
-    "vlastnictvo": 18.0,
+    "vlastnictvo": 18.1,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18801,6 +18866,71 @@
   ],
   "MID": [
    {
+    "id": 426,
+    "meno": "B.Fernandes",
+    "tim": "MUN",
+    "poz": "MID",
+    "cena": 11.7,
+    "predaj": null,
+    "xp1": 6.64,
+    "xpH": 28.35,
+    "forma": 7.5,
+    "vlastnictvo": 21.1,
+    "stav": "a",
+    "sprava": "",
+    "zapasy": [
+     "SUN(D)",
+     "BHA(V)",
+     "NEW(D)"
+    ],
+    "fx": [
+     {
+      "kolo": 18,
+      "super": "SUN",
+      "doma": true,
+      "fdr": 2
+     },
+     {
+      "kolo": 19,
+      "super": "BHA",
+      "doma": false,
+      "fdr": 4
+     },
+     {
+      "kolo": 20,
+      "super": "NEW",
+      "doma": true,
+      "fdr": 3
+     },
+     {
+      "kolo": 21,
+      "super": "AVL",
+      "doma": false,
+      "fdr": 3
+     },
+     {
+      "kolo": 22,
+      "super": "LIV",
+      "doma": true,
+      "fdr": 4
+     }
+    ],
+    "xp": [
+     6.64,
+     5.01,
+     5.78,
+     5.52,
+     5.4
+    ],
+    "meno_cele": "Bruno Borges Fernandes",
+    "body": 92,
+    "goly": 7,
+    "asist": 5,
+    "cs": 1,
+    "minuty": 1440,
+    "ai": null
+   },
+   {
     "id": 124,
     "meno": "Groß",
     "tim": "BHA",
@@ -18810,7 +18940,7 @@
     "xp1": 5.1,
     "xpH": 28.07,
     "forma": 4.8,
-    "vlastnictvo": 50.1,
+    "vlastnictvo": 50.0,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18875,7 +19005,7 @@
     "xp1": 4.94,
     "xpH": 27.75,
     "forma": 4.8,
-    "vlastnictvo": 37.1,
+    "vlastnictvo": 36.8,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -18940,7 +19070,7 @@
     "xp1": 5.64,
     "xpH": 27.68,
     "forma": 8.2,
-    "vlastnictvo": 26.0,
+    "vlastnictvo": 26.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19005,7 +19135,7 @@
     "xp1": 5.16,
     "xpH": 27.41,
     "forma": 7.0,
-    "vlastnictvo": 9.9,
+    "vlastnictvo": 10.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19061,71 +19191,6 @@
     "ai": null
    },
    {
-    "id": 426,
-    "meno": "B.Fernandes",
-    "tim": "MUN",
-    "poz": "MID",
-    "cena": 11.7,
-    "predaj": null,
-    "xp1": 6.18,
-    "xpH": 26.33,
-    "forma": 6.5,
-    "vlastnictvo": 21.0,
-    "stav": "a",
-    "sprava": "",
-    "zapasy": [
-     "SUN(D)",
-     "BHA(V)",
-     "NEW(D)"
-    ],
-    "fx": [
-     {
-      "kolo": 18,
-      "super": "SUN",
-      "doma": true,
-      "fdr": 2
-     },
-     {
-      "kolo": 19,
-      "super": "BHA",
-      "doma": false,
-      "fdr": 4
-     },
-     {
-      "kolo": 20,
-      "super": "NEW",
-      "doma": true,
-      "fdr": 3
-     },
-     {
-      "kolo": 21,
-      "super": "AVL",
-      "doma": false,
-      "fdr": 3
-     },
-     {
-      "kolo": 22,
-      "super": "LIV",
-      "doma": true,
-      "fdr": 4
-     }
-    ],
-    "xp": [
-     6.18,
-     4.64,
-     5.37,
-     5.13,
-     5.01
-    ],
-    "meno_cele": "Bruno Borges Fernandes",
-    "body": 86,
-    "goly": 7,
-    "asist": 4,
-    "cs": 0,
-    "minuty": 1350,
-    "ai": null
-   },
-   {
     "id": 15,
     "meno": "Ødegaard",
     "tim": "ARS",
@@ -19135,7 +19200,7 @@
     "xp1": 5.32,
     "xpH": 25.93,
     "forma": 3.7,
-    "vlastnictvo": 20.6,
+    "vlastnictvo": 20.7,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19200,7 +19265,7 @@
     "xp1": 4.83,
     "xpH": 25.85,
     "forma": 6.2,
-    "vlastnictvo": 6.8,
+    "vlastnictvo": 6.9,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19265,7 +19330,7 @@
     "xp1": 5.58,
     "xpH": 25.69,
     "forma": 3.3,
-    "vlastnictvo": 30.8,
+    "vlastnictvo": 30.5,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19330,7 +19395,7 @@
     "xp1": 4.49,
     "xpH": 25.01,
     "forma": 4.8,
-    "vlastnictvo": 16.1,
+    "vlastnictvo": 16.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19395,7 +19460,7 @@
     "xp1": 5.2,
     "xpH": 24.43,
     "forma": 6.7,
-    "vlastnictvo": 6.3,
+    "vlastnictvo": 6.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19527,7 +19592,7 @@
     "xp1": 5.5,
     "xpH": 29.55,
     "forma": 6.0,
-    "vlastnictvo": 29.7,
+    "vlastnictvo": 29.6,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19592,7 +19657,7 @@
     "xp1": 4.92,
     "xpH": 28.25,
     "forma": 2.0,
-    "vlastnictvo": 20.7,
+    "vlastnictvo": 19.9,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19657,7 +19722,7 @@
     "xp1": 5.35,
     "xpH": 26.89,
     "forma": 6.2,
-    "vlastnictvo": 30.8,
+    "vlastnictvo": 30.4,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19722,7 +19787,7 @@
     "xp1": 4.2,
     "xpH": 21.33,
     "forma": 3.5,
-    "vlastnictvo": 11.3,
+    "vlastnictvo": 10.9,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19787,7 +19852,7 @@
     "xp1": 4.59,
     "xpH": 21.19,
     "forma": 2.7,
-    "vlastnictvo": 25.1,
+    "vlastnictvo": 23.9,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -19917,7 +19982,7 @@
     "xp1": 4.51,
     "xpH": 20.58,
     "forma": 3.0,
-    "vlastnictvo": 12.3,
+    "vlastnictvo": 12.2,
     "stav": "a",
     "sprava": "",
     "zapasy": [
@@ -20044,9 +20109,9 @@
     "poz": "FWD",
     "cena": 5.3,
     "predaj": null,
-    "xp1": 3.47,
-    "xpH": 17.34,
-    "forma": 4.0,
+    "xp1": 3.62,
+    "xpH": 18.09,
+    "forma": 4.2,
     "vlastnictvo": 2.3,
     "stav": "a",
     "sprava": "",
@@ -20088,18 +20153,18 @@
      }
     ],
     "xp": [
-     3.47,
-     3.75,
-     3.29,
-     3.31,
-     3.52
+     3.62,
+     3.91,
+     3.43,
+     3.46,
+     3.67
     ],
     "meno_cele": "Liam Delap",
-    "body": 55,
+    "body": 56,
     "goly": 5,
     "asist": 2,
     "cs": 2,
-    "minuty": 1060,
+    "minuty": 1150,
     "ai": null
    }
   ]
