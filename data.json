@@ -1,5 +1,5 @@
 {
- "vygenerovane": "2027-01-01 14:56 UTC",
+ "vygenerovane": "2027-01-01 15:00 UTC",
  "kolo": 19,
  "uzavierka": "2027-01-01T18:30:00Z",
  "horizont": [
@@ -1442,7 +1442,7 @@
     ],
     "c": 115,
     "v": 346,
-    "body": 65.8,
+    "body": 65.9,
     "nove": [
      53,
      453,
@@ -2055,6 +2055,71 @@
    "asist": 0,
    "cs": 0,
    "minuty": 0,
+   "ai": null
+  },
+  {
+   "id": 112,
+   "meno": "Van Hecke",
+   "tim": "TOT",
+   "poz": "DEF",
+   "cena": 5.1,
+   "predaj": null,
+   "xp1": 3.18,
+   "xpH": 19.76,
+   "forma": 2.7,
+   "vlastnictvo": 18.3,
+   "stav": "a",
+   "sprava": "",
+   "zapasy": [
+    "MCI(V)",
+    "FUL(V)",
+    "LEE(D)"
+   ],
+   "fx": [
+    {
+     "kolo": 19,
+     "super": "MCI",
+     "doma": false,
+     "fdr": 5
+    },
+    {
+     "kolo": 20,
+     "super": "FUL",
+     "doma": false,
+     "fdr": 2
+    },
+    {
+     "kolo": 21,
+     "super": "LEE",
+     "doma": true,
+     "fdr": 3
+    },
+    {
+     "kolo": 22,
+     "super": "CRY",
+     "doma": false,
+     "fdr": 2
+    },
+    {
+     "kolo": 23,
+     "super": "SUN",
+     "doma": true,
+     "fdr": 2
+    }
+   ],
+   "xp": [
+    3.18,
+    4.11,
+    3.79,
+    4.14,
+    4.54
+   ],
+   "meno_cele": "Jan Paul van Hecke",
+   "body": 86,
+   "goly": 2,
+   "asist": 0,
+   "cs": 7,
+   "minuty": 1485,
    "ai": null
   },
   {
@@ -4754,7 +4819,7 @@
   "volne": 2,
   "free_hit_kolo": 19,
   "body": 345.1,
-  "bez_prestupov": 327.2,
+  "bez_prestupov": 327.1,
   "zisk": 18.0,
   "kola": [
    {
@@ -5186,7 +5251,7 @@
     "kolo": 22,
     "volne": 1,
     "hit": 0,
-    "body": 65.8,
+    "body": 65.9,
     "free_hit": false,
     "banka": 2.7,
     "prestupy": [
@@ -6394,7 +6459,1002 @@
       "ai": null
      }
     ],
-    "zapasov": 10
+    "zapasov": 10,
+    "b": {
+     "free_hit": 69.6,
+     "kapitan": 411,
+     "cena": 93.9,
+     "zostava": [
+      {
+       "id": 572,
+       "meno": "Tzolakis",
+       "tim": "HUL",
+       "poz": "GK",
+       "cena": 4.8,
+       "predaj": null,
+       "xp1": 4.42,
+       "xpH": 22.49,
+       "forma": 4.7,
+       "vlastnictvo": 15.3,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "SUN(V)",
+        "NFO(V)",
+        "ARS(D)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "SUN",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 20,
+         "super": "NFO",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 21,
+         "super": "ARS",
+         "doma": true,
+         "fdr": 4
+        },
+        {
+         "kolo": 22,
+         "super": "IPS",
+         "doma": false,
+         "fdr": 2
+        },
+        {
+         "kolo": 23,
+         "super": "CRY",
+         "doma": true,
+         "fdr": 2
+        }
+       ],
+       "xp": [
+        4.42,
+        4.05,
+        4.32,
+        4.82,
+        4.88
+       ],
+       "meno_cele": "Konstantinos Tzolakis",
+       "body": 88,
+       "goly": 0,
+       "asist": 0,
+       "cs": 6,
+       "minuty": 1620,
+       "ai": null,
+       "xk": 4.42
+      },
+      {
+       "id": 504,
+       "meno": "Vuskovic",
+       "tim": "BHA",
+       "poz": "DEF",
+       "cena": 5.7,
+       "predaj": 5.4,
+       "xp1": 5.25,
+       "xpH": 25.91,
+       "forma": 6.0,
+       "vlastnictvo": 15.5,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "MUN(D)",
+        "BOU(D)",
+        "BRE(V)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "MUN",
+         "doma": true,
+         "fdr": 2
+        },
+        {
+         "kolo": 20,
+         "super": "BOU",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 21,
+         "super": "BRE",
+         "doma": false,
+         "fdr": 4
+        },
+        {
+         "kolo": 22,
+         "super": "MCI",
+         "doma": true,
+         "fdr": 4
+        },
+        {
+         "kolo": 23,
+         "super": "NEW",
+         "doma": false,
+         "fdr": 3
+        }
+       ],
+       "xp": [
+        5.25,
+        5.28,
+        4.89,
+        5.28,
+        5.21
+       ],
+       "meno_cele": "Luka Vušković",
+       "body": 107,
+       "goly": 1,
+       "asist": 2,
+       "cs": 11,
+       "minuty": 1560,
+       "ai": null,
+       "xk": 5.25
+      },
+      {
+       "id": 334,
+       "meno": "Muharemović",
+       "tim": "LEE",
+       "poz": "DEF",
+       "cena": 5.6,
+       "predaj": null,
+       "xp1": 4.72,
+       "xpH": 22.39,
+       "forma": 4.3,
+       "vlastnictvo": 17.9,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "EVE(D)",
+        "MCI(D)",
+        "TOT(V)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "EVE",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 20,
+         "super": "MCI",
+         "doma": true,
+         "fdr": 4
+        },
+        {
+         "kolo": 21,
+         "super": "TOT",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 22,
+         "super": "CHE",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 23,
+         "super": "COV",
+         "doma": false,
+         "fdr": 2
+        }
+       ],
+       "xp": [
+        4.72,
+        3.87,
+        4.6,
+        4.34,
+        4.86
+       ],
+       "meno_cele": "Tarik Muharemović",
+       "body": 92,
+       "goly": 0,
+       "asist": 2,
+       "cs": 8,
+       "minuty": 1620,
+       "ai": null,
+       "xk": 4.72
+      },
+      {
+       "id": 330,
+       "meno": "Bogle",
+       "tim": "LEE",
+       "poz": "DEF",
+       "cena": 5.0,
+       "predaj": 4.8,
+       "xp1": 4.66,
+       "xpH": 22.13,
+       "forma": 4.0,
+       "vlastnictvo": 13.3,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "EVE(D)",
+        "MCI(D)",
+        "TOT(V)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "EVE",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 20,
+         "super": "MCI",
+         "doma": true,
+         "fdr": 4
+        },
+        {
+         "kolo": 21,
+         "super": "TOT",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 22,
+         "super": "CHE",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 23,
+         "super": "COV",
+         "doma": false,
+         "fdr": 2
+        }
+       ],
+       "xp": [
+        4.66,
+        3.74,
+        4.3,
+        4.44,
+        4.99
+       ],
+       "meno_cele": "Jayden Bogle",
+       "body": 91,
+       "goly": 2,
+       "asist": 1,
+       "cs": 10,
+       "minuty": 1435,
+       "ai": null,
+       "xk": 4.66
+      },
+      {
+       "id": 15,
+       "meno": "Ødegaard",
+       "tim": "ARS",
+       "poz": "MID",
+       "cena": 6.9,
+       "predaj": null,
+       "xp1": 6.8,
+       "xpH": 27.61,
+       "forma": 5.2,
+       "vlastnictvo": 23.3,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "IPS(D)",
+        "BRE(D)",
+        "HUL(V)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "IPS",
+         "doma": true,
+         "fdr": 2
+        },
+        {
+         "kolo": 20,
+         "super": "BRE",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 21,
+         "super": "HUL",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 22,
+         "super": "NEW",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 23,
+         "super": "MCI",
+         "doma": false,
+         "fdr": 5
+        }
+       ],
+       "xp": [
+        6.8,
+        5.57,
+        4.94,
+        5.44,
+        4.86
+       ],
+       "meno_cele": "Martin Ødegaard",
+       "body": 87,
+       "goly": 5,
+       "asist": 2,
+       "cs": 7,
+       "minuty": 1473,
+       "ai": null,
+       "xk": 6.8
+      },
+      {
+       "id": 366,
+       "meno": "Wirtz",
+       "tim": "LIV",
+       "poz": "MID",
+       "cena": 8.1,
+       "predaj": 7.8,
+       "xp1": 6.89,
+       "xpH": 30.76,
+       "forma": 6.3,
+       "vlastnictvo": 39.0,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "COV(D)",
+        "SUN(V)",
+        "CRY(D)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "COV",
+         "doma": true,
+         "fdr": 2
+        },
+        {
+         "kolo": 20,
+         "super": "SUN",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 21,
+         "super": "CRY",
+         "doma": true,
+         "fdr": 2
+        },
+        {
+         "kolo": 22,
+         "super": "MUN",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 23,
+         "super": "EVE",
+         "doma": true,
+         "fdr": 3
+        }
+       ],
+       "xp": [
+        6.89,
+        5.74,
+        6.64,
+        5.81,
+        5.68
+       ],
+       "meno_cele": "Florian Wirtz",
+       "body": 105,
+       "goly": 4,
+       "asist": 10,
+       "cs": 6,
+       "minuty": 1430,
+       "ai": null,
+       "xk": 6.89
+      },
+      {
+       "id": 127,
+       "meno": "Gomez",
+       "tim": "BHA",
+       "poz": "MID",
+       "cena": 5.1,
+       "predaj": null,
+       "xp1": 5.55,
+       "xpH": 26.4,
+       "forma": 6.3,
+       "vlastnictvo": 7.6,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "MUN(D)",
+        "BOU(D)",
+        "BRE(V)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "MUN",
+         "doma": true,
+         "fdr": 2
+        },
+        {
+         "kolo": 20,
+         "super": "BOU",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 21,
+         "super": "BRE",
+         "doma": false,
+         "fdr": 4
+        },
+        {
+         "kolo": 22,
+         "super": "MCI",
+         "doma": true,
+         "fdr": 4
+        },
+        {
+         "kolo": 23,
+         "super": "NEW",
+         "doma": false,
+         "fdr": 3
+        }
+       ],
+       "xp": [
+        5.55,
+        5.39,
+        4.88,
+        5.34,
+        5.24
+       ],
+       "meno_cele": "Diego Gómez Amarilla",
+       "body": 94,
+       "goly": 4,
+       "asist": 5,
+       "cs": 12,
+       "minuty": 1490,
+       "ai": null,
+       "xk": 5.55
+      },
+      {
+       "id": 453,
+       "meno": "Barnes",
+       "tim": "NEW",
+       "poz": "MID",
+       "cena": 6.8,
+       "predaj": null,
+       "xp1": 5.56,
+       "xpH": 27.93,
+       "forma": 9.2,
+       "vlastnictvo": 30.4,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "CHE(V)",
+        "MUN(V)",
+        "FUL(D)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "CHE",
+         "doma": false,
+         "fdr": 4
+        },
+        {
+         "kolo": 20,
+         "super": "MUN",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 21,
+         "super": "FUL",
+         "doma": true,
+         "fdr": 2
+        },
+        {
+         "kolo": 22,
+         "super": "ARS",
+         "doma": false,
+         "fdr": 5
+        },
+        {
+         "kolo": 23,
+         "super": "BHA",
+         "doma": true,
+         "fdr": 4
+        }
+       ],
+       "xp": [
+        5.56,
+        5.69,
+        6.39,
+        5.16,
+        5.13
+       ],
+       "meno_cele": "Harvey Barnes",
+       "body": 115,
+       "goly": 10,
+       "asist": 4,
+       "cs": 4,
+       "minuty": 1585,
+       "ai": null,
+       "xk": 5.56
+      },
+      {
+       "id": 411,
+       "meno": "Haaland",
+       "tim": "MCI",
+       "poz": "FWD",
+       "cena": 15.9,
+       "predaj": 15.7,
+       "xp1": 7.38,
+       "xpH": 33.52,
+       "forma": 7.8,
+       "vlastnictvo": 78.6,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "TOT(D)",
+        "LEE(V)",
+        "NFO(D)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "TOT",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 20,
+         "super": "LEE",
+         "doma": false,
+         "fdr": 4
+        },
+        {
+         "kolo": 21,
+         "super": "NFO",
+         "doma": true,
+         "fdr": 2
+        },
+        {
+         "kolo": 22,
+         "super": "BHA",
+         "doma": false,
+         "fdr": 4
+        },
+        {
+         "kolo": 23,
+         "super": "ARS",
+         "doma": true,
+         "fdr": 4
+        }
+       ],
+       "xp": [
+        7.38,
+        6.57,
+        7.49,
+        5.62,
+        6.46
+       ],
+       "meno_cele": "Erling Haaland",
+       "body": 128,
+       "goly": 16,
+       "asist": 1,
+       "cs": 5,
+       "minuty": 1609,
+       "ai": null,
+       "xk": 7.38
+      },
+      {
+       "id": 26,
+       "meno": "Havertz",
+       "tim": "ARS",
+       "poz": "FWD",
+       "cena": 7.6,
+       "predaj": 7.5,
+       "xp1": 5.53,
+       "xpH": 23.03,
+       "forma": 5.2,
+       "vlastnictvo": 9.6,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "IPS(D)",
+        "BRE(D)",
+        "HUL(V)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "IPS",
+         "doma": true,
+         "fdr": 2
+        },
+        {
+         "kolo": 20,
+         "super": "BRE",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 21,
+         "super": "HUL",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 22,
+         "super": "NEW",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 23,
+         "super": "MCI",
+         "doma": false,
+         "fdr": 5
+        }
+       ],
+       "xp": [
+        5.53,
+        4.65,
+        4.15,
+        4.55,
+        4.15
+       ],
+       "meno_cele": "Kai Havertz",
+       "body": 79,
+       "goly": 7,
+       "asist": 2,
+       "cs": 6,
+       "minuty": 1308,
+       "ai": null,
+       "xk": 5.53
+      },
+      {
+       "id": 106,
+       "meno": "Thiago",
+       "tim": "BRE",
+       "poz": "FWD",
+       "cena": 8.0,
+       "predaj": null,
+       "xp1": 5.48,
+       "xpH": 23.83,
+       "forma": 5.5,
+       "vlastnictvo": 13.8,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "CRY(D)",
+        "ARS(V)",
+        "BHA(D)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "CRY",
+         "doma": true,
+         "fdr": 2
+        },
+        {
+         "kolo": 20,
+         "super": "ARS",
+         "doma": false,
+         "fdr": 5
+        },
+        {
+         "kolo": 21,
+         "super": "BHA",
+         "doma": true,
+         "fdr": 4
+        },
+        {
+         "kolo": 22,
+         "super": "EVE",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 23,
+         "super": "MUN",
+         "doma": true,
+         "fdr": 2
+        }
+       ],
+       "xp": [
+        5.48,
+        4.02,
+        4.08,
+        4.63,
+        5.62
+       ],
+       "meno_cele": "Igor Thiago Nascimento Rodrigues",
+       "body": 63,
+       "goly": 4,
+       "asist": 6,
+       "cs": 5,
+       "minuty": 1264,
+       "ai": null,
+       "xk": 5.48
+      }
+     ],
+     "lavicka": [
+      {
+       "id": 111,
+       "meno": "Steele",
+       "tim": "BHA",
+       "poz": "GK",
+       "cena": 3.8,
+       "predaj": null,
+       "xp1": 0.12,
+       "xpH": 0.6,
+       "forma": 0.0,
+       "vlastnictvo": 3.2,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "MUN(D)",
+        "BOU(D)",
+        "BRE(V)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "MUN",
+         "doma": true,
+         "fdr": 2
+        },
+        {
+         "kolo": 20,
+         "super": "BOU",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 21,
+         "super": "BRE",
+         "doma": false,
+         "fdr": 4
+        },
+        {
+         "kolo": 22,
+         "super": "MCI",
+         "doma": true,
+         "fdr": 4
+        },
+        {
+         "kolo": 23,
+         "super": "NEW",
+         "doma": false,
+         "fdr": 3
+        }
+       ],
+       "xp": [
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12
+       ],
+       "meno_cele": "Jason Steele",
+       "body": 0,
+       "goly": 0,
+       "asist": 0,
+       "cs": 0,
+       "minuty": 0,
+       "ai": null
+      },
+      {
+       "id": 175,
+       "meno": "van Ewijk",
+       "tim": "COV",
+       "poz": "DEF",
+       "cena": 3.8,
+       "predaj": null,
+       "xp1": 1.73,
+       "xpH": 11.33,
+       "forma": 2.0,
+       "vlastnictvo": 6.3,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "LIV(V)",
+        "IPS(V)",
+        "EVE(D)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "LIV",
+         "doma": false,
+         "fdr": 4
+        },
+        {
+         "kolo": 20,
+         "super": "IPS",
+         "doma": false,
+         "fdr": 2
+        },
+        {
+         "kolo": 21,
+         "super": "EVE",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 22,
+         "super": "SUN",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 23,
+         "super": "LEE",
+         "doma": true,
+         "fdr": 3
+        }
+       ],
+       "xp": [
+        1.73,
+        2.44,
+        2.57,
+        2.45,
+        2.14
+       ],
+       "meno_cele": "Milan van Ewijk",
+       "body": 40,
+       "goly": 0,
+       "asist": 2,
+       "cs": 1,
+       "minuty": 1502,
+       "ai": null
+      },
+      {
+       "id": 259,
+       "meno": "Diop",
+       "tim": "IPS",
+       "poz": "DEF",
+       "cena": 3.8,
+       "predaj": null,
+       "xp1": 2.14,
+       "xpH": 13.28,
+       "forma": 2.4,
+       "vlastnictvo": 8.0,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "ARS(V)",
+        "COV(D)",
+        "BOU(V)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "ARS",
+         "doma": false,
+         "fdr": 5
+        },
+        {
+         "kolo": 20,
+         "super": "COV",
+         "doma": true,
+         "fdr": 2
+        },
+        {
+         "kolo": 21,
+         "super": "BOU",
+         "doma": false,
+         "fdr": 3
+        },
+        {
+         "kolo": 22,
+         "super": "HUL",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 23,
+         "super": "AVL",
+         "doma": false,
+         "fdr": 3
+        }
+       ],
+       "xp": [
+        2.14,
+        3.36,
+        2.61,
+        2.9,
+        2.27
+       ],
+       "meno_cele": "Issa Diop",
+       "body": 37,
+       "goly": 0,
+       "asist": 0,
+       "cs": 1,
+       "minuty": 1575,
+       "ai": null
+      },
+      {
+       "id": 212,
+       "meno": "Hughes",
+       "tim": "CRY",
+       "poz": "MID",
+       "cena": 4.1,
+       "predaj": null,
+       "xp1": 0.18,
+       "xpH": 0.9,
+       "forma": 0.3,
+       "vlastnictvo": 5.1,
+       "stav": "a",
+       "sprava": "",
+       "zapasy": [
+        "BRE(V)",
+        "CHE(D)",
+        "LIV(V)"
+       ],
+       "fx": [
+        {
+         "kolo": 19,
+         "super": "BRE",
+         "doma": false,
+         "fdr": 4
+        },
+        {
+         "kolo": 20,
+         "super": "CHE",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 21,
+         "super": "LIV",
+         "doma": false,
+         "fdr": 4
+        },
+        {
+         "kolo": 22,
+         "super": "TOT",
+         "doma": true,
+         "fdr": 3
+        },
+        {
+         "kolo": 23,
+         "super": "HUL",
+         "doma": false,
+         "fdr": 3
+        }
+       ],
+       "xp": [
+        0.18,
+        0.18,
+        0.18,
+        0.18,
+        0.18
+       ],
+       "meno_cele": "Will Hughes",
+       "body": 6,
+       "goly": 0,
+       "asist": 0,
+       "cs": 0,
+       "minuty": 64,
+       "ai": null
+      }
+     ]
+    }
    }
   ],
   "pool": [
@@ -15891,6 +16951,125 @@
   ],
   "odporucane": 19
  },
+ "wildcard": {
+  "od": 20,
+  "do_kola": 23,
+  "cena": 99.8,
+  "body": 276.1,
+  "zisk": 23.4,
+  "nove": [
+   572,
+   385,
+   112,
+   53,
+   15,
+   124,
+   453,
+   166
+  ],
+  "kola": [
+   {
+    "xi": [
+     572,
+     115,
+     504,
+     566,
+     124,
+     366,
+     453,
+     15,
+     411,
+     166,
+     346
+    ],
+    "lavicka": [
+     385,
+     53,
+     112,
+     330
+    ],
+    "c": 411,
+    "v": 115,
+    "body": 66.4,
+    "kolo": 20
+   },
+   {
+    "xi": [
+     385,
+     566,
+     115,
+     504,
+     366,
+     453,
+     53,
+     124,
+     15,
+     411,
+     166
+    ],
+    "lavicka": [
+     572,
+     346,
+     330,
+     112
+    ],
+    "c": 411,
+    "v": 366,
+    "body": 71.5,
+    "kolo": 21
+   },
+   {
+    "xi": [
+     572,
+     115,
+     504,
+     566,
+     124,
+     366,
+     15,
+     53,
+     346,
+     166,
+     411
+    ],
+    "lavicka": [
+     385,
+     453,
+     330,
+     112
+    ],
+    "c": 115,
+    "v": 346,
+    "body": 67.3,
+    "kolo": 22
+   },
+   {
+    "xi": [
+     385,
+     115,
+     566,
+     504,
+     53,
+     366,
+     124,
+     453,
+     166,
+     411,
+     346
+    ],
+    "lavicka": [
+     572,
+     330,
+     15,
+     112
+    ],
+    "c": 166,
+    "v": 411,
+    "body": 70.9,
+    "kolo": 23
+   }
+  ]
+ },
  "zapasy": [
   {
    "domaci": "LEE",
@@ -16043,7 +17222,15 @@
    "kurzy": true
   }
  ],
- "ai": null,
+ "ai": {
+  "suhrn": [
+   "V správach som pri hráčoch z Free Hit zostáv nenašiel zranenie. Predpokladané jedenástky zdroje neuviedli.",
+   "Po krátkej pauze hrozí rotácia. O oddychu Haalanda sa len špekuluje.",
+   "Liverpool: Van Dijk pravdepodobne nenastúpi (koleno)."
+  ],
+  "vygenerovane": "01.01. 15:59",
+  "hracov": 1
+ },
  "kurzy": {
   "zapasov": 20,
   "stiahnute": "2027-01-01T14:56:52.562868+00:00",

@@ -1,0 +1,19 @@
+{
+ "kolo": 19,
+ "vygenerovane": "01.01. 15:59",
+ "suhrn": [
+  "V správach som pri hráčoch z Free Hit zostáv nenašiel zranenie. Predpokladané jedenástky zdroje neuviedli.",
+  "Po krátkej pauze hrozí rotácia. O oddychu Haalanda sa len špekuluje.",
+  "Liverpool: Van Dijk pravdepodobne nenastúpi (koleno)."
+ ],
+ "hraci": [
+  {
+   "id": 356,
+   "meno": "Virgil",
+   "tim": "LIV",
+   "sanca_nastupu": 25,
+   "dovod": "Zranenie kolena, podľa správ pravdepodobne nenastúpi.",
+   "zdroj": "https://www.fantasyfootballscout.co.uk/2027/01/01/fpl-gameweek-19-team-news-fridays-live-injury-updates"
+  }
+ ]
+}

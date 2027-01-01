@@ -406,8 +406,8 @@ def main():
     squad_value = sum(p["sell"] for p in squad) / 10 + bank
     pool = [p for p in players if p.get("status") in ("a", "d") and p["xp"]]
 
-    def free_hit_xi(k):
-        val = lambda p: p["xp"][k]
+    def free_hit_xi(k, val=None, ban=()):
+        val = val or (lambda p: p["xp"][k])
         best = None
         for d in range(3, 6):
             for m in range(2, 6):
@@ -430,7 +430,7 @@ def main():
                 budget = squad_value - sum(p["sell"] for p in bench) / 10
                 # štart: najlepší podľa bodov, potom lacnejšie výmeny s najmenšou stratou, kým sedí rozpočet a kluby
                 bench_ids = {p["id"] for p in bench}
-                cand = {pos: sorted([p for p in pool if p["element_type"] == pos and p["id"] not in bench_ids], key=lambda p: -val(p))[:60] for pos in POS}
+                cand = {pos: sorted([p for p in pool if p["element_type"] == pos and p["id"] not in bench_ids and p["id"] not in ban], key=lambda p: -val(p))[:60] for pos in POS}
                 xi = []
                 for pos, n in need.items():
                     xi += cand[pos][:n]
@@ -522,6 +522,17 @@ def main():
                 "lavicka": [card(p) for p in fbench],
                 "zapasov": sum(len(team_fixtures(t, gw)) for t in teams) // 2,
             })
+            # druhá zostava: iní hráči (menej obľúbení majú prednosť), z prvej ostanú nanajvýš traja najlepší
+            keep = {p["id"] for p in sorted(fxi, key=lambda p: -p["xp"][k])[:3]}
+            res2 = free_hit_xi(k, val=lambda p: p["xp"][k] * (1 - 0.15 * f(p.get("selected_by_percent")) / 100),
+                               ban={p["id"] for p in fxi} - keep)
+            if res2:
+                _, xi2, bench2, cost2 = res2
+                cap2 = max(xi2, key=lambda p: p["xp"][k])
+                fh["kola"][-1]["b"] = {
+                    "free_hit": round(sum(p["xp"][k] for p in xi2) + cap2["xp"][k], 1), "kapitan": cap2["id"], "cena": round(cost2, 1),
+                    "zostava": [dict(card(p), xk=p["xp"][k]) for p in sorted(xi2, key=lambda p: p["element_type"])],
+                    "lavicka": [card(p) for p in bench2]}
         # zásobník hráčov na ručné modelovanie: top 30 na post pre každé kolo Free Hitu
         pool_ids = set()
         for k, gw in enumerate(gws):
@@ -532,6 +543,8 @@ def main():
                 pool_ids.update(p["id"] for p in c)
         for r in fh["kola"]:
             pool_ids.update(p["id"] for p in r["zostava"] + r["lavicka"])
+            if r.get("b"):
+                pool_ids.update(p["id"] for p in r["b"]["zostava"] + r["b"]["lavicka"])
         pool_ids.update(p["id"] for p in squad)
         cheapest = {pos: sorted([p for p in players if p["element_type"] == pos and p.get("status") == "a"], key=lambda p: p["now_cost"])[:6] for pos in POS}
         for c in cheapest.values():
@@ -662,6 +675,82 @@ def main():
         kola[k]["plan"] = dict(zostava_kola(pxi, [p for p in tim_ if p["id"] not in pids], k),
                                nove=[p["id"] for p in tim_ if p["id"] not in squad_ids], free_hit=False)
 
+    # ---------- Wildcard do budúcna: najlepších 15 hráčov na viac kôl ----------
+    def wildcard_15(start):
+        ks = range(start, len(gws))
+        def score(sq):
+            total = 0.0
+            for k in ks:
+                xi_, sc = best_xi(sq, k)
+                ids = {p["id"] for p in xi_}
+                total += sc + max(p["xp"][k] for p in xi_) + 0.1 * sum(p["xp"][k] for p in sq if p["id"] not in ids)
+            return total
+        rem = lambda p: sum(p["xp"][start:])
+        cost = lambda sq: sum(p["sell"] for p in sq) / 10
+        cands, sq = {}, []
+        cc = {}
+        for pos, n in {1: 2, 2: 5, 3: 5, 4: 3}.items():
+            c = [p for p in players if p["element_type"] == pos and p.get("status") == "a" and p["xp"]]
+            cheap = sorted(c, key=lambda p: (p["now_cost"], -rem(p)))
+            cands[pos] = list({p["id"]: p for p in sorted(c, key=lambda p: -rem(p))[:30] + cheap[:5]}.values())
+            for p in cheap:
+                if n and cc.get(p["team"], 0) < 3:
+                    sq.append(p); cc[p["team"]] = cc.get(p["team"], 0) + 1; n -= 1
+        def ok(t):
+            cnt = {}
+            for p in t:
+                cnt[p["team"]] = cnt.get(p["team"], 0) + 1
+            return cost(t) <= squad_value + 1e-9 and max(cnt.values()) <= 3 and len({p["id"] for p in t}) == 15
+        cur = score(sq)
+        for _ in range(60):
+            # 1) najlepšia jedna výmena podľa zisku na vynaložené peniaze
+            best = None
+            for i, a in enumerate(sq):
+                for b in cands[a["element_type"]]:
+                    t = sq[:i] + [b] + sq[i + 1:]
+                    if not ok(t):
+                        continue
+                    g = score(t) - cur
+                    if g > 0.05:
+                        r = g / max(0.3, (b["sell"] - a["sell"]) / 10)
+                        if best is None or r > best[0]:
+                            best = (r, g, t)
+            if not best:
+                # 2) dvojvýmena: jedného zlacniť, druhého vylepšiť
+                ups = [(rem(b) - rem(a), i, b) for i, a in enumerate(sq) for b in cands[a["element_type"]] if rem(b) - rem(a) > 1]
+                downs = sorted(((rem(a) - rem(b), i, b) for i, a in enumerate(sq) for b in cands[a["element_type"]] if b["sell"] < a["sell"]), key=lambda x: x[0])[:60]
+                for _, i, b in sorted(ups, key=lambda x: -x[0])[:60]:
+                    for _, j, c in downs:
+                        if i == j:
+                            continue
+                        t = list(sq); t[i] = b; t[j] = c
+                        if not ok(t):
+                            continue
+                        g = score(t) - cur
+                        if g > 0.1 and (best is None or g > best[1]):
+                            best = (0, g, t)
+            if not best:
+                break
+            cur, sq = cur + best[1], best[2]
+        return sq
+
+    wildcard = None
+    wc_chip = next((c for c in chips if c["kod"] == "wildcard" and not c["pouzity"] and c["do"] >= next_gw), None)
+    if wc_chip:
+        start = next((k for k, gw in enumerate(gws) if gw >= wc_chip["od"]), None)
+        if start is not None:
+            sq = wildcard_15(start)
+            own = sum(best_xi(squad, k)[1] + max(p["xp"][k] for p in best_xi(squad, k)[0]) for k in range(start, len(gws)))
+            wk, total = [], 0.0
+            for k in range(start, len(gws)):
+                xi_, _ = best_xi(sq, k)
+                ids = {p["id"] for p in xi_}
+                z = zostava_kola(xi_, [p for p in sq if p["id"] not in ids], k)
+                total += z["body"]
+                wk.append(dict(z, kolo=gws[k]))
+            wildcard = {"od": gws[start], "do_kola": gws[-1], "cena": round(sum(p["sell"] for p in sq) / 10, 1), "body": round(total, 1),
+                        "zisk": round(total - own, 1), "nove": [p["id"] for p in sq if p["id"] not in squad_ids], "kola": wk}
+
     zapasy = []
     for fx_ in sorted(fx_by_gw.get(next_gw, []), key=lambda x: x.get("kickoff_time") or ""):
         h, a = fx_["team_h"], fx_["team_a"]
@@ -692,6 +781,7 @@ def main():
         "plan": plan,
         "chipy": chips,
         "free_hit": fh,
+        "wildcard": wildcard,
         "zapasy": zapasy,
         "ai": ({"suhrn": ai_raw.get("suhrn", []), "vygenerovane": ai_raw.get("vygenerovane"), "hracov": len(AI)} if AI else None),
         "kurzy": {"zapasov": len(OL), "stiahnute": odds["stiahnute"] if odds else None,
